@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why intro monsters exist — Bestiary of Whys</title>
+  <meta name="description" content="The first monster you fight is a teacher. How intro monsters teach the controls, set your sense of the numbers, and give you an early win.">
+  <meta name="theme-color" content="#07060d">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="--accent: var(--ember)">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"></div>
+  <canvas id="spores" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="../">
+      <img src="../assets/img/favicon.svg" alt="" width="30" height="30">
+      <span>Bestiary <em>of Whys</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="../#entries">All entries</a>
+      <a href="why-slimes-are-weak.html">← Previous</a>
+    </div>
+  </nav>
+
+  <header class="essay-hero wrap">
+    <div>
+      <div class="eyebrow reveal">Entry No. 002 · Onboarding</div>
+      <h1 class="reveal" style="--d:.1s">Why intro monsters <em>exist</em></h1>
+      <p class="dek reveal" style="--d:.2s">The first enemy isn't there to stop you. It's there to teach you how this game's combat works and to let you win once before the game gets harder.</p>
+      <div class="meta reveal" style="--d:.3s">
+        <span>Lens <b>Teaching</b></span>
+        <span>Lens <b>Calibration</b></span>
+        <span>Lens <b>Feeling</b></span>
+        <span>Read <b>9 min</b></span>
+      </div>
+    </div>
+    <div class="specimen reveal" style="--d:.2s">
+      <span class="label l1">Specimen 002</span>
+      <span class="label l2">The teacher</span>
+      <span class="label l3">Telegraph: long</span>
+      <span class="label l4">Behaviors: 1</span>
+      <svg data-slime data-hue="32" role="img" aria-label="An orange slime, the archetypal first enemy. Click to poke it."></svg>
+    </div>
+  </header>
+
+  <article class="article wrap">
+    <p class="reveal">You press start. The camera pulls back, the music swells, and something small comes toward you. It isn't fast or clever, and it isn't hiding. It's out in the open, moving slowly, showing every move before it makes it. <strong>This creature is the first teacher you meet in the game.</strong> Everything you learn from it, you'll use for the next forty hours.</p>
+
+    <p class="reveal">The intro monster is a solution to a hard problem. A new player knows nothing about this game's controls, rules, or numbers. You have to teach all of that without a wall of text and without making the first minutes feel like homework.</p>
+
+    <h2 class="reveal"><span class="k">I · Teaching</span>The monster is the tutorial</h2>
+
+    <p class="reveal">Text tutorials tell you what to do. Intro monsters <em>let you find out</em>. When a single slow enemy walks toward you in an open field, the situation asks the question for you: what do I press? The player tries buttons until one works, and what they learn that way stays with them much better than anything they read in a pop-up.</p>
+
+    <div class="note history reveal">
+      <div class="h">Historical note</div>
+      <p>The opening seconds of <strong>Super Mario Bros. (1985)</strong> are a well-known example. A lone enemy walks toward you on flat ground. You can't get past it without dealing with it, and the jump button is the only verb you have. Most players learn to stomp, or to jump over it, within a few seconds, and nothing on screen tells them how.</p>
+    </div>
+
+    <p class="reveal">A good intro monster is built so that the right lesson is the easiest one to learn. It doesn't matter if the player makes mistakes, because mistakes are cheap here. What matters is that they leave with the right idea about how the game works.</p>
+
+    <h2 class="reveal"><span class="k">II · Calibration</span>It sets your sense of the numbers</h2>
+
+    <p class="reveal">How much is 12 damage? You can't know until something hits you for 12 and you see how much of your health bar disappears. The first fight is where the player learns the game's scale. How many hits does a normal thing take? How much does a mistake cost? How fast does health come back?</p>
+
+    <p class="reveal">That's why intro monsters are so <strong>average</strong>. Their numbers are the baseline: normal health, normal damage, normal speed. Every later enemy is judged as tougher, faster, or meaner than that first one. If the baseline is off, so is everything you compare to it.</p>
+
+    <p class="pull reveal">An intro monster is a unit of measurement. Later enemies only feel tough or fast because the first one showed you what normal looks like.</p>
+
+    <h2 class="reveal"><span class="k">III · Telegraphs</span>Fairness is about time</h2>
+
+    <p class="reveal">The biggest difference between an intro monster and a late-game elite is often not health or damage. It's the <strong>telegraph</strong>, the wind-up before an attack that warns you it's coming. A long telegraph gives the player time to notice the warning, decide what to do, and act. A short one only gives time to react.</p>
+
+    <p class="reveal">Try it. The orange slime below winds up, then attacks. Press <strong>Space</strong> or click the arena to dodge <em>during</em> the wind-up. Then shorten the telegraph and see how the fight changes, even though the monster's stats stay the same.</p>
+
+    <figure class="figure wide reveal">
+      <div class="arena" id="arena" tabindex="0" role="application" aria-label="Telegraph demo. Press Space or click to dodge during the enemy's wind-up.">
+        <div class="msg" id="msg">Click or press Space to begin</div>
+        <div class="floor"></div>
+        <div class="shock" id="shock"></div>
+        <svg class="foe" id="foe" aria-hidden="true"></svg>
+        <div class="wind"><i id="wind"></i></div>
+        <div class="hero-dot" id="hero"></div>
+        <div class="hint">Dodge while the amber bar is filling</div>
+      </div>
+      <div class="demo-controls">
+        <div>
+          <div class="eyebrow" style="margin-bottom:.8rem">Telegraph length: <span id="tl">1000</span> ms</div>
+          <input class="range" id="tel" type="range" min="150" max="1500" step="50" value="1000" aria-label="Telegraph length in milliseconds" style="background: linear-gradient(90deg, var(--rose), var(--ember), var(--slime))">
+          <div class="range-labels"><span>Elite</span><span>Intro monster</span></div>
+        </div>
+        <div class="score">
+          <span>Dodged<b id="sd">0</b></span>
+          <span>Hit<b id="sh">0</b></span>
+        </div>
+      </div>
+      <p class="verdict" id="verdict"></p>
+      <figcaption><b>Fig. 1 · The telegraph</b><span>Visual reaction time for most people is around a quarter of a second. Shorten the wind-up toward that and the player has to rely on memorizing the pattern instead of reading it.</span></figcaption>
+    </figure>
+
+    <p class="reveal">At a full second, almost anyone dodges. You can see the attack coming, decide, and act, with time to spare. That's what an intro monster should feel like. Around a quarter of a second you're dodging on reflex. Below that, you can only dodge by memorizing when the attack comes. That's fine for a final boss you've practiced against. For the first thing a new player meets, it would be unfair.</p>
+
+    <h2 class="reveal"><span class="k">IV · The loop</span>It shows you the reward</h2>
+
+    <p class="reveal">Combat is only half of what the first fight teaches. The other half is what comes after. The monster dies, a number goes up, and something drops. The intro monster shows the player the game's <strong>core loop</strong> on a small scale: fight, get a reward, get stronger, fight something bigger.</p>
+
+    <figure class="figure wide curve reveal">
+      <svg viewBox="0 0 900 340" role="img" aria-label="A chart of challenge over time, rising in steps with a plateau after each new idea.">
+        <defs>
+          <linearGradient id="cg" x1="0" x2="1">
+            <stop offset="0" stop-color="#a6ff6e"/>
+            <stop offset=".5" stop-color="#ffb547"/>
+            <stop offset="1" stop-color="#ff6b8b"/>
+          </linearGradient>
+          <linearGradient id="cf" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffb547" stop-opacity=".18"/>
+            <stop offset="1" stop-color="#ffb547" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <g stroke="rgba(236,230,216,.07)">
+          <line x1="40" y1="60" x2="880" y2="60"/><line x1="40" y1="140" x2="880" y2="140"/><line x1="40" y1="220" x2="880" y2="220"/>
+        </g>
+        <line x1="40" y1="300" x2="880" y2="300" stroke="rgba(236,230,216,.2)"/>
+        <line x1="40" y1="30" x2="40" y2="300" stroke="rgba(236,230,216,.2)"/>
+        <text x="40" y="324" fill="#8f88a3" font-family="JetBrains Mono" font-size="11" letter-spacing="2">TIME PLAYED →</text>
+        <text x="24" y="165" fill="#8f88a3" font-family="JetBrains Mono" font-size="11" letter-spacing="2" text-anchor="middle" transform="rotate(-90 24 165)">CHALLENGE ↑</text>
+
+        <path d="M40 290 C90 288 110 270 150 262 L230 260 C270 255 290 225 330 215 L410 212 C450 205 470 170 520 160 L600 158 C640 150 660 105 720 90 L760 95 C790 100 800 60 880 50 L880 300 L40 300 Z" fill="url(#cf)" class="pt" style="--d:1.6s"/>
+        <path class="path" d="M40 290 C90 288 110 270 150 262 L230 260 C270 255 290 225 330 215 L410 212 C450 205 470 170 520 160 L600 158 C640 150 660 105 720 90 L760 95 C790 100 800 60 880 50" fill="none" stroke="url(#cg)" stroke-width="3.5" stroke-linecap="round"/>
+
+        <g class="pt" style="--d:.5s">
+          <circle cx="150" cy="262" r="7" fill="#a6ff6e"/>
+          <text x="150" y="240" fill="#ece6d8" font-family="Fraunces" font-size="17" text-anchor="middle">Intro monster</text>
+          <text x="150" y="222" fill="#8f88a3" font-family="JetBrains Mono" font-size="10" text-anchor="middle" letter-spacing="1.5">LEARN: ATTACK</text>
+        </g>
+        <g class="pt" style="--d:.9s">
+          <circle cx="330" cy="215" r="7" fill="#d9e85f"/>
+          <text x="330" y="193" fill="#ece6d8" font-family="Fraunces" font-size="17" text-anchor="middle">Second foe</text>
+          <text x="330" y="175" fill="#8f88a3" font-family="JetBrains Mono" font-size="10" text-anchor="middle" letter-spacing="1.5">LEARN: DODGE</text>
+        </g>
+        <g class="pt" style="--d:1.3s">
+          <circle cx="520" cy="160" r="7" fill="#ffb547"/>
+          <text x="520" y="138" fill="#ece6d8" font-family="Fraunces" font-size="17" text-anchor="middle">Mixed pack</text>
+          <text x="520" y="120" fill="#8f88a3" font-family="JetBrains Mono" font-size="10" text-anchor="middle" letter-spacing="1.5">COMBINE BOTH</text>
+        </g>
+        <g class="pt" style="--d:1.7s">
+          <circle cx="720" cy="90" r="9" fill="#ff6b8b"/>
+          <text x="720" y="66" fill="#ece6d8" font-family="Fraunces" font-size="17" text-anchor="middle">First boss</text>
+          <text x="720" y="48" fill="#8f88a3" font-family="JetBrains Mono" font-size="10" text-anchor="middle" letter-spacing="1.5">THE EXAM</text>
+        </g>
+        <g class="pt" style="--d:2s">
+          <text x="770" y="128" fill="#8f88a3" font-family="JetBrains Mono" font-size="10" letter-spacing="1.5">BREATHER</text>
+          <path d="M766 124 L758 104" stroke="#8f88a3" stroke-width="1"/>
+        </g>
+      </svg>
+      <figcaption><b>Fig. 2 · The onboarding ramp</b><span>Each new idea gets its own monster, then a flat stretch to practice it, then a test that combines it with what came before.</span></figcaption>
+    </figure>
+
+    <p class="reveal">The flat stretches are where the player practices. After each new idea comes a short run of easy fights that use it, so it becomes habit before the next idea arrives. Then a fight combines the ideas, and eventually a boss tests all of them together. This structure (introduce, practice, combine, test) is often associated with Nintendo's level design, and it works as well for enemies as for platforms.</p>
+
+    <h2 class="reveal"><span class="k">V · Feeling</span>The first win is a promise</h2>
+
+    <p class="reveal">One reason is about how the player feels. Psychologists who study motivation point to <strong>competence</strong>, the feeling of being good at something, as one of the main reasons people keep doing an activity. The intro monster gives the player that feeling early: <em>I can do this. I understand this world.</em></p>
+
+    <p class="reveal">That first win builds trust between the player and the game. It tells them the game will challenge them but will also teach them first. A player who trusts that will put up with a lot of difficulty later. A player whose first fight felt unfair usually doesn't reach the second one.</p>
+
+    <h2 class="reveal"><span class="k">VI · The break</span>Games that start with a wall</h2>
+
+    <p class="reveal">Some games open with a fight you're supposed to lose: a boss that's too strong, or a monster you're meant to run from. That can sound like the opposite of everything above. Look closer, though, and it teaches a lesson too, just a different one: <em>running away is a valid option in this game.</em></p>
+
+    <div class="note counter reveal">
+      <div class="h">Counterexample</div>
+      <p>An opening that crushes you only works if the game then gives you a <em>real</em> intro monster right afterward. The wall sets the tone, and the teacher still has to explain the controls. Without the second step, a hard opening just looks like a game that doesn't care whether new players stay.</p>
+    </div>
+
+    <p class="reveal">So intro monsters exist because players have to learn somewhere. The first enemy is a teacher, a measuring stick, and an early win built into one simple creature, and it's usually the last time the game is this generous.</p>
+
+    <div class="takeaways reveal">
+      <div class="eyebrow">Field notes for designers</div>
+      <h3>Designing the first encounter</h3>
+      <ol>
+        <li>One new verb per monster. Teach attack, then dodge, then block. Don't combine them until each one is practiced.</li>
+        <li>Make the telegraph long enough to read, not just react to. Start around a second and shorten it as the player improves.</li>
+        <li>Use average stats on purpose. The first monster defines "normal," so tune it before anything else.</li>
+        <li>Show the reward right away: a number goes up and something drops, so the core loop is visible from the first fight.</li>
+        <li>Follow each new idea with a short stretch of easy practice before the next one arrives.</li>
+      </ol>
+    </div>
+
+    <a class="next reveal" href="why-slimes-are-weak.html" style="--n: var(--slime)">
+      <div class="eyebrow">Previous entry · No. 001</div>
+      <div class="t">Why slimes are <em>weak</em> ←</div>
+    </a>
+  </article>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Bestiary of Whys · Entry No. 002</span>
+      <a href="../">← Back to all entries</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    // Telegraph demo
+    (() => {
+      const arena = document.getElementById("arena");
+      const foeSvg = document.getElementById("foe");
+      const hero = document.getElementById("hero");
+      const wind = document.getElementById("wind");
+      const shock = document.getElementById("shock");
+      const msg = document.getElementById("msg");
+      const tel = document.getElementById("tel");
+      const tl = document.getElementById("tl");
+      const sd = document.getElementById("sd");
+      const sh = document.getElementById("sh");
+      const verdict = document.getElementById("verdict");
+
+      Slime.mount(foeSvg, { hue: 32 });
+
+      let state = "off";   // off | idle | windup | recover
+      let t0 = 0, idleFor = 0, dodged = false, visible = true;
+      let score = { d: 0, h: 0 };
+
+      const verdicts = (ms) =>
+        ms >= 900 ? "<b>Intro monster.</b> Plenty of time to see the warning, decide, and act. Almost anyone gets this."
+        : ms >= 500 ? "<b>Mid-game.</b> You need to pay attention, but you're still reading the warning, not guessing."
+        : ms >= 260 ? "<b>Elite.</b> Close to human reaction time. You're relying on reflexes or on knowing the pattern."
+        : "<b>Below reaction time.</b> Only memorizing the timing works here. That's for a practiced boss fight, not a first encounter.";
+
+      const updateTel = () => {
+        tl.textContent = tel.value;
+        verdict.innerHTML = verdicts(+tel.value);
+      };
+      tel.addEventListener("input", updateTel);
+      updateTel();
+
+      const say = (s) => (msg.textContent = s);
+
+      const startIdle = (now) => {
+        state = "idle";
+        t0 = now;
+        idleFor = 900 + Math.random() * 1400;
+        dodged = false;
+        hero.classList.remove("dodge", "hit");
+        wind.style.width = "0";
+        foeSvg.style.transform = "";
+      };
+
+      const strike = (now) => {
+        shock.classList.remove("go");
+        void shock.offsetWidth;
+        shock.classList.add("go");
+        foeSvg.style.transform = "translateX(40px) scale(1.08, .94)";
+        wind.style.width = "0";
+        if (dodged) {
+          score.d++;
+          say("Clean dodge");
+        } else {
+          score.h++;
+          hero.classList.add("hit");
+          say("Hit!");
+        }
+        sd.textContent = score.d;
+        sh.textContent = score.h;
+        state = "recover";
+        t0 = now;
+      };
+
+      const press = () => {
+        const now = performance.now();
+        if (state === "off") {
+          say("Watch the wind-up…");
+          startIdle(now);
+          requestAnimationFrame(loop);
+          return;
+        }
+        if (state === "windup" && !dodged) {
+          dodged = true;
+          hero.classList.add("dodge");
+        } else if (state === "idle") {
+          score.h++;
+          sh.textContent = score.h;
+          say("Too early: you flinched");
+          hero.classList.add("hit");
+          state = "recover";
+          t0 = now;
+        }
+      };
+
+      const loop = (now) => {
+        if (state === "off") return;
+        if (!visible) { requestAnimationFrame(loop); t0 += 16; return; }
+        const el = now - t0;
+        if (state === "idle") {
+          // gentle idle hop toward the player
+          foeSvg.style.transform = `translateY(${-Math.abs(Math.sin(now / 260)) * 6}px)`;
+          if (el > idleFor) { state = "windup"; t0 = now; }
+        } else if (state === "windup") {
+          const T = +tel.value;
+          const p = Math.min(1, el / T);
+          wind.style.width = p * 100 + "%";
+          foeSvg.style.transform = `scale(${1 + 0.18 * p}, ${1 - 0.24 * p})`;
+          if (p >= 1) strike(now);
+        } else if (state === "recover") {
+          if (el > 260) foeSvg.style.transform = "";
+          if (el > 1000) { say("Watch the wind-up…"); startIdle(now); }
+        }
+        requestAnimationFrame(loop);
+      };
+
+      arena.addEventListener("pointerdown", (e) => { e.preventDefault(); arena.focus(); press(); });
+      arena.addEventListener("keydown", (e) => {
+        if (e.code === "Space" || e.code === "Enter") { e.preventDefault(); press(); }
+      });
+
+      new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(arena);
+    })();
+  </script>
+</body>
+</html>

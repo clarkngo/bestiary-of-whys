@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why slimes are weak — Bestiary of Whys</title>
+  <meta name="description" content="Round, soft, slow, green. Why the slime is the weakest monster in so many games, and the design reasons behind it.">
+  <meta name="theme-color" content="#07060d">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="--accent: var(--slime)">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"></div>
+  <canvas id="spores" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="../">
+      <img src="../assets/img/favicon.svg" alt="" width="30" height="30">
+      <span>Bestiary <em>of Whys</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="../#entries">All entries</a>
+      <a href="why-intro-monsters-exist.html">Next →</a>
+    </div>
+  </nav>
+
+  <header class="essay-hero wrap">
+    <div>
+      <div class="eyebrow reveal">Entry No. 001 · Monsters</div>
+      <h1 class="reveal" style="--d:.1s">Why slimes are <em>weak</em></h1>
+      <p class="dek reveal" style="--d:.2s">Round, soft, slow, and the color of new grass. The slime was never weak by accident. Every part of its design says <em>you can handle this</em>.</p>
+      <div class="meta reveal" style="--d:.3s">
+        <span>Lens <b>Readability</b></span>
+        <span>Lens <b>Cost</b></span>
+        <span>Lens <b>Progression</b></span>
+        <span>Read <b>8 min</b></span>
+      </div>
+    </div>
+    <div class="specimen reveal" style="--d:.2s">
+      <span class="label l1">Specimen 001</span>
+      <span class="label l2">Click to poke</span>
+      <span class="label l3">Threat: low</span>
+      <span class="label l4">HP: 8</span>
+      <svg data-slime data-hue="100" role="img" aria-label="A green slime that jiggles. Click it to poke it."></svg>
+    </div>
+  </header>
+
+  <article class="article wrap">
+    <p class="reveal">Walk out of the starting village in almost any fantasy game and something small and wobbly will come bouncing toward you. It has no teeth, claws, or armor, and it has no plan. It dies in two hits and drops a few coins. You'll forget it by the second dungeon. <strong>But the slime is one of the most carefully designed monsters in games</strong>, because it has to do a lot of work without the player noticing any of it.</p>
+
+    <p class="reveal">The question isn't really "why are slimes weak?" It's "why is <em>this shape</em> the one we picked to be weak?" The answer has four parts: how we read shapes, what things cost to make, how players learn, and how progress gets measured.</p>
+
+    <h2 class="reveal"><span class="k">I · Readability</span>Shape is a promise</h2>
+
+    <p class="reveal">Character designers use a simple vocabulary of shapes. <strong>Circles read as friendly, soft, and safe.</strong> Squares read as stable, sturdy, and stubborn. Triangles read as sharp, aggressive, and dangerous. We learned this long before we played games. Round things are babies, fruit, and pillows. Pointed things are teeth, thorns, and blades.</p>
+
+    <figure class="figure wide reveal">
+      <div class="shapes">
+        <div class="shape">
+          <svg viewBox="0 0 100 100"><circle cx="50" cy="52" r="34" fill="none" stroke="#a6ff6e" stroke-width="3"/><circle cx="50" cy="52" r="34" fill="#a6ff6e" opacity=".12"/></svg>
+          <div class="t">Circle</div><div class="s">Safe · soft · friendly</div>
+        </div>
+        <div class="shape">
+          <svg viewBox="0 0 100 100"><rect x="18" y="20" width="64" height="64" rx="4" fill="none" stroke="#6fd3ff" stroke-width="3"/><rect x="18" y="20" width="64" height="64" rx="4" fill="#6fd3ff" opacity=".12"/></svg>
+          <div class="t">Square</div><div class="s">Sturdy · stubborn · tank</div>
+        </div>
+        <div class="shape">
+          <svg viewBox="0 0 100 100"><path d="M50 14 L88 84 L12 84 Z" fill="none" stroke="#ff6b8b" stroke-width="3" stroke-linejoin="round"/><path d="M50 14 L88 84 L12 84 Z" fill="#ff6b8b" opacity=".12"/></svg>
+          <div class="t">Triangle</div><div class="s">Sharp · fast · dangerous</div>
+        </div>
+      </div>
+      <figcaption><b>Fig. 1 · Shape language</b><span>The slime is close to a pure circle. That's about as harmless as a shape can look.</span></figcaption>
+    </figure>
+
+    <p class="reveal">A slime is nearly a perfect circle with a flat bottom. It has no limbs that could hold a weapon and no edges that could cut. Its big eyes and small, smiling mouth use the same proportions as a baby face, the cue that tells us to approach instead of run. Before you swing your sword, you already know how this fight will go.</p>
+
+    <p class="reveal">You can test this yourself. The figure below has one control. Drag it and watch what a few points and a frown do to a creature that is otherwise the same.</p>
+
+    <figure class="figure wide reveal">
+      <div class="dial">
+        <svg id="dial-slime" role="img" aria-label="A slime that grows spikes and turns red as the threat slider increases."></svg>
+        <div class="dial-panel">
+          <div>
+            <div class="eyebrow">Read as</div>
+            <div class="readout" id="readout">Harmless</div>
+            <p class="readout-sub" id="readout-sub">Round silhouette, open eyes, a smile. The player walks right up to it.</p>
+          </div>
+          <div>
+            <input class="range" id="threat" type="range" min="0" max="100" value="0" aria-label="Threat level">
+            <div class="range-labels"><span>Circle</span><span>Spikes</span></div>
+          </div>
+          <div class="bars">
+            <div class="bar"><span>Approach</span><div class="track"><div class="fill" id="b1"></div></div><span class="v" id="v1"></span></div>
+            <div class="bar"><span>Caution</span><div class="track"><div class="fill" id="b2"></div></div><span class="v" id="v2"></span></div>
+            <div class="bar"><span>Expected HP</span><div class="track"><div class="fill" id="b3"></div></div><span class="v" id="v3"></span></div>
+          </div>
+        </div>
+      </div>
+      <figcaption><b>Fig. 2 · Threat dial</b><span>Nothing about the stats changed. Only the silhouette, color, and expression did.</span></figcaption>
+    </figure>
+
+    <p class="pull reveal">Players read the silhouette before they see a single number. The slime's design tells you how dangerous it is before the fight starts.</p>
+
+    <p class="reveal">That matters because you meet the first monster before you understand the UI, the damage numbers, or the rules. A design that makes its threat level obvious on sight is free onboarding. The player can't misread it, so they're never ambushed by something that looked harmless and wasn't.</p>
+
+    <h2 class="reveal"><span class="k">II · Cost</span>Cheap to draw, cheap to animate</h2>
+
+    <p class="reveal">From the developer's side, the slime is close to the cheapest creature you can make. It has no skeleton to rig and no limbs to animate. A squash, a stretch, and a hop together make a full movement set. On old hardware, where each sprite fought for a few kilobytes, a creature that looked alive in two or three frames was very valuable.</p>
+
+    <div class="note history reveal">
+      <div class="h">Historical note</div>
+      <p>Oozes and jellies were not always harmless. In early tabletop and computer RPGs they were often feared: acid that ate your armor, or a cube you couldn't see in a dark corridor. The cute, teardrop-shaped slime that dies in one hit became the standard after <strong>Dragon Quest (1986)</strong>, whose slime, drawn by Akira Toriyama, became the series mascot. The weak-slime convention is younger than it seems.</p>
+    </div>
+
+    <p class="reveal">A simple shape also means <strong>palette swaps</strong> work well. If you recolor a dragon, players notice the reused art. Recolor a slime and it reads as a new species, because the color <em>is</em> most of the design. One sprite can fill a whole bestiary.</p>
+
+    <figure class="figure wide reveal">
+      <div class="ladder" id="ladder">
+        <div class="rung"><svg data-rung data-hue="100" aria-hidden="true"></svg><div class="nm">Meadow</div><div class="lv">Lv 1 · teaches</div></div>
+        <div class="rung"><svg data-rung data-hue="195" aria-hidden="true"></svg><div class="nm">Tide</div><div class="lv">Lv 4 · splits</div></div>
+        <div class="rung"><svg data-rung data-hue="28" aria-hidden="true"></svg><div class="nm">Ember</div><div class="lv">Lv 9 · burns</div></div>
+        <div class="rung"><svg data-rung data-hue="265" aria-hidden="true"></svg><div class="nm">Void</div><div class="lv">Lv 15 · drains</div></div>
+        <div class="rung"><svg data-rung data-hue="46" data-sat=".75" aria-hidden="true"></svg><div class="nm">Gilded</div><div class="lv">Lv ?? · flees</div></div>
+      </div>
+      <figcaption><b>Fig. 3 · The palette-swap ladder</b><span>One silhouette, five jobs. The player already knows the shape, so all they need to learn is each new twist.</span></figcaption>
+    </figure>
+
+    <p class="reveal">Look at the last rung on that ladder. Many games include a rare, shiny slime that is almost impossible to kill, flees on sight, and gives a huge reward. It's only exciting because the player has spent hours learning that slimes are easy. The convention sets up the surprise.</p>
+
+    <h2 class="reveal"><span class="k">III · Learning</span>It teaches exactly one thing</h2>
+
+    <p class="reveal">A good first enemy is a lesson plan in the shape of a monster. The slime moves slowly and in a straight line. It has one attack with a long wind-up, usually a hop. It gets knocked back when you hit it, so you can see that the hit landed. And it does so little damage that a mistake costs you a little health instead of a reload.</p>
+
+    <p class="reveal">So the slime teaches the basic combat loop: <strong>approach, hit, step back, repeat.</strong> Every later enemy builds on that loop by adding speed, range, armor, or a feint. If the first enemy fails to teach it, every enemy after it is harder in ways the player can't explain.</p>
+
+    <div class="note reveal">
+      <div class="h">Design lens</div>
+      <p>Ask what an enemy <em>teaches</em>, not how hard it is. If you can't name the lesson in one sentence, the enemy is probably doing two jobs badly.</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">IV · Progression</span>Weakness is a ruler</h2>
+
+    <p class="reveal">Progress needs a reference point. A level-up feels good only if you can feel the difference, and the clearest way to feel it is to fight something you've fought before. The slime is that reference point. At level one it takes three swings. At level ten it takes one. Late in the game you walk through a field of them and they pop like bubbles.</p>
+
+    <p class="pull reveal">You can't feel strong without a weak thing to measure against. The slime is how the game shows you how much you've grown.</p>
+
+    <p class="reveal">This is also why slimes often come back late in a game, in places where they seem out of place. It's a deliberate return to the start. The game is showing you how far you've come.</p>
+
+    <h2 class="reveal"><span class="k">V · The break</span>When the slime fights back</h2>
+
+    <p class="reveal">Every convention can be subverted, and the slime is subverted a lot. Some slimes split into more slimes when you hit them. Some dissolve your equipment. In horror games an ooze can be the scariest thing in the building, because it doesn't stop, doesn't think, and can't be reasoned with.</p>
+
+    <div class="note counter reveal">
+      <div class="h">Counterexample</div>
+      <p>A dangerous slime works <em>because</em> you expect slimes to be weak. The player walks up casually, the slime punishes them, and they learn this world plays by different rules. One subversion teaches the player to stop trusting what they think they know about the genre.</p>
+    </div>
+
+    <p class="reveal">So the slime is weak because it's the easiest monster to understand. It's cheap to build and simple to learn, and it gives the player something to measure their progress against. When a game needs a first lesson, a baseline, and a monster to surprise you with later, the slime does all three.</p>
+
+    <div class="takeaways reveal">
+      <div class="eyebrow">Field notes for designers</div>
+      <h3>Building your own first monster</h3>
+      <ol>
+        <li>Make the silhouette match the threat. Round and soft means safe, so save points and edges for later.</li>
+        <li>Give it one behavior and a long telegraph. The player should be learning the controls, not the monster.</li>
+        <li>Make hits obvious: knockback, a squash, a sound. Players need to see that a hit landed.</li>
+        <li>Plan to bring it back. Weak monsters show their value when players meet them again at a higher level.</li>
+        <li>Design one variant that breaks the rules. That surprise only works if the rule was clear first.</li>
+      </ol>
+    </div>
+
+    <a class="next reveal" href="why-intro-monsters-exist.html" style="--n: var(--ember)">
+      <div class="eyebrow">Next entry · No. 002</div>
+      <div class="t">Why intro monsters <em>exist</em> →</div>
+    </a>
+  </article>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Bestiary of Whys · Entry No. 001</span>
+      <a href="../">← Back to all entries</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    // Threat dial
+    (() => {
+      const svg = document.getElementById("dial-slime");
+      const ctl = Slime.mount(svg, { hue: 100, followThreatHue: true });
+      const input = document.getElementById("threat");
+      const ro = document.getElementById("readout");
+      const sub = document.getElementById("readout-sub");
+      const set = (id, v, color) => {
+        const fill = document.getElementById("b" + id);
+        fill.style.width = v + "%";
+        fill.style.background = color;
+        document.getElementById("v" + id).textContent = Math.round(v);
+      };
+      const update = () => {
+        const t = input.value / 100;
+        ctl.setThreat(t);
+        const hue = 100 - t * 100;
+        const col = `hsl(${hue} 90% 62%)`;
+        ro.style.color = col;
+        if (t < 0.34) {
+          ro.textContent = "Harmless";
+          sub.textContent = "Round silhouette, open eyes, a smile. The player walks right up to it.";
+        } else if (t < 0.67) {
+          ro.textContent = "Wary";
+          sub.textContent = "A few points and a narrower gaze. The player slows down and watches before committing.";
+        } else {
+          ro.textContent = "Lethal";
+          sub.textContent = "Spikes, a snarl, and a warning color. The player looks for a way around it.";
+        }
+        set(1, 100 - t * 90, col);
+        set(2, 8 + t * 92, col);
+        set(3, 10 + Math.pow(t, 1.4) * 90, col);
+      };
+      input.addEventListener("input", update);
+      update();
+    })();
+
+    // Palette-swap ladder
+    document.querySelectorAll("svg[data-rung]").forEach((svg, i) => {
+      const c = Slime.mount(svg, { hue: Number(svg.dataset.hue) });
+      if (svg.dataset.sat) c.setHue(Number(svg.dataset.hue), Number(svg.dataset.sat));
+    });
+  </script>
+</body>
+</html>

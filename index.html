@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bestiary of Whys — the reasons behind game design</title>
+  <meta name="description" content="A field guide to the reasons behind game design. Why slimes are weak, why intro monsters exist, and other design decisions we take for granted.">
+  <meta name="theme-color" content="#07060d">
+  <meta property="og:title" content="Bestiary of Whys">
+  <meta property="og:description" content="Every monster is an argument. A field guide to the reasons behind game design.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+  <canvas id="spores" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="./">
+      <img src="assets/img/favicon.svg" alt="" width="30" height="30">
+      <span>Bestiary <em>of Whys</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="#entries">Entries</a>
+      <a href="#method">Method</a>
+      <a href="#field-notes">Field notes</a>
+    </div>
+  </nav>
+
+  <header class="hero wrap">
+    <div class="eyebrow reveal">A field guide to game design reasons</div>
+    <h1 class="reveal" style="--d:.1s">Every monster<br>is an <em>argument.</em></h1>
+    <p class="lede reveal" style="--d:.2s">
+      Why is the slime always weak? Why does the first enemy walk slowly toward you
+      and do nothing clever? Nothing in a game is there by accident. This bestiary
+      catalogues the <strong>why</strong> behind the conventions we stopped noticing.
+    </p>
+    <div class="hero-row reveal" style="--d:.3s">
+      <a class="btn" href="essays/why-slimes-are-weak.html">Begin with the slime <span aria-hidden="true">→</span></a>
+      <span class="stat"><b>02</b> entries catalogued &nbsp;·&nbsp; <b>06</b> in the field</span>
+    </div>
+    <svg class="hero-slime reveal" style="--d:.45s" data-slime data-hue="100" role="img" aria-label="A jiggling green slime. Click to poke it."></svg>
+    <div class="scroll-cue" aria-hidden="true"></div>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Shape is a promise</span><span>The first enemy is a teacher</span><span>Weakness is a ruler</span><span>Every telegraph is a kindness</span><span>Cheap to draw, rich to learn</span>
+      <span>Shape is a promise</span><span>The first enemy is a teacher</span><span>Weakness is a ruler</span><span>Every telegraph is a kindness</span><span>Cheap to draw, rich to learn</span>
+    </div>
+  </div>
+
+  <section class="section wrap" id="entries">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow reveal">Catalogued entries</div>
+        <h2 class="reveal" style="--d:.1s">The specimens</h2>
+      </div>
+      <p class="reveal" style="--d:.2s">Each entry takes one convention apart: what it does for the player, what it saves the developer, and what happens when you break it.</p>
+    </div>
+
+    <div class="entries">
+      <a class="card reveal" style="--c: var(--slime)" href="essays/why-slimes-are-weak.html">
+        <div class="card-top"><span>No. 001</span><span class="tag">Monsters</span></div>
+        <div class="card-art"><svg data-slime data-hue="100" aria-hidden="true"></svg></div>
+        <div>
+          <h3>Why slimes are <em>weak</em></h3>
+          <p>Round, soft, slow, and the color of new grass. The slime isn't weak by chance. Every part of it says "safe," and that's exactly the job it's there to do.</p>
+          <span class="read">Read the entry <i>→</i></span>
+        </div>
+      </a>
+
+      <a class="card reveal" style="--c: var(--ember); --d:.12s" href="essays/why-intro-monsters-exist.html">
+        <div class="card-top"><span>No. 002</span><span class="tag">Onboarding</span></div>
+        <div class="card-art">
+          <svg viewBox="0 0 240 200" aria-hidden="true">
+            <defs>
+              <linearGradient id="c2" x1="0" x2="1">
+                <stop offset="0" stop-color="#ffb547"/>
+                <stop offset="1" stop-color="#ff6b8b"/>
+              </linearGradient>
+              <filter id="glow2"><feGaussianBlur stdDeviation="4"/></filter>
+            </defs>
+            <g stroke="rgba(236,230,216,.08)">
+              <line x1="20" y1="170" x2="225" y2="170"/>
+              <line x1="20" y1="30" x2="20" y2="170"/>
+            </g>
+            <path d="M20 165 C60 162 70 150 95 140 S140 110 160 80 S200 40 225 30" fill="none" stroke="url(#c2)" stroke-width="6" filter="url(#glow2)" opacity=".6"/>
+            <path d="M20 165 C60 162 70 150 95 140 S140 110 160 80 S200 40 225 30" fill="none" stroke="url(#c2)" stroke-width="3"/>
+            <circle cx="40" cy="163" r="9" fill="#ffb547"/>
+            <circle cx="40" cy="163" r="18" fill="none" stroke="#ffb547" opacity=".4"><animate attributeName="r" values="10;24;10" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0;.6" dur="2.6s" repeatCount="indefinite"/></circle>
+            <circle cx="95" cy="140" r="5" fill="#ffc979"/>
+            <circle cx="160" cy="80" r="5" fill="#ff8f7a"/>
+            <circle cx="225" cy="30" r="7" fill="#ff6b8b"/>
+            <text x="40" y="190" fill="#8f88a3" font-family="JetBrains Mono" font-size="9" text-anchor="middle" letter-spacing="1.5">YOU ARE HERE</text>
+          </svg>
+        </div>
+        <div>
+          <h3>Why intro monsters <em>exist</em></h3>
+          <p>The first enemy you fight is really a teacher. It shows you the controls, sets your sense of numbers, and lets you win before anything asks you to be good.</p>
+          <span class="read">Read the entry <i>→</i></span>
+        </div>
+      </a>
+
+      <div class="pending-list" id="field-notes">
+        <div class="pending reveal"><div class="num">No. 003 · In the field</div><h4>Why the first weapon is a stick</h4><p>Starting low leaves room to grow, and the upgrade path becomes the story.</p></div>
+        <div class="pending reveal" style="--d:.06s"><div class="num">No. 004 · In the field</div><h4>Why bats are so annoying</h4><p>Erratic flight paths exist to test your aim, not your strength.</p></div>
+        <div class="pending reveal" style="--d:.12s"><div class="num">No. 005 · In the field</div><h4>Why skeletons fall apart</h4><p>A body you can see through shows you its own death animation ahead of time.</p></div>
+        <div class="pending reveal" style="--d:.18s"><div class="num">No. 006 · In the field</div><h4>Why mimics exist</h4><p>Punishing greed to teach you to look before you reach.</p></div>
+        <div class="pending reveal" style="--d:.24s"><div class="num">No. 007 · In the field</div><h4>Why bosses get health bars</h4><p>A long fight needs a visible promise that it will end.</p></div>
+        <div class="pending reveal" style="--d:.3s"><div class="num">No. 008 · In the field</div><h4>Why the first level is a hallway</h4><p>Taking choices away is how you teach the first ones.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap" id="method">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow reveal">How an entry is dissected</div>
+        <h2 class="reveal" style="--d:.1s">Three lenses</h2>
+      </div>
+      <p class="reveal" style="--d:.2s">A convention survives because it pays off in more than one place. We look at it through all three.</p>
+    </div>
+    <div class="method">
+      <div class="method-item reveal"><div class="n">i.</div><h4>The player</h4><p>What does this teach, signal, or make the player feel? What would they misread without it?</p></div>
+      <div class="method-item reveal" style="--d:.1s"><div class="n">ii.</div><h4>The maker</h4><p>What does it cost to build? What constraint (memory, art time, budget) shaped it in the first place?</p></div>
+      <div class="method-item reveal" style="--d:.2s"><div class="n">iii.</div><h4>The break</h4><p>Who subverted it, and why did that only work because the convention was already there?</p></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="big">Nothing is there by accident.</div>
+      <span>Bestiary of Whys · a game design notebook</span>
+      <span>Hand-built, no frameworks · Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
