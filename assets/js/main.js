@@ -242,3 +242,39 @@ window.Slime = (() => {
 document.querySelectorAll("svg[data-slime]").forEach((svg) => {
   window.Slime.mount(svg, { hue: Number(svg.dataset.hue || 100) });
 });
+
+/* ==========================================================
+   Official video embeds — click to load.
+   Usage: <div class="video" data-youtube="VIDEO_ID" data-start="83"
+               data-title="Official trailer: Game name"></div>
+   Nothing loads from YouTube until the reader clicks play, and the
+   player uses the privacy-enhanced youtube-nocookie.com domain.
+   ========================================================== */
+document.querySelectorAll(".video[data-youtube]").forEach((el) => {
+  const id = el.dataset.youtube;
+  if (!/^[\w-]{11}$/.test(id)) return; // not a real YouTube ID yet
+  const start = Math.max(0, parseInt(el.dataset.start || "0", 10) || 0);
+  const title = el.dataset.title || "Official video";
+  const mmss = `${Math.floor(start / 60)}:${String(start % 60).padStart(2, "0")}`;
+
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "video-play";
+  btn.setAttribute("aria-label", `Play video: ${title}`);
+  btn.innerHTML = `
+    <span class="play-icon" aria-hidden="true"></span>
+    <span class="video-title"></span>
+    <span class="video-note">Plays from YouTube${start ? ` · starts at ${mmss}` : ""}</span>`;
+  btn.querySelector(".video-title").textContent = title;
+  el.replaceChildren(btn);
+
+  btn.addEventListener("click", () => {
+    const iframe = document.createElement("iframe");
+    iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&start=${start}`;
+    iframe.title = title;
+    iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    iframe.allowFullscreen = true;
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+    el.replaceChildren(iframe);
+  });
+});

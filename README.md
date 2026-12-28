@@ -54,3 +54,16 @@ All links are relative, so the site works under a project subpath without any co
 | `.takeaways` | Numbered "field notes for designers" box |
 | `<svg data-slime data-hue="100">` | Drop-in animated slime (any hue, 0–360) |
 | `.reveal` + `style="--d:.2s"` | Fade-up on scroll with optional delay |
+| `.figure.media` + `.video[data-youtube]` | Official video that loads only when the reader clicks play |
+| `.figure.media` + `img.press-img` | Official press-kit image with a credit line |
+
+### Showing real games
+
+The drawings are the site's own art. Real game footage and images appear only inside case studies, as evidence for a specific claim, and only from official sources:
+
+- **Video:** embed from the publisher's own YouTube channel. Set `data-start` to the moment that shows your point. Nothing loads from YouTube until the reader clicks, and the player uses the privacy-enhanced `youtube-nocookie.com` domain.
+- **Images:** use the publisher's press or media kit. Save them in `assets/img/press/` as WebP, about 1200px wide.
+- **Always credit** the source in the figure's `.credit` line and link back to it.
+- **Never** copy screenshots from fan wikis, image searches, or other people's videos. If no official material exists, link to it in the text instead.
+
+Copy-ready examples of both are commented out in `essays/_template.html`.
