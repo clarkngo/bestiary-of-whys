@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why skeletons fall apart — Bestiary of Whys</title>
+  <meta name="description" content="Why skeletons collapse into a pile of bones, and why they so often get back up. Readable anatomy, bloodless combat, and enemies that teach you to change tools.">
+  <meta name="theme-color" content="#07060d">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="--accent: var(--bone)">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"></div>
+  <canvas id="spores" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="../">
+      <img src="../assets/img/favicon.svg" alt="" width="30" height="30">
+      <span>Bestiary <em>of Whys</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="../#entries">All entries</a>
+      <a href="why-bats-are-so-annoying.html">← Previous</a>
+      <a href="why-mimics-exist.html">Next →</a>
+    </div>
+  </nav>
+
+  <header class="essay-hero wrap">
+    <div>
+      <div class="eyebrow reveal">Entry No. 005 · Monsters</div>
+      <h1 class="reveal" style="--d:.1s">Why skeletons <em>fall apart</em></h1>
+      <p class="dek reveal" style="--d:.2s">Hit one and it collapses into a pile of bones. Wait a moment and it might stand back up. The skeleton is a body you can read at a glance, and a lesson about using the right tool.</p>
+      <div class="meta reveal" style="--d:.3s">
+        <span>Lens <b>Readability</b></span>
+        <span>Lens <b>Tone</b></span>
+        <span>Lens <b>Rules</b></span>
+        <span>Read <b>8 min</b></span>
+      </div>
+    </div>
+    <div class="specimen reveal" style="--d:.2s">
+      <span class="label l1">Specimen 005</span>
+      <span class="label l2">It gets back up</span>
+      <span class="label l3">Weak to: blunt</span>
+      <span class="label l4">Blood: none</span>
+      <svg class="skull-hero" viewBox="0 0 200 200" role="img" aria-label="A skull with softly glowing blue eye sockets.">
+        <defs>
+          <radialGradient id="skullG" cx="40%" cy="30%" r="80%">
+            <stop offset="0" stop-color="#fffaf0"/>
+            <stop offset=".6" stop-color="#e8dcc0"/>
+            <stop offset="1" stop-color="#9c8f72"/>
+          </radialGradient>
+          <filter id="eyeGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+        </defs>
+        <ellipse cx="100" cy="182" rx="54" ry="7" fill="#000" opacity=".35"/>
+        <g class="skull-bob">
+          <path d="M100 30 C142 30 164 58 162 92 C161 112 152 122 146 128 L146 144 C146 152 140 156 132 156 L68 156 C60 156 54 152 54 144 L54 128 C48 122 39 112 38 92 C36 58 58 30 100 30 Z" fill="url(#skullG)"/>
+          <path d="M76 140 L76 156 M90 142 L90 158 M104 142 L104 158 M118 140 L118 156" stroke="#9c8f72" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M100 112 L92 128 L108 128 Z" fill="#2a2418"/>
+          <ellipse class="socket" cx="78" cy="96" rx="15" ry="17" fill="#15110c"/>
+          <ellipse class="socket" cx="122" cy="96" rx="15" ry="17" fill="#15110c"/>
+          <g class="eyes">
+            <circle cx="78" cy="98" r="6" fill="#6fd3ff" filter="url(#eyeGlow)"/>
+            <circle cx="122" cy="98" r="6" fill="#6fd3ff" filter="url(#eyeGlow)"/>
+            <circle cx="78" cy="98" r="3" fill="#e6f8ff"/>
+            <circle cx="122" cy="98" r="3" fill="#e6f8ff"/>
+          </g>
+          <path d="M68 52 C78 42 92 38 104 40" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".6"/>
+          <path d="M140 66 L132 74 L136 82" stroke="#9c8f72" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+  </header>
+
+  <article class="article wrap">
+    <p class="reveal">Skeletons are everywhere in games: in crypts, in castles, on the decks of ghost ships. They swing rusty swords, hide behind wooden shields, and when you finally hit them hard enough, they do something no other enemy does. <strong>They come apart.</strong> The skull bounces off, the ribs scatter, and the whole thing drops into a pile of bones. Sometimes, a few seconds later, the pile pulls itself back together.</p>
+
+    <p class="reveal">That collapse is one of the most useful pieces of feedback in game design. To see why, start with the body itself.</p>
+
+    <h2 class="reveal"><span class="k">I · Readability</span>A body you can see through</h2>
+
+    <p class="reveal">A skeleton is a person with everything but the structure removed. That makes it unusually easy to read. You can see exactly where its arms are, which way it's facing, and what it's holding. There's no armor or cloth hiding a wind-up. When its sword arm pulls back, you see the bone move.</p>
+
+    <p class="reveal">Its death is just as easy to read. Most enemies die by playing an animation, fading out, or turning into smoke. A skeleton <strong>falls apart</strong>, and a pile of bones on the floor clearly means "defeated" in any language. That collapse is also cheap to make: the body is already in pieces, so the game only has to let them drop.</p>
+
+    <p class="reveal">Try it below. Pick a weapon and strike. Watch what happens next, because each weapon teaches something different.</p>
+
+    <figure class="figure wide reveal">
+      <div class="stage">
+        <svg id="skel" viewBox="0 0 400 320" role="img" aria-label="A skeleton warrior that collapses when struck and may reassemble.">
+          <defs>
+            <filter id="sEye" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+          </defs>
+          <line x1="40" y1="292" x2="360" y2="292" stroke="rgba(236,230,216,.18)"/>
+          <ellipse cx="200" cy="294" rx="70" ry="6" fill="#000" opacity=".35"/>
+          <g stroke="#e8dcc0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="7">
+            <g class="bone" data-cy="248"><path d="M188 196 L180 246 L178 288 L166 290"/></g>
+            <g class="bone" data-cy="248"><path d="M212 196 L220 246 L222 288 L234 290"/></g>
+            <g class="bone" data-cy="196"><path d="M182 198 C190 188 210 188 218 198 C214 206 186 206 182 198 Z" fill="#e8dcc0" stroke-width="4"/></g>
+            <g class="bone" data-cy="145"><path d="M200 96 L200 190" stroke-width="5" stroke-dasharray="2 7"/></g>
+            <g class="bone" data-cy="135" stroke-width="4">
+              <path d="M200 112 C178 112 174 124 180 130"/><path d="M200 112 C222 112 226 124 220 130"/>
+              <path d="M200 126 C176 126 172 140 180 146"/><path d="M200 126 C224 126 228 140 220 146"/>
+              <path d="M200 140 C180 140 178 152 184 158"/><path d="M200 140 C220 140 222 152 216 158"/>
+            </g>
+            <g class="bone" data-cy="140"><path d="M176 106 L156 146 L150 186"/><circle cx="150" cy="190" r="4" fill="#e8dcc0" stroke-width="2"/></g>
+            <g class="bone" data-cy="140">
+              <path d="M224 106 L246 144 L262 170"/>
+              <path d="M262 170 L300 96" stroke="#9aa3b0" stroke-width="5"/>
+              <path d="M252 162 L272 178" stroke="#7d8796" stroke-width="5"/>
+            </g>
+            <g class="bone" data-cy="66">
+              <path d="M200 40 C220 40 230 54 229 70 C228 80 222 86 218 88 L218 94 L182 94 L182 88 C178 86 172 80 171 70 C170 54 180 40 200 40 Z" fill="#e8dcc0" stroke-width="3"/>
+              <ellipse cx="190" cy="68" rx="6" ry="7" fill="#15110c" stroke="none"/>
+              <ellipse cx="210" cy="68" rx="6" ry="7" fill="#15110c" stroke="none"/>
+              <circle class="seye" cx="190" cy="69" r="3" fill="#6fd3ff" stroke="none" filter="url(#sEye)"/>
+              <circle class="seye" cx="210" cy="69" r="3" fill="#6fd3ff" stroke="none" filter="url(#sEye)"/>
+            </g>
+          </g>
+          <g id="dust"></g>
+        </svg>
+        <div class="msg" id="skel-msg">Choose a weapon and strike</div>
+      </div>
+      <div class="controls">
+        <div>
+          <div class="eyebrow" style="margin-bottom:.7rem">Weapon</div>
+          <div class="seg" id="skel-weapon" role="group" aria-label="Weapon">
+            <button type="button" data-w="blade" aria-pressed="true">Blade</button>
+            <button type="button" data-w="blunt" aria-pressed="false">Blunt</button>
+            <button type="button" data-w="holy" aria-pressed="false">Holy</button>
+          </div>
+        </div>
+        <button type="button" class="act" id="skel-strike">Strike</button>
+      </div>
+      <p class="verdict" id="skel-verdict"></p>
+      <figcaption><b>Fig. 1 · The collapse</b><span>The same enemy reacts differently to each tool. The reaction itself tells the player which tool the game wants them to use.</span></figcaption>
+    </figure>
+
+    <p class="pull reveal">When a skeleton gets back up, the game is telling you something: your weapon works, but it isn't the right one.</p>
+
+    <h2 class="reveal"><span class="k">II · Tone</span>Combat without blood</h2>
+
+    <p class="reveal">Skeletons also solve a tone problem. Fighting human-shaped enemies is one of the most natural things a combat game can offer, because they hold weapons, block, and fight the way you do. But hitting a human enemy brings questions about blood, injury, and how violent the game feels. That affects how a game is rated and who it's for.</p>
+
+    <p class="reveal">A skeleton has a human shape with none of the gore. There's no blood, no wound, nothing that suffers. It's already dead, so defeating it feels like putting it to rest rather than hurting someone. That's a big reason skeletons, along with other undead and robots, show up in games aimed at every age: they give designers a humanoid fighter without the weight of hurting a person.</p>
+
+    <h2 class="reveal"><span class="k">III · Mirror</span>The first enemy that fights like you</h2>
+
+    <p class="reveal">Because it's shaped like a person, a skeleton can use the same equipment as the player: a sword, a shield, a bow. That makes it a natural teacher for more advanced combat. It's often one of the first enemies that <strong>blocks</strong>, so it teaches the player to wait for an opening, break a guard, or circle behind. The slime taught you to hit. The skeleton teaches you to hit something that defends itself.</p>
+
+    <h2 class="reveal"><span class="k">IV · Rules</span>Getting back up</h2>
+
+    <p class="reveal">The most interesting thing about skeletons is that they often don't stay down. In many games, a skeleton that falls apart will slowly pull itself back together unless you finish it properly. That isn't just spooky. It's a <strong>rule</strong>, and the reassembly is how the game teaches it without a single line of text.</p>
+
+    <p class="reveal">The first time a skeleton stands back up, the player learns that damage alone isn't enough. Something else matters: a blunt weapon that shatters bone, holy or fire damage that ends the undead, a finishing move, or simply leaving the area quickly. The enemy is turning the player's attention toward their own toolkit.</p>
+
+    <div class="note history reveal">
+      <div class="h">Historical note</div>
+      <p>In <strong>Dark Souls (2011)</strong>, the skeletons in the Catacombs keep reassembling after you defeat them. They stay down only once you defeat the necromancers who raise them, or if you're using a divine weapon. The area teaches the rule the hard way: endless skeletons until the player stops swinging and looks for the cause.</p>
+    </div>
+
+    <div class="note reveal">
+      <div class="h">Design lens</div>
+      <p>An enemy that comes back is a question, not a punishment. Make sure the answer exists, can be found nearby, and feels obvious once the player sees it. Otherwise "it got back up" turns into "this game is unfair."</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">V · Place</span>Skeletons mean the past</h2>
+
+    <p class="reveal">Like bats, skeletons tell you where you are. They belong to crypts, tombs, old battlefields, and sunken ships, places where something happened a long time ago. A room full of skeletons in rusted armor tells a story about a war or a curse without a word of dialogue. They're the most efficient way for an environment to say "people died here, long ago."</p>
+
+    <h2 class="reveal"><span class="k">VI · The break</span>Friendly bones</h2>
+
+    <p class="reveal">Because a skeleton is so clearly a person underneath, it's easy to give one a personality. Games often play skeletons for comedy: they lose their heads, chase their own bones, or get knocked into a heap and complain about it. Some go further and make skeletons friends instead of enemies.</p>
+
+    <div class="note counter reveal">
+      <div class="h">Counterexample</div>
+      <p><strong>Undertale (2015)</strong> features two skeleton brothers who are among the game's most loved characters, one boastful and one laid-back, and neither is a typical enemy. The joke works because players expect skeletons to be mindless undead soldiers. The same readable, human shape that makes a skeleton a good enemy also makes it easy to like.</p>
+    </div>
+
+    <p class="reveal">So skeletons fall apart because it's the clearest way for an enemy to be defeated. Their bodies are easy to read, their deaths are obvious, they give designers human-shaped combat without blood, and when they get back up, they teach the player that the right tool matters more than raw damage.</p>
+
+    <div class="takeaways reveal">
+      <div class="eyebrow">Field notes for designers</div>
+      <h3>Designing undead that teach</h3>
+      <ol>
+        <li>Use the collapse as feedback. A visible "defeated" state is clearer than any health bar.</li>
+        <li>Let the skeleton block. A humanoid enemy is the natural place to teach guards and openings.</li>
+        <li>If it reassembles, make the counter findable nearby: a blunt weapon, fire, or a source to destroy.</li>
+        <li>Make the first reassembly slow and obvious so the player watches it happen and asks why.</li>
+        <li>Use skeletons to tell the history of a place. Their armor, weapons, and positions are set dressing.</li>
+      </ol>
+    </div>
+
+    <a class="next reveal" href="why-mimics-exist.html" style="--n: var(--rose)">
+      <div class="eyebrow">Next entry · No. 006</div>
+      <div class="t">Why mimics <em>exist</em> →</div>
+    </a>
+  </article>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Bestiary of Whys · Entry No. 005</span>
+      <a href="../">← Back to all entries</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    (() => {
+      const svg = document.getElementById("skel");
+      const bones = [...svg.querySelectorAll(".bone")];
+      const eyes = svg.querySelectorAll(".seye");
+      const dust = document.getElementById("dust");
+      const msg = document.getElementById("skel-msg");
+      const verdict = document.getElementById("skel-verdict");
+      const strikeBtn = document.getElementById("skel-strike");
+      const btns = document.querySelectorAll("#skel-weapon button");
+      const FLOOR = 284;
+      let weapon = "blade", busy = false, timer;
+
+      const notes = {
+        blade: "<b>Blade.</b> It collapses, then pulls itself back together. Cutting works, but it isn't enough. The game wants you to try something else.",
+        blunt: "<b>Blunt.</b> The bones scatter and stay down. A hammer or club breaks what a sword only cuts apart.",
+        holy: "<b>Holy.</b> The bones turn to dust. Holy, fire, or magic damage often ends the undead for good.",
+      };
+
+      btns.forEach((b) => b.addEventListener("click", () => {
+        weapon = b.dataset.w;
+        btns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        verdict.innerHTML = notes[weapon];
+        reset(true);
+      }));
+
+      bones.forEach((b) => {
+        b.style.transformBox = "fill-box";
+        b.style.transformOrigin = "center";
+        b.style.transition = "transform .7s cubic-bezier(.3,1.4,.5,1), opacity .8s";
+      });
+
+      function reset(instant) {
+        clearTimeout(timer);
+        busy = false;
+        dust.innerHTML = "";
+        bones.forEach((b) => {
+          if (instant) { b.style.transition = "none"; }
+          b.style.transform = "";
+          b.style.opacity = "1";
+          if (instant) { void b.getBBox(); requestAnimationFrame(() => (b.style.transition = "transform .7s cubic-bezier(.3,1.4,.5,1), opacity .8s")); }
+        });
+        eyes.forEach((e) => (e.style.opacity = "1"));
+        msg.textContent = "Choose a weapon and strike";
+        strikeBtn.textContent = "Strike";
+      }
+
+      function collapse(spread) {
+        bones.forEach((b, i) => {
+          const bb = b.getBBox();
+          const cy = bb.y + bb.height / 2;
+          const dx = (Math.random() - 0.5) * spread + (i - bones.length / 2) * 6;
+          // Tall pieces land lying flat; short ones (skull, pelvis) just tumble
+          const flat = bb.height > bb.width;
+          const rot = flat
+            ? (Math.random() < 0.5 ? -1 : 1) * (84 + Math.random() * 12)
+            : (Math.random() - 0.5) * 50;
+          const settle = (flat ? bb.width : bb.height) / 2 + 2;
+          const drop = Math.max(0, FLOOR + 6 - cy - settle);
+          b.style.transform = `translate(${dx}px, ${drop}px) rotate(${rot}deg) scale(.92)`;
+        });
+        eyes.forEach((e) => (e.style.opacity = "0"));
+      }
+
+      function puff() {
+        for (let i = 0; i < 26; i++) {
+          const c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+          const x = 150 + Math.random() * 100, y = 60 + Math.random() * 220;
+          c.setAttribute("cx", x); c.setAttribute("cy", y);
+          c.setAttribute("r", 2 + Math.random() * 4);
+          c.setAttribute("fill", "#fff6dd");
+          c.style.transition = "transform 1.6s ease-out, opacity 1.6s ease-out";
+          dust.appendChild(c);
+          requestAnimationFrame(() => {
+            c.style.transform = `translate(${(Math.random() - 0.5) * 80}px, ${-40 - Math.random() * 80}px)`;
+            c.style.opacity = "0";
+          });
+        }
+      }
+
+      strikeBtn.addEventListener("click", () => {
+        if (busy) { reset(false); return; }
+        busy = true;
+        strikeBtn.textContent = "Reset";
+        if (weapon === "blade") {
+          collapse(60);
+          msg.textContent = "It fell apart…";
+          timer = setTimeout(() => {
+            msg.textContent = "…and it's getting back up";
+            bones.forEach((b) => { b.style.transition = "transform 1.4s cubic-bezier(.6,0,.3,1)"; b.style.transform = ""; });
+            eyes.forEach((e) => (e.style.opacity = "1"));
+            timer = setTimeout(() => {
+              busy = false;
+              strikeBtn.textContent = "Strike";
+              bones.forEach((b) => (b.style.transition = "transform .7s cubic-bezier(.3,1.4,.5,1), opacity .8s"));
+            }, 1500);
+          }, 1700);
+        } else if (weapon === "blunt") {
+          collapse(220);
+          msg.textContent = "Shattered. It stays down.";
+        } else {
+          collapse(40);
+          setTimeout(() => {
+            puff();
+            bones.forEach((b) => (b.style.opacity = "0"));
+          }, 450);
+          msg.textContent = "Turned to dust";
+        }
+      });
+
+      verdict.innerHTML = notes.blade;
+    })();
+  </script>
+</body>
+</html>

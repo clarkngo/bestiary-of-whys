@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why bosses get health bars — Bestiary of Whys</title>
+  <meta name="description" content="A long fight needs a visible promise that it will end. Why bosses get big health bars, phase markers, and names, and what games do instead when they hide them.">
+  <meta name="theme-color" content="#07060d">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="--accent: var(--gold)">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"></div>
+  <canvas id="spores" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="../">
+      <img src="../assets/img/favicon.svg" alt="" width="30" height="30">
+      <span>Bestiary <em>of Whys</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="../#entries">All entries</a>
+      <a href="why-mimics-exist.html">← Previous</a>
+      <a href="why-the-first-level-is-a-hallway.html">Next →</a>
+    </div>
+  </nav>
+
+  <header class="essay-hero wrap">
+    <div>
+      <div class="eyebrow reveal">Entry No. 007 · Systems</div>
+      <h1 class="reveal" style="--d:.1s">Why bosses get <em>health bars</em></h1>
+      <p class="dek reveal" style="--d:.2s">A long fight needs a visible promise that it will end. The boss bar turns effort into progress, splits a fight into acts, and tells you, before the first hit, that this one matters.</p>
+      <div class="meta reveal" style="--d:.3s">
+        <span>Lens <b>Progress</b></span>
+        <span>Lens <b>Pacing</b></span>
+        <span>Lens <b>Ceremony</b></span>
+        <span>Read <b>8 min</b></span>
+      </div>
+    </div>
+    <div class="specimen reveal" style="--d:.2s">
+      <span class="label l1">Specimen 007</span>
+      <span class="label l2">A promise of an end</span>
+      <span class="label l3">Phases: 3</span>
+      <span class="label l4">HP: 68%</span>
+      <svg class="bar-hero" viewBox="0 0 200 200" role="img" aria-label="A large ornate boss health bar, two thirds full, with phase notches.">
+        <defs>
+          <linearGradient id="bhp" x1="0" x2="1">
+            <stop offset="0" stop-color="#ff4d6d"/>
+            <stop offset="1" stop-color="#ff6b8b"/>
+          </linearGradient>
+          <filter id="bglow" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="4"/></filter>
+        </defs>
+        <text x="100" y="78" text-anchor="middle" fill="#ece6d8" font-family="Fraunces" font-size="17" font-style="italic">The Hollow Sovereign</text>
+        <text x="100" y="62" text-anchor="middle" fill="#ffd36e" font-family="JetBrains Mono" font-size="7" letter-spacing="2.5">BOSS</text>
+        <path d="M14 96 L22 88 L178 88 L186 96 L178 104 L22 104 Z" fill="none" stroke="#ffd36e" stroke-width="1.5" opacity=".8"/>
+        <rect x="24" y="91" width="152" height="10" rx="1" fill="rgba(236,230,216,.08)"/>
+        <rect class="bh-trail" x="24" y="91" width="118" height="10" rx="1" fill="#ffd36e" opacity=".55"/>
+        <rect class="bh-hp" x="24" y="91" width="104" height="10" rx="1" fill="url(#bhp)"/>
+        <rect x="24" y="91" width="104" height="10" fill="url(#bhp)" filter="url(#bglow)" opacity=".7"/>
+        <rect x="74" y="89" width="2" height="14" fill="#07060d"/>
+        <rect x="124" y="89" width="2" height="14" fill="#07060d"/>
+        <path d="M100 116 L104 124 L100 132 L96 124 Z" fill="#ffd36e" opacity=".8"/>
+        <text x="100" y="152" text-anchor="middle" fill="#8f88a3" font-family="JetBrains Mono" font-size="7" letter-spacing="2">PHASE II</text>
+      </svg>
+    </div>
+  </header>
+
+  <article class="article wrap">
+    <p class="reveal">A boss fight can last ten minutes. You dodge the same sweep for the twentieth time, land a hit, back away, heal, try again. Without some sign of progress, that's indistinguishable from failing. <strong>The boss health bar is the sign.</strong> It's a long strip at the edge of the screen that tells you, with every hit, that this is going somewhere.</p>
+
+    <p class="reveal">Ordinary enemies rarely get a bar like this. Bosses almost always do. That difference isn't an accident. It comes from what a long fight needs and what a bar can provide.</p>
+
+    <h2 class="reveal"><span class="k">I · Progress</span>A promise that it will end</h2>
+
+    <p class="reveal">Long tasks feel bearable when you can see the end coming. A progress bar on a download does the same job. Without one, waiting feels endless, even if it takes the same time. A boss fight is a long, repetitive task under stress, so it needs that reassurance more than almost anything else in a game.</p>
+
+    <p class="reveal">The bar turns invisible effort into visible progress. A hit that took perfect timing becomes a chunk off the bar, and the player sees it immediately. That matters most when things are going badly: if you're at low health but the boss is at a quarter, you push on. If you can't tell, you might give up one hit away from winning.</p>
+
+    <p class="reveal">Try it. Attack the boss below with the bar shown, then hide it and fight again. Then try the third option, where the boss's body shows the damage instead.</p>
+
+    <figure class="figure wide reveal">
+      <div class="stage">
+        <div style="padding: 1.4rem 1.6rem 0">
+          <div class="bossbar" id="bossbar">
+            <div class="name"><span>The Hollow Sovereign</span><small id="phase-label">Phase I</small></div>
+            <div class="track">
+              <div class="trail" id="trail"></div>
+              <div class="hp" id="hp"></div>
+              <div class="notch" style="left:33.33%"></div>
+              <div class="notch" style="left:66.66%"></div>
+            </div>
+          </div>
+        </div>
+        <svg id="boss" viewBox="0 0 600 280" role="img" aria-label="A large crystal golem boss.">
+          <defs>
+            <linearGradient id="crys" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" style="stop-color:hsl(var(--bh, 265) 90% 82%)"/>
+              <stop offset=".5" style="stop-color:hsl(var(--bh, 265) 70% 58%)"/>
+              <stop offset="1" style="stop-color:hsl(var(--bh, 265) 60% 26%)"/>
+            </linearGradient>
+            <radialGradient id="core" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#fff"/>
+              <stop offset=".4" stop-color="#ffd36e"/>
+              <stop offset="1" stop-color="#ffd36e" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <ellipse cx="300" cy="258" rx="130" ry="10" fill="#000" opacity=".4"/>
+          <g id="boss-body">
+            <g class="float-a"><path d="M150 120 L176 96 L196 128 L170 154 Z" fill="url(#crys)" opacity=".9"/></g>
+            <g class="float-b"><path d="M450 120 L424 96 L404 128 L430 154 Z" fill="url(#crys)" opacity=".9"/></g>
+            <path d="M300 30 L384 84 L384 190 L300 248 L216 190 L216 84 Z" fill="url(#crys)"/>
+            <path d="M300 30 L300 248 M216 84 L384 190 M384 84 L216 190" stroke="rgba(255,255,255,.18)" stroke-width="1.5"/>
+            <circle cx="300" cy="138" r="30" fill="url(#core)"/>
+            <circle cx="300" cy="138" r="9" fill="#fff"/>
+            <g stroke="#0b0a12" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path class="crack" data-at="75" d="M240 92 L262 118 L254 140 L274 160"/>
+              <path class="crack" data-at="55" d="M362 100 L344 128 L356 150 L338 176"/>
+              <path class="crack" data-at="35" d="M300 40 L292 70 L306 92 L296 112"/>
+              <path class="crack" data-at="15" d="M228 178 L256 186 L270 214 L300 222 L322 240"/>
+            </g>
+          </g>
+          <g id="dmg-layer" font-family="JetBrains Mono" font-size="18" fill="#ffd36e" text-anchor="middle"></g>
+        </svg>
+        <div class="msg" id="boss-msg" style="top:auto;bottom:2.6rem"></div>
+      </div>
+      <div class="controls">
+        <div>
+          <div class="eyebrow" style="margin-bottom:.7rem">What the player sees</div>
+          <div class="seg" id="boss-mode" role="group" aria-label="What the player sees">
+            <button type="button" data-m="bar" aria-pressed="true">Health bar</button>
+            <button type="button" data-m="none" aria-pressed="false">Nothing</button>
+            <button type="button" data-m="body" aria-pressed="false">Damage on body</button>
+          </div>
+        </div>
+        <div class="score">
+          <span>Hits<b id="boss-hits">0</b></span>
+        </div>
+        <button type="button" class="act" id="boss-attack">Attack</button>
+      </div>
+      <p class="verdict" id="boss-verdict"></p>
+      <figcaption><b>Fig. 1 · Same fight, three views</b><span>The boss takes the same number of hits in every mode. Only the information changes, and it changes how long the fight feels.</span></figcaption>
+    </figure>
+
+    <p class="pull reveal">Without a bar, the twentieth hit feels exactly like the first. With one, it feels like you're almost there.</p>
+
+    <h2 class="reveal"><span class="k">II · Feedback</span>How much did that hit do?</h2>
+
+    <p class="reveal">A boss bar also answers a smaller question: <em>did that work?</em> Bosses often barely react to normal hits, because staggering on every hit would make them easy. The bar fills that gap. Each chunk confirms the hit landed and shows how much it did, so the player can compare attacks and learn which ones are worth the risk.</p>
+
+    <p class="reveal">Many games add a <strong>trailing bar</strong>: a lighter chunk that lingers for a moment before draining away, as in the figure above. It shows the size of the last hit at a glance. A big combo leaves a big trail. It's a small detail, and it makes damage feel much more satisfying.</p>
+
+    <h2 class="reveal"><span class="k">III · Pacing</span>A fight in three acts</h2>
+
+    <p class="reveal">Long fights are often split into <strong>phases</strong>. At certain points the boss changes: it gets faster, uses new attacks, or transforms. Marking those points on the bar with notches, or changing the bar's color, lets the player see a change coming.</p>
+
+    <p class="reveal">That turns the bar into a map of the fight. Players save their healing items for the last phase, use their strongest attacks to push past a threshold, or brace as the bar nears a notch. The fight becomes a story with acts, and the bar shows the reader where they are in it.</p>
+
+    <div class="note reveal">
+      <div class="h">Design lens</div>
+      <p>Put phase changes where the player can see them coming. A surprise transformation at a random point feels unfair. One at a marked notch feels like a climax.</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">IV · Ceremony</span>The bar means "this matters"</h2>
+
+    <p class="reveal">Before a single hit lands, the bar has already done something. When a large, named bar slides onto the screen, often with music changing at the same moment, the player knows this isn't an ordinary enemy. The bar is part of the boss's entrance. It announces the stakes.</p>
+
+    <p class="reveal">That's also why regular enemies usually don't get one. If every enemy had a big named bar, it would stop meaning anything. Keeping it for bosses makes it a signal: <em>pay attention, this is a test.</em></p>
+
+    <h2 class="reveal"><span class="k">V · Honesty</span>Bars that bend the truth</h2>
+
+    <p class="reveal">Health bars look precise, but they don't always tell the exact truth. Developers have openly described tuning health so that fights feel more dramatic: making the last sliver of a player's health last a bit longer than it looks, or adjusting when damage feels big. The goal isn't to deceive. It's to make the fight <em>feel</em> the way the numbers are supposed to feel.</p>
+
+    <div class="note history reveal">
+      <div class="h">Why this works</div>
+      <p>Players judge a fight by how close it felt, not by the exact numbers. A boss that dies just as the player is about to die makes a better memory than one that dies with the player at full health, even if the fights were almost the same. Small adjustments that push fights toward those moments make the bar a storytelling tool, not just a readout.</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">VI · The break</span>Bosses without bars</h2>
+
+    <p class="reveal">Some games remove the boss bar on purpose. A bar is a piece of interface sitting on top of the world, and it reminds you that you're looking at numbers. Games that care about immersion sometimes show damage on the boss instead: cracks spreading through armor, a limp, pieces breaking off, a change in how it moves.</p>
+
+    <div class="note counter reveal">
+      <div class="h">Counterexample</div>
+      <p>Hiding the bar only works if the boss's body clearly shows the damage. Try the "Damage on body" view in the figure: the cracks do the bar's job. Without them, as in the "Nothing" view, the fight feels endless, and players are left guessing whether they're making progress at all.</p>
+    </div>
+
+    <p class="reveal">So bosses get health bars because long fights need a visible promise that they will end. The bar confirms every hit, shows how big it was, maps out the phases, and announces that this fight matters. When a game removes it, the boss's body has to do all of that instead.</p>
+
+    <div class="takeaways reveal">
+      <div class="eyebrow">Field notes for designers</div>
+      <h3>Designing a boss bar</h3>
+      <ol>
+        <li>Show progress on every hit. A long fight with no visible progress feels like failure.</li>
+        <li>Use a trailing chunk so players can see how big each hit was.</li>
+        <li>Mark phase thresholds so transformations feel earned, not random.</li>
+        <li>Save the big named bar for bosses. It only means something if it's rare.</li>
+        <li>If you hide the bar, show damage on the body in clear, distinct stages.</li>
+      </ol>
+    </div>
+
+    <a class="next reveal" href="why-the-first-level-is-a-hallway.html" style="--n: var(--sky)">
+      <div class="eyebrow">Next entry · No. 008</div>
+      <div class="t">Why the first level is a <em>hallway</em> →</div>
+    </a>
+  </article>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Bestiary of Whys · Entry No. 007</span>
+      <a href="../">← Back to all entries</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    (() => {
+      const bar = document.getElementById("bossbar");
+      const hpEl = document.getElementById("hp");
+      const trail = document.getElementById("trail");
+      const phaseLabel = document.getElementById("phase-label");
+      const body = document.getElementById("boss-body");
+      const svg = document.getElementById("boss");
+      const cracks = [...svg.querySelectorAll(".crack")];
+      const layer = document.getElementById("dmg-layer");
+      const msg = document.getElementById("boss-msg");
+      const hitsEl = document.getElementById("boss-hits");
+      const verdict = document.getElementById("boss-verdict");
+      const attack = document.getElementById("boss-attack");
+      const btns = document.querySelectorAll("#boss-mode button");
+      const HUES = [265, 200, 345];
+      let hp = 100, hits = 0, mode = "bar", phase = 0, done = false;
+
+      const notes = {
+        bar: "<b>Health bar.</b> Every hit takes a visible chunk, the trailing bar shows its size, and the notches tell you a change is coming.",
+        none: "<b>Nothing.</b> The boss barely reacts and nothing tells you how close you are. Count how long it takes before you start to doubt you're doing damage.",
+        body: "<b>Damage on body.</b> No bar, but cracks spread as the boss weakens. You can still read your progress, and the screen stays clean.",
+      };
+
+      function render() {
+        hpEl.style.width = hp + "%";
+        setTimeout(() => (trail.style.width = hp + "%"), 30);
+        bar.classList.toggle("hidden", mode !== "bar");
+        bar.style.opacity = mode === "bar" ? "1" : "0.0";
+        cracks.forEach((c) => {
+          c.style.transition = "opacity .4s";
+          c.style.opacity = mode === "body" && hp <= +c.dataset.at ? "1" : "0";
+        });
+        hitsEl.textContent = hits;
+      }
+
+      function reset() {
+        hp = 100; hits = 0; phase = 0; done = false;
+        trail.style.transition = "none"; trail.style.width = "100%";
+        requestAnimationFrame(() => (trail.style.transition = ""));
+        svg.style.setProperty("--bh", HUES[0]);
+        phaseLabel.textContent = "Phase I";
+        body.style.opacity = "1";
+        attack.textContent = "Attack";
+        msg.textContent = "";
+        render();
+      }
+
+      function floatDmg(n) {
+        const t = document.createElementNS("http://www.w3.org/2000/svg", "text");
+        t.setAttribute("x", 300 + (Math.random() - 0.5) * 120);
+        t.setAttribute("y", 110 + Math.random() * 40);
+        t.textContent = n;
+        t.style.transition = "transform .9s ease-out, opacity .9s ease-out";
+        layer.appendChild(t);
+        requestAnimationFrame(() => { t.style.transform = "translateY(-40px)"; t.style.opacity = "0"; });
+        setTimeout(() => t.remove(), 950);
+      }
+
+      attack.addEventListener("click", () => {
+        if (done) { reset(); return; }
+        const dmg = 2.6 + Math.random() * 1.6;
+        hp = Math.max(0, hp - dmg);
+        hits++;
+        if (mode !== "none") floatDmg(Math.round(dmg * 10));
+        body.animate(
+          [{ transform: "translate(0,0)", filter: "brightness(1.8)" }, { transform: "translate(6px,-2px)" }, { transform: "translate(-4px,1px)" }, { transform: "translate(0,0)", filter: "brightness(1)" }],
+          { duration: 220, easing: "ease-out" }
+        );
+        const newPhase = hp <= 33.33 ? 2 : hp <= 66.66 ? 1 : 0;
+        if (newPhase !== phase) {
+          phase = newPhase;
+          svg.style.setProperty("--bh", HUES[phase]);
+          phaseLabel.textContent = ["Phase I", "Phase II", "Phase III"][phase];
+          msg.textContent = mode === "none" ? "" : phase === 1 ? "It shifts its form…" : "Final phase!";
+        } else if (hits % 3 === 0) {
+          msg.textContent = "";
+        }
+        if (hp <= 0) {
+          done = true;
+          body.animate([{ opacity: 1, transform: "scale(1)" }, { opacity: 0, transform: "scale(1.15)" }], { duration: 700, fill: "forwards" });
+          msg.textContent = `Defeated in ${hits} hits`;
+          attack.textContent = "Fight again";
+        }
+        render();
+      });
+
+      btns.forEach((b) => b.addEventListener("click", () => {
+        mode = b.dataset.m;
+        btns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        verdict.innerHTML = notes[mode];
+        body.getAnimations().forEach((a) => a.cancel());
+        reset();
+      }));
+
+      verdict.innerHTML = notes.bar;
+      reset();
+    })();
+  </script>
+</body>
+</html>

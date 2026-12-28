@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why bats are so annoying — Bestiary of Whys</title>
+  <meta name="description" content="Bats are weak, erratic, and infuriating, on purpose. Why games use small flying enemies to test your aim instead of your strength.">
+  <meta name="theme-color" content="#07060d">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="--accent: var(--violet)">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"></div>
+  <canvas id="spores" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="../">
+      <img src="../assets/img/favicon.svg" alt="" width="30" height="30">
+      <span>Bestiary <em>of Whys</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="../#entries">All entries</a>
+      <a href="why-the-first-weapon-is-a-stick.html">← Previous</a>
+      <a href="why-skeletons-fall-apart.html">Next →</a>
+    </div>
+  </nav>
+
+  <header class="essay-hero wrap">
+    <div>
+      <div class="eyebrow reveal">Entry No. 004 · Monsters</div>
+      <h1 class="reveal" style="--d:.1s">Why bats are so <em>annoying</em></h1>
+      <p class="dek reveal" style="--d:.2s">One hit kills them, and you still miss three times. The bat isn't a test of strength. It's a test of aim, and it's annoying on purpose.</p>
+      <div class="meta reveal" style="--d:.3s">
+        <span>Lens <b>Aim</b></span>
+        <span>Lens <b>Rhythm</b></span>
+        <span>Lens <b>Terrain</b></span>
+        <span>Read <b>8 min</b></span>
+      </div>
+    </div>
+    <div class="specimen reveal" style="--d:.2s">
+      <span class="label l1">Specimen 004</span>
+      <span class="label l2">Hard to hit</span>
+      <span class="label l3">HP: 1</span>
+      <span class="label l4">Path: erratic</span>
+      <svg class="bat-hero" viewBox="0 0 200 200" role="img" aria-label="A small violet bat flapping in place.">
+        <defs>
+          <radialGradient id="batBody" cx="40%" cy="30%" r="80%">
+            <stop offset="0" stop-color="#d8ccff"/>
+            <stop offset=".55" stop-color="#9b7bff"/>
+            <stop offset="1" stop-color="#3a2a7a"/>
+          </radialGradient>
+          <linearGradient id="batWing" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#7a5ce0"/>
+            <stop offset="1" stop-color="#2a1f5c"/>
+          </linearGradient>
+        </defs>
+        <g class="bat-bob">
+          <path class="wing-l" d="M88 100 C70 76 46 70 18 80 C30 88 32 98 28 108 C40 102 50 106 54 116 C62 106 74 106 88 112 Z" fill="url(#batWing)"/>
+          <path class="wing-r" d="M112 100 C130 76 154 70 182 80 C170 88 168 98 172 108 C160 102 150 106 146 116 C138 106 126 106 112 112 Z" fill="url(#batWing)"/>
+          <path d="M86 84 L90 66 L97 80 Z M114 84 L110 66 L103 80 Z" fill="#7a5ce0"/>
+          <ellipse cx="100" cy="102" rx="17" ry="22" fill="url(#batBody)"/>
+          <circle cx="93" cy="96" r="3.4" fill="#0b0a12"/><circle cx="107" cy="96" r="3.4" fill="#0b0a12"/>
+          <circle cx="94" cy="95" r="1.1" fill="#fff"/><circle cx="108" cy="95" r="1.1" fill="#fff"/>
+          <path d="M95 106 L97 110 L99 106 M101 106 L103 110 L105 106" stroke="#fff" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+        </g>
+      </svg>
+    </div>
+  </header>
+
+  <article class="article wrap">
+    <p class="reveal">Ask players to name the most annoying enemy in a game and you'll hear about bats. Not dragons, not bosses: bats. They have almost no health and do almost no damage, and they're still hated. <strong>That's not a design mistake.</strong> Nothing about a bat is supposed to be dangerous. It's supposed to be <em>hard to hit</em>, and that's a completely different kind of challenge.</p>
+
+    <p class="reveal">The <a href="why-slimes-are-weak.html">slime</a> taught you a rhythm on the ground: approach, hit, step back. The bat exists to test whether you can do anything else.</p>
+
+    <h2 class="reveal"><span class="k">I · Aim</span>A different test, not a harder one</h2>
+
+    <p class="reveal">Most early enemies test <strong>timing</strong>. They walk toward you on a predictable path, and the question is when to swing. A bat tests <strong>aim</strong>. It moves in the direction you weren't watching, up and down, and its path changes after you commit to a swing. The question is no longer when, but where.</p>
+
+    <p class="reveal">Try it. Click the bat to hit it. Then switch its flight path and see how your accuracy changes, even though the bat has the same speed and one hit still kills it.</p>
+
+    <figure class="figure wide reveal">
+      <div class="stage" id="bat-stage">
+        <canvas id="bat-canvas" width="900" height="360" aria-label="A bat flying across the screen. Click on it to hit it."></canvas>
+        <div class="msg" id="bat-msg">Click the bat</div>
+        <div class="hint">Click to swing where you point</div>
+      </div>
+      <div class="controls">
+        <div>
+          <div class="eyebrow" style="margin-bottom:.7rem">Flight path</div>
+          <div class="seg" id="bat-mode" role="group" aria-label="Flight path">
+            <button type="button" data-mode="straight" aria-pressed="false">Straight</button>
+            <button type="button" data-mode="wave" aria-pressed="false">Wave</button>
+            <button type="button" data-mode="erratic" aria-pressed="true">Erratic</button>
+          </div>
+        </div>
+        <div class="score">
+          <span>Hits<b id="bat-hits">0</b></span>
+          <span>Misses<b id="bat-miss">0</b></span>
+          <span>Accuracy<b id="bat-acc">–</b></span>
+        </div>
+      </div>
+      <p class="verdict" id="bat-verdict"></p>
+      <figcaption><b>Fig. 1 · Same bat, three paths</b><span>Health, damage, and speed never change. Only the flight path does, and that alone decides how annoying the bat feels.</span></figcaption>
+    </figure>
+
+    <p class="reveal">A straight path is a timing test in disguise: you can predict where the bat will be and wait for it. A wave is a pattern you can learn after a few passes. An erratic path can't be predicted, so you have to react, and every missed swing leaves you open. <strong>The bat's real weapon is the miss.</strong></p>
+
+    <h2 class="reveal"><span class="k">II · Cost</span>Low health, high hassle</h2>
+
+    <p class="reveal">Designers can make an enemy hard in two ways: make it <em>tough</em> (more health, more armor, more damage) or make it <em>evasive</em> (hard to hit, hard to pin down). The bat puts everything into evasion. One clean hit ends it. The difficulty is landing that hit.</p>
+
+    <p class="reveal">That changes what a bat costs the player. A tough enemy costs health. A bat mostly costs <strong>time and attention</strong>. While you're swinging at a bat, you aren't watching the skeleton walking toward you or the ledge behind you. That makes bats very useful when paired with other threats, which is where they do their real damage.</p>
+
+    <p class="pull reveal">The bat rarely kills you. It makes you look the wrong way while something else does.</p>
+
+    <h2 class="reveal"><span class="k">III · Rhythm</span>Breaking the habit the slime built</h2>
+
+    <p class="reveal">After a few dozen slimes, players fall into a rhythm. They stop thinking and swing on autopilot. That's good, because it means the basics are learned. But a game that only reinforces that rhythm gets boring and leaves players unready for anything new.</p>
+
+    <p class="reveal">The bat is a deliberate interruption. It doesn't follow the rhythm, so autopilot fails. That forces the player to pay attention again, and it prepares them for later enemies that dodge, feint, or fly. It's the first enemy that says: <em>what worked before won't always work.</em></p>
+
+    <div class="note reveal">
+      <div class="h">Design lens</div>
+      <p>A good roster gives each enemy a different question to ask. If two enemies can be beaten with the same habit, one of them is redundant. The bat earns its place by asking a question no ground enemy can: can you hit something that won't hold still?</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">IV · Terrain</span>The bat and the pit</h2>
+
+    <p class="reveal">On flat, open ground, a bat is a nuisance. Put it next to a pit, a ledge, or a narrow bridge, and it becomes one of the most dangerous things in the game. That's not because of anything the bat does. It's because of what a hit does to you.</p>
+
+    <div class="note history reveal">
+      <div class="h">Historical note</div>
+      <p>In <strong>Castlevania (1986)</strong>, taking a hit knocks the player character backward. That makes small flying enemies especially feared near stairs and pits: the enemy barely hurts you, but the knockback can send you into a fall that ends the attempt. The flying enemy sets up the danger, and the level design finishes it.</p>
+    </div>
+
+    <p class="reveal">This is why bats are usually placed with care: over pits, in tight corridors, next to other enemies. A bat alone tests aim. A bat in the right spot tests aim <em>under pressure</em>, which is a much bigger lesson.</p>
+
+    <h2 class="reveal"><span class="k">V · Readability</span>Bats tell you where you are</h2>
+
+    <p class="reveal">There's one more reason bats are everywhere: they mean something before they do anything. Bats live in caves, crypts, and ruined towers. When one appears, the player knows they've gone somewhere dark and old. Bats are small and dark-colored, and many games give them a screech or flapping sound, so you often hear one before you see it. That sound is a warning, a kind of telegraph for an enemy too small to wind up.</p>
+
+    <h2 class="reveal"><span class="k">VI · The break</span>When annoying becomes unfair</h2>
+
+    <p class="reveal">There's a fine line between annoying and unfair, and bats are where games cross it most often. An erratic path is fine. Knockback is fine. A pit is fine. All three together, with no way to prepare, is where players stop blaming themselves and start blaming the game.</p>
+
+    <div class="note counter reveal">
+      <div class="h">Counterexample</div>
+      <p>Many modern games keep the bat's erratic movement but add a clear, telegraphed swoop before it attacks: a pause, a screech, a dive along a visible line. The bat is still hard to hit while it's flying, but its attack is fair to dodge. The annoyance stays, and the unfairness goes away.</p>
+    </div>
+
+    <p class="reveal">So bats are annoying because they're meant to be. They test aim instead of strength, they cost you attention instead of health, they break the rhythm you learned on slimes, and in the right spot they turn a small mistake into a big one. Players hate bats, and that's a sign the bat did its job.</p>
+
+    <div class="takeaways reveal">
+      <div class="eyebrow">Field notes for designers</div>
+      <h3>Designing a flying pest</h3>
+      <ol>
+        <li>Make it fragile and evasive. One hit should kill it. The challenge is landing that hit.</li>
+        <li>Give its path a learnable pattern first, then add true randomness later in the game.</li>
+        <li>Place it deliberately. Next to a pit or another enemy, a bat becomes a real threat.</li>
+        <li>Give it a sound. An enemy too small to wind up can still warn the player by ear.</li>
+        <li>Don't stack erratic flight, knockback, and pits without warning. Pick two.</li>
+      </ol>
+    </div>
+
+    <a class="next reveal" href="why-skeletons-fall-apart.html" style="--n: var(--bone)">
+      <div class="eyebrow">Next entry · No. 005</div>
+      <div class="t">Why skeletons <em>fall apart</em> →</div>
+    </a>
+  </article>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Bestiary of Whys · Entry No. 004</span>
+      <a href="../">← Back to all entries</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    (() => {
+      const canvas = document.getElementById("bat-canvas");
+      const ctx = canvas.getContext("2d");
+      const W = canvas.width, H = canvas.height;
+      const msg = document.getElementById("bat-msg");
+      const hitsEl = document.getElementById("bat-hits");
+      const missEl = document.getElementById("bat-miss");
+      const accEl = document.getElementById("bat-acc");
+      const verdict = document.getElementById("bat-verdict");
+      const modeBtns = document.querySelectorAll("#bat-mode button");
+      const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      let mode = "erratic";
+      let hits = 0, miss = 0;
+      const SPEED = reduce ? 120 : 230;
+      const bat = { x: -40, y: H / 2, vx: SPEED, vy: 0, tx: 0, ty: 0, retarget: 0, flash: 0, phase: 0 };
+      const swings = [];
+      const puffs = [];
+
+      const verdicts = {
+        straight: "<b>Straight.</b> A timing test in disguise. You can see where the bat will be, so you just wait for it.",
+        wave: "<b>Wave.</b> A pattern. The first few passes are hard, then you learn the rhythm and start leading your swing.",
+        erratic: "<b>Erratic.</b> Nothing to predict. You have to react, and every miss is a moment you're open to something else.",
+      };
+
+      function setMode(m) {
+        mode = m;
+        modeBtns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.mode === m)));
+        hits = 0; miss = 0; updateScore();
+        verdict.innerHTML = verdicts[m];
+        respawn();
+      }
+      modeBtns.forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode)));
+
+      function respawn() {
+        bat.x = -40;
+        bat.y = H * (0.3 + Math.random() * 0.4);
+        bat.vx = SPEED; bat.vy = 0;
+        bat.phase = Math.random() * 10;
+        bat.retarget = 0;
+      }
+
+      function updateScore() {
+        hitsEl.textContent = hits;
+        missEl.textContent = miss;
+        const n = hits + miss;
+        accEl.textContent = n ? Math.round((hits / n) * 100) + "%" : "–";
+      }
+
+      function step(dt, t) {
+        if (mode === "straight") {
+          bat.vx = SPEED; bat.vy = 0;
+          bat.y += Math.sin(t * 6) * 0.3;
+        } else if (mode === "wave") {
+          bat.vx = SPEED;
+          bat.y = H / 2 + Math.sin(bat.x * 0.018 + bat.phase) * 105;
+        } else {
+          bat.retarget -= dt;
+          if (bat.retarget <= 0) {
+            bat.tx = bat.x + 120 + Math.random() * 220;
+            bat.ty = 50 + Math.random() * (H - 110);
+            bat.retarget = 0.25 + Math.random() * 0.5;
+          }
+          const dx = bat.tx - bat.x, dy = bat.ty - bat.y;
+          const d = Math.hypot(dx, dy) || 1;
+          const k = Math.min(1, dt * 7);
+          bat.vx += ((dx / d) * SPEED * 1.25 - bat.vx) * k;
+          bat.vy += ((dy / d) * SPEED * 1.25 - bat.vy) * k;
+        }
+        bat.x += bat.vx * dt;
+        if (mode !== "wave") bat.y += bat.vy * dt;
+        bat.y = Math.max(40, Math.min(H - 50, bat.y));
+        if (bat.x > W + 50) respawn();
+        bat.flash = Math.max(0, bat.flash - dt * 3);
+      }
+
+      function drawBat(x, y, t) {
+        const flap = Math.sin(t * 22);
+        ctx.save();
+        ctx.translate(x, y);
+        const g = ctx.createRadialGradient(-4, -6, 2, 0, 0, 22);
+        g.addColorStop(0, "#d8ccff"); g.addColorStop(0.6, "#9b7bff"); g.addColorStop(1, "#3a2a7a");
+        // wings
+        ctx.fillStyle = "#5b43b8";
+        for (const s of [-1, 1]) {
+          ctx.beginPath();
+          ctx.moveTo(s * 8, -2);
+          ctx.quadraticCurveTo(s * 30, -26 * flap - 8, s * 50, -10 * flap);
+          ctx.quadraticCurveTo(s * 38, 4, s * 30, 6);
+          ctx.quadraticCurveTo(s * 20, 2, s * 8, 8);
+          ctx.closePath();
+          ctx.fill();
+        }
+        ctx.fillStyle = g;
+        ctx.beginPath(); ctx.ellipse(0, 0, 12, 15, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = "#0b0a12";
+        ctx.beginPath(); ctx.arc(-4.5, -3, 2.4, 0, 7); ctx.arc(4.5, -3, 2.4, 0, 7); ctx.fill();
+        if (bat.flash > 0) {
+          ctx.globalAlpha = bat.flash;
+          ctx.fillStyle = "#fff";
+          ctx.beginPath(); ctx.ellipse(0, 0, 14, 17, 0, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.restore();
+      }
+
+      function draw(t) {
+        ctx.clearRect(0, 0, W, H);
+        // cave ceiling stalactites
+        ctx.fillStyle = "rgba(236,230,216,0.05)";
+        for (let i = 0; i < 14; i++) {
+          const x = i * 70 + 20, h = 16 + ((i * 37) % 30);
+          ctx.beginPath(); ctx.moveTo(x - 14, 0); ctx.lineTo(x, h); ctx.lineTo(x + 14, 0); ctx.fill();
+        }
+        // trail
+        drawBat(bat.x, bat.y, t);
+        for (const s of swings) {
+          ctx.strokeStyle = s.hit ? `rgba(166,255,110,${s.life})` : `rgba(236,230,216,${s.life * 0.7})`;
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, 34 + (1 - s.life) * 14, -2.4, -0.7);
+          ctx.stroke();
+        }
+        for (const p of puffs) {
+          ctx.fillStyle = `rgba(155,123,255,${p.life})`;
+          ctx.beginPath(); ctx.arc(p.x, p.y, 3 + (1 - p.life) * 4, 0, 7); ctx.fill();
+        }
+      }
+
+      let last = performance.now(), visible = true;
+      function loop(now) {
+        const dt = Math.min(0.05, (now - last) / 1000);
+        last = now;
+        if (visible) {
+          step(dt, now / 1000);
+          for (const s of swings) s.life -= dt * 3;
+          for (const p of puffs) { p.life -= dt * 1.8; p.x += p.vx * dt; p.y += p.vy * dt; }
+          while (swings.length && swings[0].life <= 0) swings.shift();
+          while (puffs.length && puffs[0].life <= 0) puffs.shift();
+          draw(now / 1000);
+        }
+        requestAnimationFrame(loop);
+      }
+
+      canvas.addEventListener("pointerdown", (e) => {
+        const r = canvas.getBoundingClientRect();
+        const x = ((e.clientX - r.left) / r.width) * W;
+        const y = ((e.clientY - r.top) / r.height) * H;
+        const hit = Math.hypot(x - bat.x, y - bat.y) < 34;
+        swings.push({ x, y, life: 1, hit });
+        if (hit) {
+          hits++;
+          msg.textContent = "Hit!";
+          for (let i = 0; i < 14; i++) {
+            const a = Math.random() * 7, v = 60 + Math.random() * 120;
+            puffs.push({ x: bat.x, y: bat.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, life: 1 });
+          }
+          bat.flash = 1;
+          setTimeout(respawn, 120);
+        } else {
+          miss++;
+          msg.textContent = "Missed";
+        }
+        updateScore();
+      });
+
+      new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(canvas);
+      setMode("erratic");
+      requestAnimationFrame(loop);
+    })();
+  </script>
+</body>
+</html>

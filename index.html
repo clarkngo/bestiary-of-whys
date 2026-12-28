@@ -27,7 +27,6 @@
     <div class="nav-links">
       <a href="#entries">Entries</a>
       <a href="#method">Method</a>
-      <a href="#field-notes">Field notes</a>
     </div>
   </nav>
 
@@ -41,7 +40,7 @@
     </p>
     <div class="hero-row reveal" style="--d:.3s">
       <a class="btn" href="essays/why-slimes-are-weak.html">Begin with the slime <span aria-hidden="true">→</span></a>
-      <span class="stat"><b>03</b> entries catalogued &nbsp;·&nbsp; <b>05</b> in the field</span>
+      <span class="stat"><b>08</b> entries catalogued &nbsp;·&nbsp; <b>03</b> lenses each</span>
     </div>
     <svg class="hero-slime reveal" style="--d:.45s" data-slime data-hue="100" role="img" aria-label="A jiggling green slime. Click to poke it."></svg>
     <div class="scroll-cue" aria-hidden="true"></div>
@@ -140,13 +139,178 @@
         </div>
       </a>
 
-      <div class="pending-list" id="field-notes">
-        <div class="pending reveal"><div class="num">No. 004 · In the field</div><h4>Why bats are so annoying</h4><p>Erratic flight paths exist to test your aim, not your strength.</p></div>
-        <div class="pending reveal" style="--d:.12s"><div class="num">No. 005 · In the field</div><h4>Why skeletons fall apart</h4><p>A body you can see through shows you its own death animation ahead of time.</p></div>
-        <div class="pending reveal" style="--d:.18s"><div class="num">No. 006 · In the field</div><h4>Why mimics exist</h4><p>Punishing greed to teach you to look before you reach.</p></div>
-        <div class="pending reveal" style="--d:.24s"><div class="num">No. 007 · In the field</div><h4>Why bosses get health bars</h4><p>A long fight needs a visible promise that it will end.</p></div>
-        <div class="pending reveal" style="--d:.3s"><div class="num">No. 008 · In the field</div><h4>Why the first level is a hallway</h4><p>Taking choices away is how you teach the first ones.</p></div>
-      </div>
+      <a class="card reveal" style="--c: var(--violet)" href="essays/why-bats-are-so-annoying.html">
+        <div class="card-top"><span>No. 004</span><span class="tag">Monsters</span></div>
+        <div class="card-art">
+          <svg class="bat-hero" viewBox="0 0 200 200" aria-hidden="true">
+        <defs>
+          <radialGradient id="batBody" cx="40%" cy="30%" r="80%">
+            <stop offset="0" stop-color="#d8ccff"/>
+            <stop offset=".55" stop-color="#9b7bff"/>
+            <stop offset="1" stop-color="#3a2a7a"/>
+          </radialGradient>
+          <linearGradient id="batWing" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#7a5ce0"/>
+            <stop offset="1" stop-color="#2a1f5c"/>
+          </linearGradient>
+        </defs>
+        <g class="bat-bob">
+          <path class="wing-l" d="M88 100 C70 76 46 70 18 80 C30 88 32 98 28 108 C40 102 50 106 54 116 C62 106 74 106 88 112 Z" fill="url(#batWing)"/>
+          <path class="wing-r" d="M112 100 C130 76 154 70 182 80 C170 88 168 98 172 108 C160 102 150 106 146 116 C138 106 126 106 112 112 Z" fill="url(#batWing)"/>
+          <path d="M86 84 L90 66 L97 80 Z M114 84 L110 66 L103 80 Z" fill="#7a5ce0"/>
+          <ellipse cx="100" cy="102" rx="17" ry="22" fill="url(#batBody)"/>
+          <circle cx="93" cy="96" r="3.4" fill="#0b0a12"/><circle cx="107" cy="96" r="3.4" fill="#0b0a12"/>
+          <circle cx="94" cy="95" r="1.1" fill="#fff"/><circle cx="108" cy="95" r="1.1" fill="#fff"/>
+          <path d="M95 106 L97 110 L99 106 M101 106 L103 110 L105 106" stroke="#fff" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+        </g>
+      </svg>
+        </div>
+        <div>
+          <h3>Why bats are so <em>annoying</em></h3>
+          <p>One hit kills them, and you still miss three times. The bat tests your aim, not your strength, and it's annoying on purpose.</p>
+          <span class="read">Read the entry <i>→</i></span>
+        </div>
+      </a>
+
+      <a class="card reveal" style="--c: var(--bone); --d:.12s" href="essays/why-skeletons-fall-apart.html">
+        <div class="card-top"><span>No. 005</span><span class="tag">Monsters</span></div>
+        <div class="card-art">
+          <svg class="skull-hero" viewBox="0 0 200 200" aria-hidden="true">
+        <defs>
+          <radialGradient id="skullG" cx="40%" cy="30%" r="80%">
+            <stop offset="0" stop-color="#fffaf0"/>
+            <stop offset=".6" stop-color="#e8dcc0"/>
+            <stop offset="1" stop-color="#9c8f72"/>
+          </radialGradient>
+          <filter id="eyeGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+        </defs>
+        <ellipse cx="100" cy="182" rx="54" ry="7" fill="#000" opacity=".35"/>
+        <g class="skull-bob">
+          <path d="M100 30 C142 30 164 58 162 92 C161 112 152 122 146 128 L146 144 C146 152 140 156 132 156 L68 156 C60 156 54 152 54 144 L54 128 C48 122 39 112 38 92 C36 58 58 30 100 30 Z" fill="url(#skullG)"/>
+          <path d="M76 140 L76 156 M90 142 L90 158 M104 142 L104 158 M118 140 L118 156" stroke="#9c8f72" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M100 112 L92 128 L108 128 Z" fill="#2a2418"/>
+          <ellipse class="socket" cx="78" cy="96" rx="15" ry="17" fill="#15110c"/>
+          <ellipse class="socket" cx="122" cy="96" rx="15" ry="17" fill="#15110c"/>
+          <g class="eyes">
+            <circle cx="78" cy="98" r="6" fill="#6fd3ff" filter="url(#eyeGlow)"/>
+            <circle cx="122" cy="98" r="6" fill="#6fd3ff" filter="url(#eyeGlow)"/>
+            <circle cx="78" cy="98" r="3" fill="#e6f8ff"/>
+            <circle cx="122" cy="98" r="3" fill="#e6f8ff"/>
+          </g>
+          <path d="M68 52 C78 42 92 38 104 40" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none" opacity=".6"/>
+          <path d="M140 66 L132 74 L136 82" stroke="#9c8f72" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        </g>
+      </svg>
+        </div>
+        <div>
+          <h3>Why skeletons <em>fall apart</em></h3>
+          <p>A body you can read at a glance, combat without blood, and a pile of bones that gets back up to teach you to change tools.</p>
+          <span class="read">Read the entry <i>→</i></span>
+        </div>
+      </a>
+
+      <a class="card feature reveal" style="--c: var(--rose)" href="essays/why-mimics-exist.html">
+        <div class="card-top"><span>No. 006</span><span class="tag">Monsters</span></div>
+        <div class="card-art">
+          <svg class="mimic-hero" viewBox="0 0 200 200" aria-hidden="true">
+        <defs>
+          <linearGradient id="mw" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#b9783e"/>
+            <stop offset="1" stop-color="#6a3f1c"/>
+          </linearGradient>
+          <linearGradient id="mlid" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#d08c4c"/>
+            <stop offset="1" stop-color="#8a5226"/>
+          </linearGradient>
+          <filter id="mGlow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3"/></filter>
+        </defs>
+        <ellipse cx="100" cy="170" rx="70" ry="8" fill="#000" opacity=".4"/>
+        <g class="mimic-breathe">
+          <rect x="34" y="102" width="132" height="64" rx="8" fill="url(#mw)"/>
+          <rect x="34" y="120" width="132" height="8" fill="#ffd36e" opacity=".8"/>
+          <path d="M42 102 L52 116 L62 102 L72 116 L82 102 L92 116 L102 102 L112 116 L122 102 L132 116 L142 102 L152 116 L158 102 Z" fill="#fffaf0"/>
+          <path d="M80 112 C92 132 110 132 122 112 C112 120 92 120 80 112 Z" fill="#ff6b8b"/>
+        </g>
+        <g class="mimic-lid">
+          <path d="M34 98 C34 70 52 58 100 58 C148 58 166 70 166 98 Z" fill="url(#mlid)"/>
+          <path d="M100 58 L100 98" stroke="#ffd36e" stroke-width="8" opacity=".8"/>
+          <path d="M42 98 L52 86 L62 98 L72 86 L82 98 L92 86 L102 98 L112 86 L122 98 L132 86 L142 86 L152 98 L158 86 L158 98 Z" fill="#fffaf0"/>
+          <rect x="88" y="74" width="24" height="24" rx="4" fill="#ffd36e"/>
+          <circle cx="100" cy="86" r="5" fill="#ff6b8b" filter="url(#mGlow)"/>
+          <circle cx="100" cy="86" r="2.4" fill="#fff"/>
+        </g>
+      </svg>
+        </div>
+        <div>
+          <h3>Why mimics <em>exist</em></h3>
+          <p>A treasure chest with teeth. The mimic breaks the oldest promise in games, that a chest means a reward, to teach you to look before you reach.</p>
+          <span class="read">Read the entry <i>→</i></span>
+        </div>
+      </a>
+
+      <a class="card reveal" style="--c: var(--gold); --d:.12s" href="essays/why-bosses-get-health-bars.html">
+        <div class="card-top"><span>No. 007</span><span class="tag">Systems</span></div>
+        <div class="card-art">
+          <svg class="bar-hero" viewBox="0 0 200 200" aria-hidden="true">
+        <defs>
+          <linearGradient id="bhp" x1="0" x2="1">
+            <stop offset="0" stop-color="#ff4d6d"/>
+            <stop offset="1" stop-color="#ff6b8b"/>
+          </linearGradient>
+          <filter id="bglow" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="4"/></filter>
+        </defs>
+        <text x="100" y="78" text-anchor="middle" fill="#ece6d8" font-family="Fraunces" font-size="17" font-style="italic">The Hollow Sovereign</text>
+        <text x="100" y="62" text-anchor="middle" fill="#ffd36e" font-family="JetBrains Mono" font-size="7" letter-spacing="2.5">BOSS</text>
+        <path d="M14 96 L22 88 L178 88 L186 96 L178 104 L22 104 Z" fill="none" stroke="#ffd36e" stroke-width="1.5" opacity=".8"/>
+        <rect x="24" y="91" width="152" height="10" rx="1" fill="rgba(236,230,216,.08)"/>
+        <rect class="bh-trail" x="24" y="91" width="118" height="10" rx="1" fill="#ffd36e" opacity=".55"/>
+        <rect class="bh-hp" x="24" y="91" width="104" height="10" rx="1" fill="url(#bhp)"/>
+        <rect x="24" y="91" width="104" height="10" fill="url(#bhp)" filter="url(#bglow)" opacity=".7"/>
+        <rect x="74" y="89" width="2" height="14" fill="#07060d"/>
+        <rect x="124" y="89" width="2" height="14" fill="#07060d"/>
+        <path d="M100 116 L104 124 L100 132 L96 124 Z" fill="#ffd36e" opacity=".8"/>
+        <text x="100" y="152" text-anchor="middle" fill="#8f88a3" font-family="JetBrains Mono" font-size="7" letter-spacing="2">PHASE II</text>
+      </svg>
+        </div>
+        <div>
+          <h3>Why bosses get <em>health bars</em></h3>
+          <p>A long fight needs a visible promise that it will end. The bar confirms each hit, maps the phases, and announces that this fight matters.</p>
+          <span class="read">Read the entry <i>→</i></span>
+        </div>
+      </a>
+
+      <a class="card reveal" style="--c: var(--sky)" href="essays/why-the-first-level-is-a-hallway.html">
+        <div class="card-top"><span>No. 008</span><span class="tag">Levels</span></div>
+        <div class="card-art">
+          <svg class="hall-hero" viewBox="0 0 200 200" aria-hidden="true">
+        <defs>
+          <radialGradient id="door" cx="50%" cy="50%" r="60%">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset=".35" stop-color="#6fd3ff"/>
+            <stop offset="1" stop-color="#6fd3ff" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="wallL" x1="0" x2="1"><stop offset="0" stop-color="#1a1630"/><stop offset="1" stop-color="#2c2650"/></linearGradient>
+          <linearGradient id="wallR" x1="1" x2="0"><stop offset="0" stop-color="#1a1630"/><stop offset="1" stop-color="#2c2650"/></linearGradient>
+          <linearGradient id="floorG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#14112a"/><stop offset="1" stop-color="#3a3470"/></linearGradient>
+        </defs>
+        <path d="M10 10 L86 78 L86 122 L10 190 Z" fill="url(#wallL)"/>
+        <path d="M190 10 L114 78 L114 122 L190 190 Z" fill="url(#wallR)"/>
+        <path d="M10 190 L86 122 L114 122 L190 190 Z" fill="url(#floorG)"/>
+        <path d="M10 10 L86 78 L114 78 L190 10 Z" fill="#100d20"/>
+        <g stroke="rgba(111,211,255,.35)" stroke-width="1">
+          <path d="M40 37 L40 163 M64 58 L64 142 M160 37 L160 163 M136 58 L136 142"/>
+          <path d="M100 122 L100 190" stroke-dasharray="3 5"/>
+        </g>
+        <circle class="hall-glow" cx="100" cy="100" r="40" fill="url(#door)"/>
+        <rect x="88" y="80" width="24" height="42" rx="2" fill="#e6f8ff"/>
+      </svg>
+        </div>
+        <div>
+          <h3>Why the first level is a <em>hallway</em></h3>
+          <p>Taking choices away is how you teach the first ones, and a narrow start is what makes the open world feel huge.</p>
+          <span class="read">Read the entry <i>→</i></span>
+        </div>
+      </a>
     </div>
   </section>
 

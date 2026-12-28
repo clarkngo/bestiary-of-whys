@@ -12,6 +12,11 @@ essays/
   why-slimes-are-weak.html       Entry 001 (threat dial, palette-swap ladder)
   why-intro-monsters-exist.html  Entry 002 (telegraph demo, onboarding ramp)
   why-the-first-weapon-is-a-stick.html  Entry 003 (headroom and upgrade-feel figure)
+  why-bats-are-so-annoying.html  Entry 004 (click-the-bat aim test)
+  why-skeletons-fall-apart.html  Entry 005 (collapse and reassembly by weapon type)
+  why-mimics-exist.html          Entry 006 (six chests, adjustable tells)
+  why-bosses-get-health-bars.html  Entry 007 (boss fight with bar, no bar, or body damage)
+  why-the-first-level-is-a-hallway.html  Entry 008 (level openness and landmark map)
   _template.html                 Copy this to start a new entry
 assets/
   css/style.css                  The whole design system
@@ -40,9 +45,9 @@ All links are relative, so the site works under a project subpath without any co
 ## Adding an entry
 
 1. Copy `essays/_template.html` to `essays/why-<thing>.html`.
-2. Set the accent color on `<body>`: `--slime`, `--ember`, `--violet`, `--rose`, `--sky`, or `--wood`.
+2. Set the accent color on `<body>`: `--slime`, `--ember`, `--violet`, `--rose`, `--sky`, `--wood`, `--bone`, or `--gold`.
 3. Write it using the three lenses: **the player**, **the maker**, **the break**.
-4. On `index.html`, move the matching card out of the "In the field" list and into a full `.card`.
+4. On `index.html`, add a `.card` for it in the entries grid, and link it from the previous entry's "Next" card.
 
 ### Building blocks you can use in an essay
 

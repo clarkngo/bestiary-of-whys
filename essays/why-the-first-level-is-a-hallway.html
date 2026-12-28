@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why the first level is a hallway — Bestiary of Whys</title>
+  <meta name="description" content="Why so many games open with a corridor. Taking choices away is how you teach the first ones, and how you make the open world feel huge when the doors finally open.">
+  <meta name="theme-color" content="#07060d">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="--accent: var(--sky)">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"></div>
+  <canvas id="spores" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="../">
+      <img src="../assets/img/favicon.svg" alt="" width="30" height="30">
+      <span>Bestiary <em>of Whys</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="../#entries">All entries</a>
+      <a href="why-bosses-get-health-bars.html">← Previous</a>
+    </div>
+  </nav>
+
+  <header class="essay-hero wrap">
+    <div>
+      <div class="eyebrow reveal">Entry No. 008 · Levels</div>
+      <h1 class="reveal" style="--d:.1s">Why the first level is a <em>hallway</em></h1>
+      <p class="dek reveal" style="--d:.2s">A corridor, a single path, one door at the end. Games open by taking your choices away, because that's how you teach the first ones, and because the world looks biggest right after a narrow start.</p>
+      <div class="meta reveal" style="--d:.3s">
+        <span>Lens <b>Focus</b></span>
+        <span>Lens <b>Guidance</b></span>
+        <span>Lens <b>Contrast</b></span>
+        <span>Read <b>8 min</b></span>
+      </div>
+    </div>
+    <div class="specimen reveal" style="--d:.2s">
+      <span class="label l1">Specimen 008</span>
+      <span class="label l2">One way forward</span>
+      <span class="label l3">Choices: 0</span>
+      <span class="label l4">Exits: 1</span>
+      <svg class="hall-hero" viewBox="0 0 200 200" role="img" aria-label="A corridor in one-point perspective, leading to a glowing doorway.">
+        <defs>
+          <radialGradient id="door" cx="50%" cy="50%" r="60%">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset=".35" stop-color="#6fd3ff"/>
+            <stop offset="1" stop-color="#6fd3ff" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="wallL" x1="0" x2="1"><stop offset="0" stop-color="#1a1630"/><stop offset="1" stop-color="#2c2650"/></linearGradient>
+          <linearGradient id="wallR" x1="1" x2="0"><stop offset="0" stop-color="#1a1630"/><stop offset="1" stop-color="#2c2650"/></linearGradient>
+          <linearGradient id="floorG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#14112a"/><stop offset="1" stop-color="#3a3470"/></linearGradient>
+        </defs>
+        <path d="M10 10 L86 78 L86 122 L10 190 Z" fill="url(#wallL)"/>
+        <path d="M190 10 L114 78 L114 122 L190 190 Z" fill="url(#wallR)"/>
+        <path d="M10 190 L86 122 L114 122 L190 190 Z" fill="url(#floorG)"/>
+        <path d="M10 10 L86 78 L114 78 L190 10 Z" fill="#100d20"/>
+        <g stroke="rgba(111,211,255,.35)" stroke-width="1">
+          <path d="M40 37 L40 163 M64 58 L64 142 M160 37 L160 163 M136 58 L136 142"/>
+          <path d="M100 122 L100 190" stroke-dasharray="3 5"/>
+        </g>
+        <circle class="hall-glow" cx="100" cy="100" r="40" fill="url(#door)"/>
+        <rect x="88" y="80" width="24" height="42" rx="2" fill="#e6f8ff"/>
+      </svg>
+    </div>
+  </header>
+
+  <article class="article wrap">
+    <p class="reveal">Many games, even huge open-world ones, begin in a tight space: a corridor, a cave, a train car, a ship's hold. There's one way forward and nothing to explore. It can feel like a strange way to start a game about freedom. <strong>But the hallway is one of the most deliberate choices in level design.</strong> The narrow start is what makes everything after it work.</p>
+
+    <h2 class="reveal"><span class="k">I · Focus</span>Fewer choices teach the first ones</h2>
+
+    <p class="reveal">In the first minutes, a new player is learning a lot at once: how to move, how the camera works, what each button does, how fast they run, how high they jump. Every extra choice competes for their attention. Which way should I go? What's over there? Did I miss something?</p>
+
+    <p class="reveal">A hallway <strong>removes navigation from the list</strong>. There's only one way to go, so the player's whole attention goes to the controls. They can't get lost, and they can't wander into something they're not ready for. It's the level-design version of the <a href="why-intro-monsters-exist.html">intro monster</a>: a controlled space where the only lessons are the ones the designer chose.</p>
+
+    <p class="reveal">The figure below shows the same level at different levels of openness. Every side passage is a choice, and each choice is a chance for a new player to wander off. Move the slider, and turn the landmark on and off.</p>
+
+    <figure class="figure wide reveal">
+      <div class="stage">
+        <svg id="map" viewBox="0 0 900 340" role="img" aria-label="A top-down level map. The main path runs from start to goal, with side passages that grow as openness increases."></svg>
+      </div>
+      <div class="controls">
+        <div class="grow">
+          <div class="eyebrow" style="margin-bottom:.8rem">Openness: <span id="open-v">0</span>%</div>
+          <input class="range" id="open" type="range" min="0" max="100" value="0" aria-label="Level openness" style="background: linear-gradient(90deg, var(--sky), var(--violet))">
+          <div class="range-labels"><span>Hallway</span><span>Open world</span></div>
+        </div>
+        <div>
+          <div class="eyebrow" style="margin-bottom:.7rem">Landmark</div>
+          <div class="seg" id="landmark" role="group" aria-label="Landmark at the goal">
+            <button type="button" data-l="0" aria-pressed="true">Off</button>
+            <button type="button" data-l="1" aria-pressed="false">On</button>
+          </div>
+        </div>
+        <div class="map-stats">
+          <span>Choices<b id="m-choices">0</b></span>
+          <span>Avg. detour<b id="m-detour">0%</b></span>
+        </div>
+      </div>
+      <p class="verdict" id="map-verdict"></p>
+      <figcaption><b>Fig. 1 · Every branch is a question</b><span>The walking dot is a new player. At each branch it might wander in. "Avg. detour" is the extra distance a new player is likely to travel, compared to the direct path.</span></figcaption>
+    </figure>
+
+    <p class="pull reveal">You can't teach someone to make choices while they're still learning to walk. The hallway clears the table first.</p>
+
+    <h2 class="reveal"><span class="k">II · Guidance</span>Teaching the language of direction</h2>
+
+    <p class="reveal">A hallway doesn't just remove choices. It quietly teaches the player how the game will guide them later. A light at the end of a corridor teaches that <strong>light means the way forward</strong>. An open door teaches that doors are invitations. Lines on the floor, a ledge painted a bright color, a sound coming from ahead: all of these are signals the player learns while there's no way to go wrong.</p>
+
+    <p class="reveal">Later, in a big open area, the game uses the same signals: a lit doorway, a painted ledge, a tall tower on the horizon. The player follows them without thinking, because the hallway taught them what they mean. Turn on the landmark in the figure, and the new player wanders much less, even in a very open level.</p>
+
+    <div class="note reveal">
+      <div class="h">Design lens</div>
+      <p>Introduce each guidance signal in a space where it's the only option. If a player learns "light means go" in a corridor, they'll trust it in a field. If they first meet it in a field full of lights, they won't know which ones matter.</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">III · Pacing</span>The designer holds the camera</h2>
+
+    <p class="reveal">A hallway also gives the designer control over <em>what the player sees, and when</em>. Because the path is fixed, every window, every sound through a wall, and every glimpse of something in the distance can be timed. It's the closest a game gets to directing a film while still letting the player hold the controls.</p>
+
+    <div class="note history reveal">
+      <div class="h">Historical note</div>
+      <p><strong>Half-Life (1998)</strong> opens with a long tram ride through the Black Mesa research facility. The player can move around inside the car but can't leave it. As the tram travels, they pass labs, robots, guards, and scientists at work. By the time the doors open, the player already understands the place, and nobody had to explain it to them.</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">IV · Safety</span>Enemies come from the front</h2>
+
+    <p class="reveal">A corridor makes the first fights simple. Enemies can only come from ahead (or, as a twist, from behind), so the player doesn't have to watch every direction. That's exactly right for the first encounters, where the only lesson should be how combat works, not how to handle being surrounded.</p>
+
+    <h2 class="reveal"><span class="k">V · Contrast</span>Then the doors open</h2>
+
+    <p class="reveal">The most powerful reason for the hallway is what happens at the end. After minutes in a tight space, stepping into an open area feels enormous. The narrow start is a setup for that moment. The world doesn't just look big. It looks big <em>compared to where you were</em>, which is the same contrast that makes the <a href="why-the-first-weapon-is-a-stick.html">first upgrade from a stick</a> feel so strong.</p>
+
+    <div class="note history reveal">
+      <div class="h">Historical note</div>
+      <p><strong>The Legend of Zelda: Breath of the Wild (2017)</strong> starts with the player waking in a small, enclosed chamber. After a short walk through it, they step out onto a cliff and see a huge landscape spread out below. The closed space at the start makes that first view hit much harder.</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">VI · The break</span>Starting in the open</h2>
+
+    <p class="reveal">Not every game begins with a corridor. Some drop you straight into an open world with no guidance at all. That works when the first lessons don't depend on where you go: when the world itself is simple at the start and the first actions are obvious.</p>
+
+    <div class="note counter reveal">
+      <div class="h">Counterexample</div>
+      <p><strong>Minecraft</strong> places you in an open world with no tutorial hallway. Instead, it relies on a world where nearly everything can be interacted with the same way, so there's no wrong first step. The "hallway" is in the mechanics, not the map: the first lesson is simply to hit a tree, and the world teaches the rest.</p>
+    </div>
+
+    <p class="reveal">So the first level is a hallway because a new player has too much to learn and too little attention to spend. The corridor takes navigation off the table, teaches the signals the game will use later, lets the designer time what you see, keeps the first fights simple, and makes the moment the doors open feel huge.</p>
+
+    <div class="takeaways reveal">
+      <div class="eyebrow">Field notes for designers</div>
+      <h3>Designing the first space</h3>
+      <ol>
+        <li>Remove navigation choices until movement and camera controls are learned.</li>
+        <li>Introduce each guidance signal (light, color, sound) where it's the only option.</li>
+        <li>Use the fixed path to time what the player sees: glimpses, windows, distant sounds.</li>
+        <li>Keep early enemies in front of the player. Being surrounded is a later lesson.</li>
+        <li>End the hallway with a reveal. The narrow start pays off at the first wide view.</li>
+      </ol>
+    </div>
+
+    <a class="next reveal" href="why-slimes-are-weak.html" style="--n: var(--slime)">
+      <div class="eyebrow">Back to the start · No. 001</div>
+      <div class="t">Why slimes are <em>weak</em> →</div>
+    </a>
+  </article>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Bestiary of Whys · Entry No. 008</span>
+      <a href="../">← Back to all entries</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    (() => {
+      const svg = document.getElementById("map");
+      const NS = "http://www.w3.org/2000/svg";
+      const input = document.getElementById("open");
+      const openV = document.getElementById("open-v");
+      const choicesEl = document.getElementById("m-choices");
+      const detourEl = document.getElementById("m-detour");
+      const verdict = document.getElementById("map-verdict");
+      const lmBtns = document.querySelectorAll("#landmark button");
+      const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let landmark = false;
+
+      const MAIN = [[60, 170], [220, 140], [400, 196], [580, 146], [740, 186], [840, 170]];
+
+      function mulberry(seed) {
+        return () => {
+          seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+          let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+          t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+          return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+        };
+      }
+
+      // Dense samples along the main path
+      function sample(pts, step = 4) {
+        const out = [];
+        for (let i = 0; i < pts.length - 1; i++) {
+          const [x1, y1] = pts[i], [x2, y2] = pts[i + 1];
+          const n = Math.ceil(Math.hypot(x2 - x1, y2 - y1) / step);
+          for (let k = 0; k < n; k++) out.push([x1 + ((x2 - x1) * k) / n, y1 + ((y2 - y1) * k) / n]);
+        }
+        out.push(pts[pts.length - 1]);
+        return out;
+      }
+      const mainS = sample(MAIN);
+      const mainLen = mainS.length * 4;
+
+      const el = (tag, attrs, parent = svg) => {
+        const e = document.createElementNS(NS, tag);
+        for (const k in attrs) e.setAttribute(k, attrs[k]);
+        parent.appendChild(e);
+        return e;
+      };
+
+      let branches = [], walker, walkPath = [], walkI = 0;
+
+      function build() {
+        const open = +input.value;
+        openV.textContent = open;
+        svg.innerHTML = "";
+        const rnd = mulberry(11);
+        const n = Math.round((open / 100) * 9);
+        const width = 26 + open * 0.5;
+
+        // Open-field wash at high openness
+        if (open > 55) {
+          el("ellipse", { cx: 450, cy: 170, rx: 200 + open * 2.4, ry: 60 + open * 1.1, fill: "rgba(111,211,255,0.05)" });
+        }
+
+        // Branch geometry
+        branches = [];
+        for (let i = 0; i < n; i++) {
+          const idx = Math.floor(((i + 0.6) / (n + 0.2)) * (mainS.length - 60)) + 30;
+          const [bx, by] = mainS[idx];
+          const dir = i % 2 === 0 ? -1 : 1;
+          const len = 60 + rnd() * (40 + open * 0.6);
+          const ang = (dir * Math.PI) / 2 + (rnd() - 0.5) * 0.9;
+          const ex = bx + Math.cos(ang) * len * 0.6;
+          const ey = Math.max(30, Math.min(310, by + Math.sin(ang) * len));
+          branches.push({ idx, pts: sample([[bx, by], [ex, ey]]), ex, ey, len: Math.hypot(ex - bx, ey - by) });
+        }
+
+        const g = el("g", { "stroke-linecap": "round", "stroke-linejoin": "round", fill: "none" });
+        for (const b of branches) {
+          el("path", { d: `M${b.pts[0][0]} ${b.pts[0][1]} L${b.ex} ${b.ey}`, stroke: "rgba(155,123,255,0.32)", "stroke-width": width * 0.75 }, g);
+          el("rect", { x: b.ex - 18, y: b.ey - 18, width: 36, height: 36, rx: 6, fill: "rgba(155,123,255,0.25)", stroke: "rgba(155,123,255,0.5)" });
+        }
+        el("polyline", { points: MAIN.map((p) => p.join(",")).join(" "), stroke: "rgba(111,211,255,0.28)", "stroke-width": width }, g);
+        el("polyline", { points: MAIN.map((p) => p.join(",")).join(" "), stroke: "rgba(111,211,255,0.6)", "stroke-width": 1.5, "stroke-dasharray": "4 8" }, g);
+
+        // Start + goal
+        el("circle", { cx: 60, cy: 170, r: 9, fill: "#a6ff6e" });
+        el("text", { x: 60, y: 206, fill: "#8f88a3", "font-family": "JetBrains Mono", "font-size": 11, "text-anchor": "middle", "letter-spacing": 2 }).textContent = "START";
+        if (landmark) {
+          const halo = el("circle", { cx: 840, cy: 170, r: 46, fill: "rgba(255,211,110,0.18)" });
+          halo.innerHTML = '<animate attributeName="r" values="34;56;34" dur="2.4s" repeatCount="indefinite"/>';
+          el("path", { d: "M840 60 L840 150", stroke: "rgba(255,211,110,0.7)", "stroke-width": 3 });
+          el("circle", { cx: 840, cy: 56, r: 7, fill: "#ffd36e" });
+        }
+        el("rect", { x: 828, y: 158, width: 24, height: 24, rx: 4, fill: "#ffd36e" });
+        el("text", { x: 840, y: 206, fill: "#8f88a3", "font-family": "JetBrains Mono", "font-size": 11, "text-anchor": "middle", "letter-spacing": 2 }).textContent = "GOAL";
+
+        walker = el("circle", { r: 7, fill: "#ece6d8", cx: 60, cy: 170 });
+        walker.style.filter = "drop-shadow(0 0 6px rgba(236,230,216,.8))";
+
+        // Stats
+        const p = takeChance();
+        const detour = branches.reduce((s, b) => s + p * 2 * b.len, 0);
+        choicesEl.textContent = n;
+        detourEl.textContent = "+" + Math.round((detour / mainLen) * 100) + "%";
+        const pct = detour / mainLen;
+        verdict.innerHTML =
+          n === 0 ? "<b>Hallway.</b> One path, no choices. The player's whole attention goes to learning the controls."
+          : pct < 0.35 ? "<b>Guided.</b> A few side passages to reward curiosity, but the main path is still obvious."
+          : pct < 0.9 ? "<b>Open.</b> Plenty to explore, and a new player will often wander before finding the goal."
+          : "<b>Open world.</b> Lots of freedom, and lots of ways to get lost. Without strong landmarks, a new player can spend most of their time off the path.";
+
+        newWalk();
+      }
+
+      function takeChance() {
+        const open = +input.value;
+        const base = 0.25 + open * 0.004;
+        return landmark ? base * 0.35 : base;
+      }
+
+      function newWalk() {
+        const p = takeChance();
+        walkPath = [];
+        for (let i = 0; i < mainS.length; i++) {
+          walkPath.push(mainS[i]);
+          for (const b of branches) {
+            if (b.idx === i && Math.random() < p) {
+              walkPath.push(...b.pts, ...[...b.pts].reverse());
+            }
+          }
+        }
+        walkI = 0;
+      }
+
+      let last = performance.now(), pause = 0;
+      function loop(now) {
+        const dt = Math.min(0.05, (now - last) / 1000);
+        last = now;
+        if (walker && walkPath.length) {
+          if (pause > 0) {
+            pause -= dt;
+            if (pause <= 0) newWalk();
+          } else {
+            walkI += dt * 55;
+            if (walkI >= walkPath.length - 1) { walkI = walkPath.length - 1; pause = 0.9; }
+          }
+          const [x, y] = walkPath[Math.floor(walkI)];
+          walker.setAttribute("cx", x);
+          walker.setAttribute("cy", y);
+        }
+        if (!reduce) requestAnimationFrame(loop);
+      }
+
+      input.addEventListener("input", build);
+      lmBtns.forEach((b) => b.addEventListener("click", () => {
+        landmark = b.dataset.l === "1";
+        lmBtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        build();
+      }));
+      build();
+      requestAnimationFrame(loop);
+    })();
+  </script>
+</body>
+</html>
