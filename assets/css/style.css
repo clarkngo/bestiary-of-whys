@@ -507,6 +507,9 @@ img, svg, canvas { display: block; max-width: 100%; }
   margin-bottom: 2rem;
 }
 
+.footer .byline a { color: var(--paper); text-underline-offset: 3px; }
+.footer .byline a:hover { color: var(--accent); }
+
 /* ==========================================================
    Essay pages
    ========================================================== */
