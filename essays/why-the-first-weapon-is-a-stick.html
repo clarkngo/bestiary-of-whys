@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why the first weapon is a stick — Bestiary of Whys</title>
+  <meta name="description" content="Why so many games hand you a stick, a wooden sword, or a rusty blade first. Headroom, contrast, story, and the joy of the first upgrade.">
+  <meta name="theme-color" content="#07060d">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="--accent: var(--wood)">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"></div>
+  <canvas id="spores" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="../">
+      <img src="../assets/img/favicon.svg" alt="" width="30" height="30">
+      <span>Bestiary <em>of Whys</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="../#entries">All entries</a>
+      <a href="why-intro-monsters-exist.html">← Previous</a>
+    </div>
+  </nav>
+
+  <header class="essay-hero wrap">
+    <div>
+      <div class="eyebrow reveal">Entry No. 003 · Progression</div>
+      <h1 class="reveal" style="--d:.1s">Why the first weapon is a <em>stick</em></h1>
+      <p class="dek reveal" style="--d:.2s">A wooden sword, a rusty knife, a branch off the nearest tree. Games start you with something bad on purpose. The stick isn't really there to fight with. It's there to be replaced.</p>
+      <div class="meta reveal" style="--d:.3s">
+        <span>Lens <b>Headroom</b></span>
+        <span>Lens <b>Contrast</b></span>
+        <span>Lens <b>Story</b></span>
+        <span>Read <b>8 min</b></span>
+      </div>
+    </div>
+    <div class="specimen reveal" style="--d:.2s">
+      <span class="label l1">Specimen 003</span>
+      <span class="label l2">Temporary by design</span>
+      <span class="label l3">Damage: 2</span>
+      <span class="label l4">Durability: low</span>
+      <svg class="stick-hero" viewBox="0 0 200 200" role="img" aria-label="A crooked wooden stick with a single green leaf.">
+        <defs>
+          <linearGradient id="wood" x1="0" x2="1">
+            <stop offset="0" stop-color="#7a4b25"/>
+            <stop offset=".45" stop-color="#d9a066"/>
+            <stop offset="1" stop-color="#8a5a30"/>
+          </linearGradient>
+          <radialGradient id="leaf" cx="30%" cy="30%" r="80%">
+            <stop offset="0" stop-color="#e0ffc9"/>
+            <stop offset=".6" stop-color="#a6ff6e"/>
+            <stop offset="1" stop-color="#3c8a1c"/>
+          </radialGradient>
+          <radialGradient id="stickShadow" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#000" stop-opacity=".5"/>
+            <stop offset="1" stop-color="#000" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <ellipse cx="100" cy="182" rx="60" ry="7" fill="url(#stickShadow)"/>
+        <g class="sway">
+          <path d="M96 176 C92 150 104 128 98 104 C93 82 106 62 101 38 C99 28 103 20 104 14" stroke="url(#wood)" stroke-width="11" stroke-linecap="round" fill="none"/>
+          <path d="M100 98 C112 90 122 88 130 76" stroke="url(#wood)" stroke-width="6" stroke-linecap="round" fill="none"/>
+          <path d="M99 62 C90 56 84 50 80 42" stroke="url(#wood)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+          <ellipse cx="99" cy="132" rx="3.2" ry="2.2" fill="#5a3518"/>
+          <ellipse cx="102" cy="80" rx="2.6" ry="1.8" fill="#5a3518"/>
+          <path d="M96 150 C98 146 98 142 96 138" stroke="#5a3518" stroke-width="1.4" fill="none" opacity=".6"/>
+          <g class="leaf-g">
+            <path d="M130 76 C140 60 160 58 168 64 C160 78 146 86 130 76 Z" fill="url(#leaf)"/>
+            <path d="M131 76 C142 70 152 66 166 64" stroke="#3c8a1c" stroke-width="1.2" fill="none"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </header>
+
+  <article class="article wrap">
+    <p class="reveal">Almost every adventure starts the same way. You wake up somewhere ordinary, and the game hands you something that barely counts as a weapon: a stick, a wooden practice sword, a kitchen knife, a rusty blade someone threw away. Ten minutes later you've replaced it, and you never think about it again. <strong>That's the point.</strong> The first weapon is one of the few items in a game designed specifically to be forgotten, and that's exactly what makes it useful.</p>
+
+    <p class="reveal">Why start so low? Why not hand the hero a proper sword and get on with it? There are four answers: room to grow, how we perceive improvement, what the stick says about the story, and what a weak weapon teaches.</p>
+
+    <h2 class="reveal"><span class="k">I · Headroom</span>You need somewhere to climb</h2>
+
+    <p class="reveal">Every progression system has a ceiling, the most powerful the player will ever be. The distance between where the player starts and that ceiling is the <strong>headroom</strong>, and the whole progression system has to fit inside it. Every new weapon, level, and upgrade uses up a piece of it.</p>
+
+    <p class="reveal">If the hero starts with a fine steel sword, the designer has already spent much of that distance before the game begins. Every later weapon can only be a little better, and "a little better" is hard to get excited about. Starting with a stick gives the designer the most room possible, and the stick is about as low as a weapon can start.</p>
+
+    <h2 class="reveal"><span class="k">II · Contrast</span>Upgrades are felt as ratios</h2>
+
+    <p class="reveal">How much better does a new sword feel? Not as much as its numbers say. People notice change <em>relative</em> to what they already have, an idea psychologists call the <strong>Weber–Fechner law</strong>. Going from 2 damage to 4 feels like doubling your strength. Going from 60 to 62 barely registers, even though both upgrades add the same two points.</p>
+
+    <p class="reveal">The figure below has six weapons and a fixed endgame blade at 100 damage. Move the starting weapon's strength and watch what happens to how each upgrade feels.</p>
+
+    <figure class="figure wide reveal">
+      <div class="arsenal" id="arsenal">
+        <div class="weapon">
+          <div class="w-art"><svg viewBox="0 0 60 160" aria-hidden="true">
+            <path d="M30 150 C27 125 34 100 29 75 C26 55 33 35 31 14" stroke="#c48a52" stroke-width="7" stroke-linecap="round" fill="none"/>
+            <path d="M30 88 C37 80 42 78 46 70" stroke="#c48a52" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+            <path d="M46 70 C50 62 58 61 60 64 C56 70 51 72 46 70 Z" fill="#a6ff6e"/>
+          </svg></div>
+          <div class="w-name">Stick</div>
+          <div class="w-dmg" data-i="0">2</div>
+          <div class="w-gain"><i></i></div><div class="w-pct">start</div>
+        </div>
+        <div class="weapon">
+          <div class="w-art"><svg viewBox="0 0 60 160" aria-hidden="true">
+            <path d="M30 152 L30 60" stroke="#8a5a30" stroke-width="8" stroke-linecap="round"/>
+            <ellipse cx="30" cy="42" rx="13" ry="28" fill="#a06a3a"/>
+            <ellipse cx="26" cy="34" rx="4" ry="10" fill="#c48a52" opacity=".7"/>
+            <circle cx="22" cy="48" r="2" fill="#cfd6e0"/><circle cx="37" cy="36" r="2" fill="#cfd6e0"/><circle cx="31" cy="24" r="2" fill="#cfd6e0"/>
+          </svg></div>
+          <div class="w-name">Club</div>
+          <div class="w-dmg" data-i="1"></div>
+          <div class="w-gain"><i></i></div><div class="w-pct"></div>
+        </div>
+        <div class="weapon">
+          <div class="w-art"><svg viewBox="0 0 60 160" aria-hidden="true">
+            <rect x="27" y="120" width="6" height="28" rx="2" fill="#6b4226"/>
+            <circle cx="30" cy="151" r="4.5" fill="#9aa3b0"/>
+            <rect x="15" y="113" width="30" height="7" rx="3" fill="#9aa3b0"/>
+            <path d="M25 113 L35 113 L35 62 L30 50 L25 62 Z" fill="#cfd6e0"/>
+            <path d="M30 113 L30 52" stroke="#fff" stroke-width="1.2" opacity=".5"/>
+          </svg></div>
+          <div class="w-name">Short sword</div>
+          <div class="w-dmg" data-i="2"></div>
+          <div class="w-gain"><i></i></div><div class="w-pct"></div>
+        </div>
+        <div class="weapon">
+          <div class="w-art"><svg viewBox="0 0 60 160" aria-hidden="true">
+            <rect x="27" y="122" width="6" height="26" rx="2" fill="#3b2a52"/>
+            <circle cx="30" cy="151" r="4.5" fill="#d9a066"/>
+            <path d="M12 116 Q30 108 48 116 L48 122 Q30 116 12 122 Z" fill="#d9a066"/>
+            <path d="M25 116 L35 116 L35 34 L30 20 L25 34 Z" fill="#dfe5ee"/>
+            <path d="M30 116 L30 22" stroke="#fff" stroke-width="1.2" opacity=".6"/>
+          </svg></div>
+          <div class="w-name">Longsword</div>
+          <div class="w-dmg" data-i="3"></div>
+          <div class="w-gain"><i></i></div><div class="w-pct"></div>
+        </div>
+        <div class="weapon">
+          <div class="w-art"><svg viewBox="0 0 60 160" aria-hidden="true">
+            <rect x="26" y="124" width="8" height="25" rx="2" fill="#2a2140"/>
+            <path d="M24 149 L36 149 L30 157 Z" fill="#ff6b8b"/>
+            <path d="M6 117 L54 117 L50 124 L10 124 Z" fill="#7d8796"/>
+            <path d="M21 117 L39 117 L39 22 L30 4 L21 22 Z" fill="#c4ccd8"/>
+            <path d="M30 117 L30 8" stroke="#fff" stroke-width="1.6" opacity=".5"/>
+          </svg></div>
+          <div class="w-name">Greatsword</div>
+          <div class="w-dmg" data-i="4"></div>
+          <div class="w-gain"><i></i></div><div class="w-pct"></div>
+        </div>
+        <div class="weapon legendary">
+          <div class="w-art"><svg viewBox="0 0 60 160" aria-hidden="true">
+            <defs>
+              <linearGradient id="leg" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0" stop-color="#9b7bff"/>
+                <stop offset="1" stop-color="#6fd3ff"/>
+              </linearGradient>
+              <filter id="legGlow" x="-100%" y="-20%" width="300%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+            </defs>
+            <path d="M23 116 L37 116 L37 24 L30 4 L23 24 Z" fill="url(#leg)" filter="url(#legGlow)" opacity=".8"/>
+            <rect x="27" y="122" width="6" height="26" rx="2" fill="#1b1530"/>
+            <circle cx="30" cy="151" r="4.5" fill="#ffb547"/>
+            <path d="M8 120 Q20 110 30 118 Q40 110 52 120 L48 124 Q30 118 12 124 Z" fill="#ffb547"/>
+            <circle cx="30" cy="119" r="4" fill="#ff6b8b"/>
+            <path d="M24 116 L36 116 L36 24 L30 6 L24 24 Z" fill="url(#leg)"/>
+            <path d="M30 116 L30 8" stroke="#fff" stroke-width="1.4" opacity=".8"/>
+          </svg></div>
+          <div class="w-name">Legendary</div>
+          <div class="w-dmg" data-i="5">100</div>
+          <div class="w-gain"><i></i></div><div class="w-pct"></div>
+        </div>
+      </div>
+
+      <div class="dial-panel" style="margin-top:2rem">
+        <div class="demo-controls" style="margin-top:0">
+          <div>
+            <div class="eyebrow" style="margin-bottom:.8rem">Starting weapon damage: <span id="sv">2</span></div>
+            <input class="range" id="start" type="range" min="2" max="80" value="2" aria-label="Starting weapon damage" style="background: linear-gradient(90deg, var(--wood), var(--paper-2))">
+            <div class="range-labels"><span>A stick</span><span>A fine sword</span></div>
+          </div>
+          <div class="score">
+            <span>Each upgrade feels<b id="feel">+119%</b></span>
+            <span>Headroom<b id="head">50×</b></span>
+          </div>
+        </div>
+        <p class="verdict" id="stick-verdict"></p>
+      </div>
+      <figcaption><b>Fig. 1 · Headroom and the felt upgrade</b><span>The endgame weapon is the same in every case. Only the starting point moves. Each step is spaced evenly as a ratio, the way the upgrades would feel.</span></figcaption>
+    </figure>
+
+    <p class="pull reveal">A weapon doesn't feel strong by itself. It feels strong compared to the one you just put down.</p>
+
+    <p class="reveal">That's why the <strong>first upgrade</strong> is one of the best moments in many games. It's the biggest relative jump the player will ever get. Going from a stick to a real sword can double or triple your damage in one step, and fights that took five swings now take two. The stick is there to make that moment possible.</p>
+
+    <p class="reveal">It also tells you when the upgrade should arrive: early. The stick only has to last long enough for the player to feel how weak it is. Leave it in their hands too long and it stops being a setup and becomes a chore.</p>
+
+    <h2 class="reveal"><span class="k">III · Story</span>A stick says you're nobody yet</h2>
+
+    <p class="reveal">Items tell stories without any dialogue. A hero holding a stick is someone who hasn't done anything yet, with no training, no reputation, and no resources. It's the start of the "zero to hero" arc, and the player feels that arc through their equipment, not through a cutscene.</p>
+
+    <div class="note history reveal">
+      <div class="h">Historical note</div>
+      <p>In <strong>The Legend of Zelda (1986)</strong>, the first item you can get is a <em>wooden</em> sword, given to you by an old man in a cave at the very start. Better swords come later, and to wield the best ones you have to grow stronger. From the first screen, the sword tells you where you are in the story.</p>
+    </div>
+
+    <p class="reveal">That's why the stick is usually <em>visibly</em> improvised. It's bent, it has bark on it, and sometimes there's still a leaf. A clean, well-made starting weapon would say the hero is already prepared. The crooked branch says they aren't, and that the game is about getting there.</p>
+
+    <h2 class="reveal"><span class="k">IV · Learning</span>A weak weapon makes fights longer</h2>
+
+    <p class="reveal">There's also a practical reason. If your first weapon kills everything in one hit, you never see what enemies do. They die before they attack, before they wind up, before they show any pattern. You learn to press a button, and nothing else.</p>
+
+    <p class="reveal">A weak weapon <strong>stretches out the first fights</strong> just enough that the player sees the whole exchange: the enemy approaches, winds up, attacks, recovers. It pairs naturally with <a href="why-intro-monsters-exist.html">intro monsters</a>, which are built to show you those patterns. A stick against a <a href="why-slimes-are-weak.html">slime</a> is a three-hit fight, and three hits is enough time to learn the rhythm of combat.</p>
+
+    <div class="note reveal">
+      <div class="h">Design lens</div>
+      <p>Tune the starting weapon against the first enemy, not on its own. The question isn't "how strong is the stick?" It's "how many swings should the first fight take?" Usually the answer is a few: enough to learn from, not so many that it drags.</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">V · The break</span>When the stick stays, and when it's a sword</h2>
+
+    <p class="reveal">One common way to break this convention is to give the player full power first and then take it away. Some games open with a short prologue where you're at your strongest, then strip your gear and send you back to the beginning. <strong>Metroid Prime (2002)</strong> does this: Samus starts with her upgrades and loses most of them early on. The player now knows exactly what they're working toward, so the stick has a clear goal behind it.</p>
+
+    <p class="reveal">Another break is to keep the starting weapon. Some games let you upgrade your first weapon all the way to the end, so the stick grows with you instead of being replaced. That swaps "the joy of the new" for attachment: the weapon becomes a record of your journey. Players also invent their own breaks, such as challenge runs that finish a game using only the starting weapon. Those runs only mean something because everyone knows the starting weapon is supposed to be the worst one.</p>
+
+    <div class="note counter reveal">
+      <div class="h">Counterexample</div>
+      <p>Starting strong can work when the game's progression isn't about power at all, for example a game where you get new <em>tools</em> or <em>abilities</em> instead of bigger numbers. When the growth is sideways, you don't need headroom below you. When the growth is upward, start low.</p>
+    </div>
+
+    <p class="reveal">So the first weapon is a stick because a stick is the best possible starting point. It leaves the whole progression ahead of the player. It makes the first upgrade feel enormous, it tells the player the story hasn't started yet, and it keeps early fights long enough to learn from. It's a weapon designed to be dropped, and the game is better for it.</p>
+
+    <div class="takeaways reveal">
+      <div class="eyebrow">Field notes for designers</div>
+      <h3>Choosing a starting weapon</h3>
+      <ol>
+        <li>Decide the ceiling first, then start as far below it as you can. Headroom is what your progression is built from.</li>
+        <li>Think in ratios. A +2 upgrade feels huge at 2 damage and invisible at 60.</li>
+        <li>Make the first upgrade early and large. It's the best moment the stick can give you, so don't delay it.</li>
+        <li>Let the art say "temporary": crooked, worn, improvised. The look should promise a replacement.</li>
+        <li>Tune the stick against the first enemy so early fights take a few swings, long enough to learn the rhythm.</li>
+      </ol>
+    </div>
+
+    <a class="next reveal" href="why-slimes-are-weak.html" style="--n: var(--slime)">
+      <div class="eyebrow">Back to the start · No. 001</div>
+      <div class="t">Why slimes are <em>weak</em> →</div>
+    </a>
+  </article>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Bestiary of Whys · Entry No. 003</span>
+      <a href="../">← Back to all entries</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+    // Headroom and felt-upgrade figure
+    (() => {
+      const CEIL = 100, N = 6;
+      const input = document.getElementById("start");
+      const sv = document.getElementById("sv");
+      const feel = document.getElementById("feel");
+      const head = document.getElementById("head");
+      const verdict = document.getElementById("stick-verdict");
+      const weapons = [...document.querySelectorAll("#arsenal .weapon")];
+
+      const update = () => {
+        const s = +input.value;
+        sv.textContent = s;
+        const ratio = Math.pow(CEIL / s, 1 / (N - 1));
+        const gain = ratio - 1;
+        weapons.forEach((w, i) => {
+          const d = s * Math.pow(ratio, i);
+          w.querySelector(".w-dmg").textContent = Math.round(d);
+          const bar = w.querySelector(".w-gain i");
+          const pct = w.querySelector(".w-pct");
+          if (i === 0) {
+            bar.style.height = "0%";
+            pct.textContent = "start";
+          } else {
+            bar.style.height = Math.min(100, (gain / 1.2) * 100) + "%";
+            pct.textContent = "+" + Math.round(gain * 100) + "%";
+          }
+          // Fade weapons that barely improve on the previous one
+          w.style.setProperty("--g", Math.min(1, 0.35 + gain * 0.9));
+        });
+        feel.textContent = "+" + Math.round(gain * 100) + "%";
+        head.textContent = (CEIL / s >= 10 ? Math.round(CEIL / s) : (CEIL / s).toFixed(1)) + "×";
+
+        verdict.innerHTML =
+          gain >= 0.8 ? "<b>Stick start.</b> Every new weapon feels like a different game. Fights you struggled with become easy, and the player notices right away."
+          : gain >= 0.35 ? "<b>Modest start.</b> Upgrades still feel good, but each one is a step rather than a leap. Fine for a shorter game."
+          : gain >= 0.15 ? "<b>Strong start.</b> Upgrades show up in the numbers but not in how fights feel. Players start comparing stat screens instead of feeling stronger."
+          : "<b>No headroom.</b> The hero began almost at the ceiling. New weapons are just numbers going up, and the first upgrade feels like nothing.";
+      };
+      input.addEventListener("input", update);
+      update();
+    })();
+  </script>
+</body>
+</html>

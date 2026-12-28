@@ -11,6 +11,7 @@ index.html                       Home page: hero, entry cards, method
 essays/
   why-slimes-are-weak.html       Entry 001 (threat dial, palette-swap ladder)
   why-intro-monsters-exist.html  Entry 002 (telegraph demo, onboarding ramp)
+  why-the-first-weapon-is-a-stick.html  Entry 003 (headroom and upgrade-feel figure)
   _template.html                 Copy this to start a new entry
 assets/
   css/style.css                  The whole design system
@@ -39,7 +40,7 @@ All links are relative, so the site works under a project subpath without any co
 ## Adding an entry
 
 1. Copy `essays/_template.html` to `essays/why-<thing>.html`.
-2. Set the accent color on `<body>`: `--slime`, `--ember`, `--violet`, `--rose`, or `--sky`.
+2. Set the accent color on `<body>`: `--slime`, `--ember`, `--violet`, `--rose`, `--sky`, or `--wood`.
 3. Write it using the three lenses: **the player**, **the maker**, **the break**.
 4. On `index.html`, move the matching card out of the "In the field" list and into a full `.card`.
 
