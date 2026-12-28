@@ -17,6 +17,12 @@ essays/
   why-mimics-exist.html          Entry 006 (six chests, adjustable tells)
   why-bosses-get-health-bars.html  Entry 007 (boss fight with bar, no bar, or body damage)
   why-the-first-level-is-a-hallway.html  Entry 008 (level openness and landmark map)
+  why-goblins-come-in-groups.html  Entry 009 (goblin pack with attack tokens on or off)
+  why-the-shopkeeper-cant-be-robbed.html  Entry 010 (shop with three rules for theft)
+  why-explosive-barrels-are-red.html  Entry 011 (will-it-explode guessing game)
+  why-there-is-always-an-ice-level.html  Entry 012 (stop-in-the-zone friction demo)
+  why-health-potions-are-red.html  Entry 013 (potion reaction-time test)
+  why-save-points-glow.html  Entry 014 (save spacing simulator)
   _template.html                 Copy this to start a new entry
 assets/
   css/style.css                  The whole design system

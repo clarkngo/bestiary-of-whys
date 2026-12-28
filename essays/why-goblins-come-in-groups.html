@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why goblins come in groups — Bestiary of Whys</title>
+  <meta name="description" content="One goblin is barely a threat. Six are a lesson. Why games build small enemies as crowds that teach positioning, priority, and when to retreat.">
+  <meta name="author" content="clarkngo">
+  <meta name="theme-color" content="#07060d">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="--accent: var(--slime)">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"></div>
+  <canvas id="spores" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="../">
+      <img src="../assets/img/favicon.svg" alt="" width="30" height="30">
+      <span>Bestiary <em>of Whys</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="../#entries">All entries</a>
+      <a href="why-the-first-level-is-a-hallway.html">← Previous</a>
+      <a href="why-the-shopkeeper-cant-be-robbed.html">Next →</a>
+    </div>
+  </nav>
+
+  <header class="essay-hero wrap">
+    <div>
+      <div class="eyebrow reveal">Entry No. 009 · Monsters</div>
+      <h1 class="reveal" style="--d:.1s">Why goblins come in <em>groups</em></h1>
+      <p class="dek reveal" style="--d:.2s">One goblin goes down in a hit. Six of them can end your run. The goblin isn't designed as a monster but as a crowd, and crowds teach you where to stand and who to hit first.</p>
+      <div class="meta reveal" style="--d:.3s">
+        <span>Lens <b>Numbers</b></span>
+        <span>Lens <b>Space</b></span>
+        <span>Lens <b>Priority</b></span>
+        <span>Read <b>8 min</b></span>
+      </div>
+    </div>
+    <div class="specimen reveal" style="--d:.2s">
+      <span class="label l1">Specimen 009</span>
+      <span class="label l2">Never alone</span>
+      <span class="label l3">HP: low</span>
+      <span class="label l4">Count: many</span>
+      <svg class="goblin-hero" viewBox="0 0 200 200" role="img" aria-label="Three green goblins, one in front grinning and two behind it.">
+  <defs>
+    <radialGradient id="gobG" cx="40%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#d9ff9e"/>
+      <stop offset=".55" stop-color="#7fd14a"/>
+      <stop offset="1" stop-color="#2f6a16"/>
+    </radialGradient>
+    <radialGradient id="gobBack" cx="40%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#9ccf6a"/>
+      <stop offset="1" stop-color="#1f4410"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="100" cy="182" rx="76" ry="8" fill="#000" opacity=".4"/>
+  <g class="gob-b1" opacity=".75">
+    <path d="M30 96 L14 78 L40 88 Z M80 96 L96 78 L70 88 Z" fill="url(#gobBack)"/>
+    <ellipse cx="55" cy="104" rx="27" ry="25" fill="url(#gobBack)"/>
+    <circle cx="46" cy="102" r="3.4" fill="#ffd36e"/><circle cx="64" cy="102" r="3.4" fill="#ffd36e"/>
+  </g>
+  <g class="gob-b2" opacity=".75">
+    <path d="M120 96 L104 78 L130 88 Z M170 96 L186 78 L160 88 Z" fill="url(#gobBack)"/>
+    <ellipse cx="145" cy="104" rx="27" ry="25" fill="url(#gobBack)"/>
+    <circle cx="136" cy="102" r="3.4" fill="#ffd36e"/><circle cx="154" cy="102" r="3.4" fill="#ffd36e"/>
+  </g>
+  <g class="gob-front">
+    <path d="M62 112 L30 84 L72 100 Z M138 112 L170 84 L128 100 Z" fill="url(#gobG)"/>
+    <ellipse cx="100" cy="124" rx="40" ry="38" fill="url(#gobG)"/>
+    <path d="M78 110 L92 116 M122 110 L108 116" stroke="#1d3a0c" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="88" cy="122" r="5.5" fill="#ffd36e"/><circle cx="112" cy="122" r="5.5" fill="#ffd36e"/>
+    <circle cx="88" cy="122" r="2.4" fill="#0b0a12"/><circle cx="112" cy="122" r="2.4" fill="#0b0a12"/>
+    <path d="M82 140 Q100 154 118 140" stroke="#1d3a0c" stroke-width="3" fill="#1d3a0c"/>
+    <path d="M88 142 L91 148 L94 143 M106 143 L109 148 L112 142" fill="#fffaf0"/>
+    <path d="M80 100 C84 94 92 92 98 92" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".5"/>
+  </g>
+</svg>
+    </div>
+  </header>
+
+  <article class="article wrap">
+
+    <p class="reveal">One goblin is barely a threat. It's small, has a rusty knife, and goes down in a hit or two. But goblins almost never come alone. You hear them before you see them, a cackle from around the corner, and then there are six. <strong>The goblin isn't designed as a monster. It's designed as a crowd.</strong></p>
+
+    <p class="reveal">That makes it a different kind of lesson from the <a href="why-slimes-are-weak.html">slime</a>. The slime teaches you how to fight one thing. The goblin pack teaches you how to fight several at once, which is mostly about where you stand and who you hit first.</p>
+
+    <h2 class="reveal"><span class="k">I · Numbers</span>Weak alone, dangerous together</h2>
+
+    <p class="reveal">A goblin pack's danger doesn't come from any single goblin. It comes from the <strong>combination</strong>. Each one does little damage, but six small hits in a row can take down a player who would beat any one of them easily. That's a useful kind of difficulty for designers, because it can be tuned with a single number: how many goblins are in the room.</p>
+
+    <p class="reveal">It also changes what the player needs to pay attention to. Against one enemy, you watch that enemy. Against a pack, you watch the whole room. That's a big step up in difficulty, made entirely from enemies the player already knows how to beat one at a time.</p>
+
+    <h2 class="reveal"><span class="k">II · Space</span>The crowd teaches you where to stand</h2>
+
+    <p class="reveal">The most important lesson a pack teaches is <strong>positioning</strong>. Stand in the middle of an open room and you'll be surrounded. Back into a doorway or a corridor, and only one or two goblins can reach you at a time. The player learns to look at the shape of a room before a fight, not just at the enemies in it.</p>
+
+    <p class="reveal">That's why designers often introduce goblin packs in open spaces near a narrow exit. The open space shows the danger. The doorway offers the answer. The first time a player retreats into a corridor and the fight suddenly becomes manageable, they've learned something they'll use for the rest of the game.</p>
+
+    <p class="pull reveal">A single enemy tests your reflexes. A crowd tests your judgment: where to stand and who to hit first.</p>
+
+    <h2 class="reveal"><span class="k">III · Fairness</span>Why the mob takes turns</h2>
+
+    <p class="reveal">If every goblin in a pack attacked the moment it could, fights would be impossible. Attacks would overlap and the player couldn't read any of them. Many action games solve this with a quiet trick, often called <strong>attack tokens</strong>: only a small number of enemies are allowed to attack at once. The rest circle, jeer, or wait their turn. Players sometimes joke about enemies politely taking turns in a fight, but that politeness is designed.</p>
+
+    <p class="reveal">Try it. Each goblin winds up (the amber ring) before it strikes. Click a goblin to defeat it while it's winding up. Add more goblins, then turn attack tokens off and see what happens.</p>
+
+    <figure class="figure wide reveal">
+      <div class="stage">
+        <canvas id="gob-canvas" width="900" height="420" aria-label="A ring of goblins around the player. Click goblins to defeat them."></canvas>
+        <div class="msg" id="gob-msg">Click a goblin while it winds up</div>
+      </div>
+      <div class="controls">
+        <div class="grow">
+          <div class="eyebrow" style="margin-bottom:.8rem">Goblins: <span id="gob-n">4</span></div>
+          <input class="range" id="gob-count" type="range" min="1" max="8" value="4" aria-label="Number of goblins" style="background: linear-gradient(90deg, var(--slime), var(--rose))">
+          <div class="range-labels"><span>One</span><span>A mob</span></div>
+        </div>
+        <div>
+          <div class="eyebrow" style="margin-bottom:.7rem">Attack tokens</div>
+          <div class="seg" id="gob-tokens" role="group" aria-label="Attack tokens">
+            <button type="button" data-t="1" aria-pressed="true">On (2 at a time)</button>
+            <button type="button" data-t="0" aria-pressed="false">Off</button>
+          </div>
+        </div>
+        <div class="score">
+          <span>Defeated<b id="gob-kills">0</b></span>
+          <span>Hits taken<b id="gob-hits">0</b></span>
+          <span>Most at once<b id="gob-peak">0</b></span>
+        </div>
+      </div>
+      <p class="verdict" id="gob-verdict"></p>
+      <figcaption><b>Fig. 1 · The fair mob</b><span>The goblins are identical in both modes. With tokens on, at most two wind up at once. With tokens off, their attacks pile up.</span></figcaption>
+    </figure>
+
+    <p class="reveal">With tokens on, even eight goblins feel like a busy but fair fight, because you never have to read more than two attacks at once. With tokens off, the same eight become a wall of overlapping strikes. The difference isn't the goblins. It's the rule that decides when they're allowed to act.</p>
+
+    <h2 class="reveal"><span class="k">IV · Priority</span>Find the one that matters</h2>
+
+    <p class="reveal">Packs often have a <strong>leader</strong>: a shaman, a chieftain, a goblin with a bigger hat. Leaders give the crowd a weak point and give the player a second question to answer. It's no longer just "where do I stand?" but also "who do I hit first?"</p>
+
+    <div class="note history reveal">
+      <div class="h">Historical note</div>
+      <p>In <strong>Diablo II (2000)</strong>, packs of small demons called the Fallen travel with Fallen Shamans, which can bring dead Fallen back to life. The Fallen are also cowards: when one of them dies, the others nearby tend to run away. The result is a clear lesson in priority. Kill the shaman first, and the rest of the pack scatters instead of endlessly getting back up.</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">V · Readability</span>A pack announces itself</h2>
+
+    <p class="reveal">Goblins are built to be read as a group. They're small, they share one silhouette, and they're usually loud. That makes counting them easy, and counting them tells the player how hard the fight will be before it starts. A different-looking goblin in the pack stands out immediately, which is exactly how a leader should look.</p>
+
+    <div class="note reveal">
+      <div class="h">Design lens</div>
+      <p>If you want players to make decisions about a crowd, make the crowd easy to count and the important member easy to spot. Identical enemies plus one obvious exception is a clear question.</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">VI · The break</span>The goblin that runs</h2>
+
+    <p class="reveal">Because players expect goblins to swarm and fight, a goblin that does neither is a surprise.</p>
+
+    <div class="note counter reveal">
+      <div class="h">Counterexample</div>
+      <p><strong>Diablo III (2012)</strong> has the Treasure Goblin: a single goblin carrying a huge sack of loot that never attacks. It just runs, and if you don't catch it in time, it escapes through a portal with everything it's carrying. It flips the whole convention: alone instead of in a pack, fleeing instead of attacking, and a chase instead of a fight.</p>
+    </div>
+
+    <p class="reveal">So goblins come in groups because a group teaches what a single enemy can't. It makes the player think about space, numbers, and priority, it creates difficulty out of enemies they already understand, and with a few rules about taking turns, it stays fair even when the room fills up.</p>
+
+    <div class="takeaways reveal">
+      <div class="eyebrow">Field notes for designers</div>
+      <h3>Designing a pack</h3>
+      <ol>
+        <li>Keep each member weak and simple. The challenge should come from the combination.</li>
+        <li>Introduce packs in open rooms with a narrow exit nearby, so positioning has an obvious answer.</li>
+        <li>Limit how many enemies attack at once. Two readable attacks beat six overlapping ones.</li>
+        <li>Give the pack a leader that looks different, so the player has a clear target.</li>
+        <li>Make packs easy to count. The number of enemies should tell the player how hard the fight is.</li>
+      </ol>
+    </div>
+
+    <a class="next reveal" href="why-the-shopkeeper-cant-be-robbed.html" style="--n: var(--wood)">
+      <div class="eyebrow">Next entry · No. 010</div>
+      <div class="t">Why the shopkeeper <em>can't be robbed</em> →</div>
+    </a>
+  </article>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Bestiary of Whys · Entry No. 009</span>
+      <span class="byline">Written and designed by <a href="https://github.com/clarkngo" target="_blank" rel="noopener">clarkngo</a> · © 2026</span>
+      <a href="../">← Back to all entries</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+(() => {
+      const canvas = document.getElementById("gob-canvas");
+      const ctx = canvas.getContext("2d");
+      const W = canvas.width, H = canvas.height, CX = W / 2, CY = H / 2 + 10;
+      const countIn = document.getElementById("gob-count");
+      const nEl = document.getElementById("gob-n");
+      const killsEl = document.getElementById("gob-kills");
+      const hitsEl = document.getElementById("gob-hits");
+      const peakEl = document.getElementById("gob-peak");
+      const msg = document.getElementById("gob-msg");
+      const verdict = document.getElementById("gob-verdict");
+      const tokBtns = document.querySelectorAll("#gob-tokens button");
+      const WIND = 1.1, MAX_TOKENS = 2;
+      let tokens = true, gobs = [], kills = 0, hits = 0, peak = 0, playerFlash = 0, visible = true;
+
+      const rand = (a, b) => a + Math.random() * (b - a);
+
+      function makeGob(i, n) {
+        const a = (i / n) * Math.PI * 2 - Math.PI / 2;
+        return { a, r: 150, state: "idle", t: rand(0.6, 2.2), dead: 0, jeer: 0, flash: 0 };
+      }
+
+      function reset() {
+        const n = +countIn.value;
+        nEl.textContent = n;
+        gobs = Array.from({ length: n }, (_, i) => makeGob(i, n));
+        kills = 0; hits = 0; peak = 0;
+        update();
+        const crowd = n >= 6;
+        verdict.innerHTML = tokens
+          ? (crowd ? "<b>Tokens on, big mob.</b> The room is full, but only two goblins attack at once. It's busy, and still readable." : "<b>Tokens on.</b> Only two goblins can wind up at a time. The others wait and jeer.")
+          : (crowd ? "<b>Tokens off, big mob.</b> Wind-ups overlap and strikes land together. Nobody can read this fight." : "<b>Tokens off.</b> Every goblin attacks whenever it's ready. With a few, it's fine. Add more and watch it fall apart.");
+      }
+
+      function update() {
+        killsEl.textContent = kills;
+        hitsEl.textContent = hits;
+        peakEl.textContent = peak;
+      }
+
+      function pos(g) { return [CX + Math.cos(g.a) * g.r * 1.55, CY + Math.sin(g.a) * g.r * 0.95]; }
+
+      function step(dt) {
+        let active = gobs.filter((g) => !g.dead && (g.state === "wind" || g.state === "strike")).length;
+        for (const g of gobs) {
+          g.flash = Math.max(0, g.flash - dt * 4);
+          g.jeer = Math.max(0, g.jeer - dt);
+          if (g.dead) { g.dead -= dt; if (g.dead <= 0) { g.dead = 0; g.state = "idle"; g.t = rand(0.8, 1.8); } continue; }
+          g.a += dt * 0.08;
+          g.t -= dt;
+          if (g.state === "idle" && g.t <= 0) {
+            if (tokens && active >= MAX_TOKENS) { g.t = rand(0.3, 0.7); g.jeer = 0.5; }
+            else { g.state = "wind"; g.t = WIND; active++; }
+          } else if (g.state === "wind" && g.t <= 0) {
+            g.state = "strike"; g.t = 0.18;
+            hits++; playerFlash = 1; update();
+          } else if (g.state === "strike" && g.t <= 0) {
+            g.state = "idle"; g.t = rand(1.0, 2.4); active--;
+          }
+        }
+        const now = gobs.filter((g) => !g.dead && g.state === "wind").length;
+        if (now > peak) { peak = now; update(); }
+        playerFlash = Math.max(0, playerFlash - dt * 3);
+      }
+
+      function drawGob(g) {
+        const [x, y] = pos(g);
+        const winding = g.state === "wind";
+        const p = winding ? 1 - g.t / WIND : 0;
+        if (winding) {
+          ctx.strokeStyle = `rgba(255,181,71,${0.4 + p * 0.6})`;
+          ctx.lineWidth = 3;
+          ctx.beginPath(); ctx.arc(x, y, 30 + (1 - p) * 16, -Math.PI / 2, -Math.PI / 2 + p * Math.PI * 2); ctx.stroke();
+        }
+        if (g.state === "strike") {
+          ctx.strokeStyle = "rgba(255,107,139,.9)"; ctx.lineWidth = 4;
+          ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(CX, CY); ctx.stroke();
+        }
+        const jx = g.jeer ? Math.sin(g.jeer * 40) * 3 : 0;
+        ctx.save(); ctx.translate(x + jx, y);
+        const grad = ctx.createRadialGradient(-6, -8, 2, 0, 0, 24);
+        const dim = tokens && g.state === "idle" ? 0.75 : 1;
+        grad.addColorStop(0, `rgba(217,255,158,${dim})`); grad.addColorStop(0.6, `rgba(127,209,74,${dim})`); grad.addColorStop(1, `rgba(47,106,22,${dim})`);
+        ctx.fillStyle = grad;
+        ctx.beginPath(); ctx.moveTo(-14, -4); ctx.lineTo(-34, -20); ctx.lineTo(-10, -12); ctx.fill();
+        ctx.beginPath(); ctx.moveTo(14, -4); ctx.lineTo(34, -20); ctx.lineTo(10, -12); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(0, 0, 20, 19, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = winding ? "#ffb547" : "#ffd36e";
+        ctx.beginPath(); ctx.arc(-7, -2, 3, 0, 7); ctx.arc(7, -2, 3, 0, 7); ctx.fill();
+        if (g.flash) { ctx.globalAlpha = g.flash; ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.ellipse(0, 0, 22, 21, 0, 0, 7); ctx.fill(); }
+        ctx.restore();
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, W, H);
+        ctx.strokeStyle = "rgba(236,230,216,.06)";
+        ctx.beginPath(); ctx.ellipse(CX, CY, 150 * 1.55, 150 * 0.95, 0, 0, Math.PI * 2); ctx.stroke();
+        // player
+        ctx.fillStyle = playerFlash ? `rgba(255,107,139,${0.5 + playerFlash * 0.5})` : "#ece6d8";
+        ctx.shadowColor = playerFlash ? "#ff6b8b" : "rgba(236,230,216,.6)"; ctx.shadowBlur = 20;
+        ctx.beginPath(); ctx.roundRect(CX - 16, CY - 26, 32, 52, 12); ctx.fill();
+        ctx.shadowBlur = 0;
+        for (const g of gobs) if (!g.dead) drawGob(g);
+      }
+
+      let last = performance.now();
+      function loop(now) {
+        const dt = Math.min(0.05, (now - last) / 1000); last = now;
+        if (visible) { step(dt); draw(); }
+        requestAnimationFrame(loop);
+      }
+
+      canvas.addEventListener("pointerdown", (e) => {
+        const r = canvas.getBoundingClientRect();
+        const x = ((e.clientX - r.left) / r.width) * W, y = ((e.clientY - r.top) / r.height) * H;
+        let best = null, bd = 40;
+        for (const g of gobs) {
+          if (g.dead) continue;
+          const [gx, gy] = pos(g);
+          const d = Math.hypot(gx - x, gy - y);
+          if (d < bd) { bd = d; best = g; }
+        }
+        if (!best) return;
+        if (best.state === "wind") {
+          best.dead = 1.6; best.state = "idle"; kills++; msg.textContent = "Got it";
+        } else {
+          best.flash = 1; msg.textContent = "Too early: wait for the wind-up";
+        }
+        update();
+      });
+
+      countIn.addEventListener("input", reset);
+      tokBtns.forEach((b) => b.addEventListener("click", () => {
+        tokens = b.dataset.t === "1";
+        tokBtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        reset();
+      }));
+      new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(canvas);
+      reset();
+      requestAnimationFrame(loop);
+    })();
+  </script>
+</body>
+</html>

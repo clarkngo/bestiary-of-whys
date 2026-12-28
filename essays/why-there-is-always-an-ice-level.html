@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why there's always an ice level — Bestiary of Whys</title>
+  <meta name="description" content="Grass, desert, water, ice. Why the slippery world shows up in so many games: changing one rule, friction, makes familiar controls feel new and teaches the player to plan ahead.">
+  <meta name="author" content="clarkngo">
+  <meta name="theme-color" content="#07060d">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="--accent: var(--sky)">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"></div>
+  <canvas id="spores" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="../">
+      <img src="../assets/img/favicon.svg" alt="" width="30" height="30">
+      <span>Bestiary <em>of Whys</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="../#entries">All entries</a>
+      <a href="why-explosive-barrels-are-red.html">← Previous</a>
+      <a href="why-health-potions-are-red.html">Next →</a>
+    </div>
+  </nav>
+
+  <header class="essay-hero wrap">
+    <div>
+      <div class="eyebrow reveal">Entry No. 012 · Levels</div>
+      <h1 class="reveal" style="--d:.1s">Why there's always an <em>ice level</em></h1>
+      <p class="dek reveal" style="--d:.2s">Halfway through, the grass turns to snow and the ground starts sliding. The ice level is the cheapest way to make a game feel new: change one rule, friction, and leave everything else alone.</p>
+      <div class="meta reveal" style="--d:.3s">
+        <span>Lens <b>Rules</b></span>
+        <span>Lens <b>Momentum</b></span>
+        <span>Lens <b>Placement</b></span>
+        <span>Read <b>7 min</b></span>
+      </div>
+    </div>
+    <div class="specimen reveal" style="--d:.2s">
+      <span class="label l1">Specimen 012</span>
+      <span class="label l2">Slippery</span>
+      <span class="label l3">Friction: low</span>
+      <span class="label l4">Grip: none</span>
+      <svg class="ice-hero" viewBox="0 0 200 200" role="img" aria-label="A small character sliding across a glossy ice platform, leaving speed lines behind.">
+  <defs>
+    <linearGradient id="iceTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6f8ff"/><stop offset=".4" stop-color="#9fe0ff"/><stop offset="1" stop-color="#2f7fb0"/>
+    </linearGradient>
+    <linearGradient id="iceShine" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g opacity=".55" fill="#e6f8ff">
+    <circle cx="36" cy="40" r="2.4"/><circle cx="160" cy="30" r="2"/><circle cx="120" cy="58" r="1.6"/><circle cx="70" cy="70" r="1.8"/><circle cx="178" cy="78" r="1.6"/>
+  </g>
+  <path d="M14 140 L186 140 L176 176 L24 176 Z" fill="url(#iceTop)"/>
+  <path d="M14 140 L186 140 L183 148 L17 148 Z" fill="#fff" opacity=".7"/>
+  <rect class="ice-shine" x="20" y="141" width="40" height="6" fill="url(#iceShine)"/>
+  <path d="M40 176 L46 190 L52 176 M120 176 L124 186 L128 176" fill="#9fe0ff" opacity=".8"/>
+  <g class="ice-slider">
+    <g stroke="#e6f8ff" stroke-width="3" stroke-linecap="round" opacity=".7">
+      <path d="M40 112 L62 112 M30 124 L58 124 M44 100 L60 100"/>
+    </g>
+    <g transform="translate(84 84) rotate(-8)">
+      <rect x="0" y="12" width="34" height="40" rx="12" fill="#ff6b8b"/>
+      <circle cx="17" cy="8" r="13" fill="#ffe0c8"/>
+      <path d="M4 4 Q17 -12 30 4 Z" fill="#6fd3ff"/>
+      <circle cx="12" cy="9" r="2" fill="#0b0a12"/><circle cx="22" cy="9" r="2" fill="#0b0a12"/>
+      <path d="M12 15 Q17 19 22 15" stroke="#0b0a12" stroke-width="1.6" fill="none"/>
+      <rect x="2" y="50" width="12" height="6" rx="3" fill="#3a2a7a"/><rect x="20" y="50" width="12" height="6" rx="3" fill="#3a2a7a"/>
+    </g>
+  </g>
+</svg>
+    </div>
+  </header>
+
+  <article class="article wrap">
+
+    <p class="reveal">Somewhere around the middle of a platformer, the grass gives way to snow, the music turns to bells, and the ground starts sliding out from under you. The ice level is one of the most common worlds in games, and one of the most complained about. <strong>It exists because it's the cheapest way to make a game feel new: change one rule and leave everything else alone.</strong></p>
+
+    <h2 class="reveal"><span class="k">I · One rule</span>Same controls, new problem</h2>
+
+    <p class="reveal">On ice, nothing about the controls changes. The run button still runs. The jump button still jumps. The only difference is <strong>friction</strong>: how quickly the character speeds up when you press a direction, and how quickly they stop when you let go. That single number changes how every jump, every enemy, and every ledge plays.</p>
+
+    <p class="reveal">For designers, that's a bargain. A whole new world, with new challenges, from a change to one value. No new verbs to teach, no new buttons, no tutorial. The player already knows how to play. Now they have to play it differently.</p>
+
+    <h2 class="reveal"><span class="k">II · Momentum</span>The level that makes you plan ahead</h2>
+
+    <p class="reveal">On normal ground, you can react. You see a pit, you stop. On ice, stopping takes time and distance, so you have to decide <em>before</em> you need to. That's the real lesson of the ice level: <strong>commitment</strong>. Every input lasts longer than you meant it to, and the player learns to think a few steps ahead.</p>
+
+    <p class="reveal">Try it. Run right and stop inside the flag zone without sliding off the edge. Then switch to ice and try again. Use the arrow keys or hold the buttons.</p>
+
+    <figure class="figure wide reveal">
+      <div class="stage">
+        <canvas id="ice-canvas" width="900" height="300" tabindex="0" aria-label="A platform with a flag zone near a ledge. Move left and right and try to stop in the zone."></canvas>
+        <div class="msg" id="ice-msg">Stop in the flag zone</div>
+      </div>
+      <div class="controls">
+        <div class="btns ice-pad">
+          <button type="button" class="act" id="ice-left" aria-label="Move left">◀</button>
+          <button type="button" class="act" id="ice-right" aria-label="Move right">▶</button>
+        </div>
+        <div>
+          <div class="eyebrow" style="margin-bottom:.7rem">Ground</div>
+          <div class="seg" id="ice-mode" role="group" aria-label="Ground">
+            <button type="button" data-m="grass" aria-pressed="true">Grass</button>
+            <button type="button" data-m="snow" aria-pressed="false">Snow</button>
+            <button type="button" data-m="ice" aria-pressed="false">Ice</button>
+          </div>
+        </div>
+        <div class="score">
+          <span>Stopped in zone<b id="ice-wins">0</b></span>
+          <span>Slid off<b id="ice-falls">0</b></span>
+          <span>Stopping distance<b id="ice-stop">–</b></span>
+        </div>
+      </div>
+      <p class="verdict" id="ice-verdict" aria-live="polite"></p>
+      <figcaption><b>Fig. 1 · Friction</b><span>The character's top speed is the same on every surface. Only acceleration and stopping change. On ice, it takes more than ten times as far to come to a stop.</span></figcaption>
+    </figure>
+
+    <p class="reveal">On grass, stopping in the zone is easy because the character stops almost the moment you let go. On ice, you have to let go long before the flag, and judge the slide. Same character, same buttons, same level. One number makes it a different game.</p>
+
+    <h2 class="reveal"><span class="k">III · Placement</span>Why it's never the first world</h2>
+
+    <p class="reveal">Ice levels almost always come in the middle of a game, not at the start. That's deliberate. Ice changes a skill, so the player has to have the skill first. The first worlds teach running and jumping on solid ground. Once that's habit, the ice world takes it away and asks the player to relearn it with momentum. It's the "twist" step in the teaching structure from the <a href="why-intro-monsters-exist.html">intro monsters</a> entry: introduce an idea, practice it, then change it.</p>
+
+    <div class="note history reveal">
+      <div class="h">Historical note</div>
+      <p><strong>Super Mario Bros. 3 (1988)</strong> organizes its levels into themed worlds, and World 6 is an ice world, more than halfway through the game. By then, players have spent five worlds learning exactly how Mario runs, jumps, and stops. The ice world uses all of that and then makes the ground slippery.</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">IV · Fresh look</span>A new world for the eyes too</h2>
+
+    <p class="reveal">Ice levels also change how the game looks and sounds. After grass, desert, and water, white and pale blue are a clear break. The music often changes to match. The player feels they've traveled somewhere new, which matters in a long game. The theme and the mechanic support each other: everyone knows ice is slippery, so nobody needs to be told why the ground suddenly behaves differently.</p>
+
+    <div class="note reveal">
+      <div class="h">Design lens</div>
+      <p>Ice levels have a reputation for frustration because losing control feels unfair. Good ice levels keep the slippery stretches short, put safe ground between them, and avoid pits right where the player has to stop. The goal is to make the player plan, not to make them fall.</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">V · The break</span>Ice as a puzzle</h2>
+
+    <p class="reveal">Not every ice level is about momentum.</p>
+
+    <div class="note counter reveal">
+      <div class="h">Counterexample</div>
+      <p>In <strong>Pokémon Gold and Silver (1999)</strong>, the Ice Path cave has floors of ice where you slide in a straight line until you hit something. There's no momentum to manage and no reflexes involved. Ice turns into a grid puzzle: you work out which direction to slide from which tile to reach the exit. Same theme, completely different rule.</p>
+    </div>
+
+    <p class="reveal">So there's always an ice level because changing friction is the cheapest way to make a familiar game feel new. It keeps every control the player has learned, asks them to use those controls with more planning, and comes with a theme that explains itself. Change one rule, and a world of new problems follows.</p>
+
+    <div class="takeaways reveal">
+      <div class="eyebrow">Field notes for designers</div>
+      <h3>Designing a twist world</h3>
+      <ol>
+        <li>Change one rule and keep the rest. The player's skills should still apply.</li>
+        <li>Place the twist after the skill is learned. Ice only works if running and stopping are already habit.</li>
+        <li>Pick a theme that explains the rule. Nobody needs to be told that ice is slippery.</li>
+        <li>Keep slippery stretches short and give the player solid ground to recover on.</li>
+        <li>Don't put pits right where the player has to stop. Test planning, not luck.</li>
+      </ol>
+    </div>
+
+    <a class="next reveal" href="why-health-potions-are-red.html" style="--n: var(--rose)">
+      <div class="eyebrow">Next entry · No. 013</div>
+      <div class="t">Why health potions are <em>red</em> →</div>
+    </a>
+  </article>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Bestiary of Whys · Entry No. 012</span>
+      <span class="byline">Written and designed by <a href="https://github.com/clarkngo" target="_blank" rel="noopener">clarkngo</a> · © 2026</span>
+      <a href="../">← Back to all entries</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+(() => {
+      const canvas = document.getElementById("ice-canvas");
+      const ctx = canvas.getContext("2d");
+      const W = canvas.width, H = canvas.height;
+      const GROUND = 220, EDGE = 820, ZONE = [640, 740], START = 90, MAX = 360;
+      const MODES = {
+        grass: { accel: 1600, decel: 2600, top: "#7fd14a", side: "#3d6a1e", label: "Grass" },
+        snow:  { accel: 950,  decel: 760,  top: "#f2f6ff", side: "#8aa2c0", label: "Snow" },
+        ice:   { accel: 520,  decel: 240,  top: "#bfefff", side: "#2f7fb0", label: "Ice" },
+      };
+      const msg = document.getElementById("ice-msg");
+      const verdict = document.getElementById("ice-verdict");
+      const winsEl = document.getElementById("ice-wins");
+      const fallsEl = document.getElementById("ice-falls");
+      const stopEl = document.getElementById("ice-stop");
+      const modeBtns = document.querySelectorAll("#ice-mode button");
+      let mode = "grass", x = START, v = 0, y = 0, vy = 0, falling = false, left = false, right = false;
+      let idle = 0, moved = false, wins = 0, falls = 0, done = false, releaseX = null, visible = true;
+
+      const VERDICTS = {
+        grass: "<b>Grass.</b> You stop almost the moment you let go. You can react at the last second.",
+        snow: "<b>Snow.</b> A little slide. You start letting go a step or two early.",
+        ice: "<b>Ice.</b> Same top speed, but stopping takes more than ten times as far. You have to let go long before the flag.",
+      };
+
+      function reset() {
+        x = START; v = 0; y = 0; vy = 0; falling = false; idle = 0; moved = false; done = false; releaseX = null;
+        msg.textContent = "Stop in the flag zone";
+      }
+
+      function step(dt) {
+        const m = MODES[mode];
+        if (falling) {
+          vy += 1800 * dt; y += vy * dt; x += v * dt;
+          if (y > 200) { falls++; fallsEl.textContent = falls; reset(); msg.textContent = "Slid off the edge"; }
+          return;
+        }
+        if (done) return;
+        const dir = (right ? 1 : 0) - (left ? 1 : 0);
+        if (dir) {
+          moved = true; idle = 0; releaseX = null;
+          v += dir * m.accel * dt; v = Math.max(-MAX, Math.min(MAX, v));
+        } else {
+          if (releaseX === null && Math.abs(v) > 20) releaseX = x;
+          const s = Math.sign(v), dv = m.decel * dt;
+          v = Math.abs(v) <= dv ? 0 : v - s * dv;
+        }
+        x += v * dt;
+        if (x < 20) { x = 20; v = 0; }
+        if (x > EDGE) { falling = true; vy = 0; return; }
+        if (moved && !dir && v === 0) {
+          idle += dt;
+          if (idle > 0.35) {
+            done = true;
+            if (releaseX !== null) stopEl.textContent = Math.round(x - releaseX) + " px";
+            if (x >= ZONE[0] && x <= ZONE[1]) { wins++; winsEl.textContent = wins; msg.textContent = "Stopped in the zone!"; }
+            else msg.textContent = x < ZONE[0] ? "Stopped short" : "Overshot";
+            setTimeout(reset, 1100);
+          }
+        }
+      }
+
+      function draw() {
+        const m = MODES[mode];
+        ctx.clearRect(0, 0, W, H);
+        // zone
+        ctx.fillStyle = "rgba(255,211,110,.12)";
+        ctx.fillRect(ZONE[0], 40, ZONE[1] - ZONE[0], GROUND - 40);
+        ctx.strokeStyle = "rgba(255,211,110,.5)"; ctx.setLineDash([4, 6]);
+        ctx.strokeRect(ZONE[0], 40, ZONE[1] - ZONE[0], GROUND - 40); ctx.setLineDash([]);
+        // flag
+        ctx.fillStyle = "#ece6d8"; ctx.fillRect(ZONE[1] - 6, 70, 3, GROUND - 70);
+        ctx.fillStyle = "#ffd36e"; ctx.beginPath(); ctx.moveTo(ZONE[1] - 3, 72); ctx.lineTo(ZONE[1] + 30, 84); ctx.lineTo(ZONE[1] - 3, 96); ctx.fill();
+        // ground
+        ctx.fillStyle = m.side; ctx.fillRect(0, GROUND, EDGE, H - GROUND);
+        ctx.fillStyle = m.top; ctx.fillRect(0, GROUND, EDGE, 10);
+        if (mode === "ice") {
+          ctx.fillStyle = "rgba(255,255,255,.55)";
+          for (let i = 30; i < EDGE - 40; i += 120) ctx.fillRect(i, GROUND + 2, 46, 3);
+        }
+        // pit
+        ctx.fillStyle = "rgba(0,0,0,.35)"; ctx.fillRect(EDGE, GROUND, W - EDGE, H - GROUND);
+        // character
+        const tilt = Math.max(-0.25, Math.min(0.25, -v / 1600));
+        ctx.save(); ctx.translate(x, GROUND - 2 + y); ctx.rotate(falling ? Math.min(1.4, y / 60) : tilt);
+        ctx.fillStyle = "#ff6b8b"; ctx.beginPath(); ctx.roundRect(-16, -54, 32, 40, 11); ctx.fill();
+        ctx.fillStyle = "#ffe0c8"; ctx.beginPath(); ctx.arc(0, -64, 13, 0, 7); ctx.fill();
+        ctx.fillStyle = "#3a2a7a"; ctx.fillRect(-14, -14, 11, 12); ctx.fillRect(3, -14, 11, 12);
+        ctx.fillStyle = "#0b0a12"; ctx.beginPath(); ctx.arc(-4 + Math.sign(v || 1) * 2, -65, 2, 0, 7); ctx.arc(5 + Math.sign(v || 1) * 2, -65, 2, 0, 7); ctx.fill();
+        ctx.restore();
+        // speed lines
+        if (Math.abs(v) > 120 && !falling) {
+          ctx.strokeStyle = "rgba(236,230,216,.35)"; ctx.lineWidth = 2;
+          const s = -Math.sign(v);
+          for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(x + s * (24 + i * 6), GROUND - 46 + i * 12); ctx.lineTo(x + s * (44 + i * 6 + Math.abs(v) / 20), GROUND - 46 + i * 12); ctx.stroke(); }
+        }
+      }
+
+      let last = performance.now(), acc = 0;
+      const STEP = 1 / 120;
+      function loop(now) {
+        acc += Math.min(0.25, (now - last) / 1000); last = now;
+        if (visible) { while (acc >= STEP) { step(STEP); acc -= STEP; } draw(); } else acc = 0;
+        requestAnimationFrame(loop);
+      }
+
+      const hold = (id, set) => {
+        const b = document.getElementById(id);
+        const on = (e) => { e.preventDefault(); set(true); };
+        const off = () => set(false);
+        b.addEventListener("pointerdown", on);
+        ["pointerup", "pointerleave", "pointercancel"].forEach((t) => b.addEventListener(t, off));
+      };
+      hold("ice-left", (s) => { left = s; });
+      hold("ice-right", (s) => { right = s; });
+      window.addEventListener("keydown", (e) => {
+        if (!visible) return;
+        if (e.key === "ArrowLeft") { left = true; e.preventDefault(); }
+        if (e.key === "ArrowRight") { right = true; e.preventDefault(); }
+      });
+      window.addEventListener("keyup", (e) => {
+        if (e.key === "ArrowLeft") left = false;
+        if (e.key === "ArrowRight") right = false;
+      });
+      modeBtns.forEach((b) => b.addEventListener("click", () => {
+        mode = b.dataset.m;
+        modeBtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        verdict.innerHTML = VERDICTS[mode]; stopEl.textContent = "–"; reset();
+      }));
+      new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (!visible) { left = right = false; } }).observe(canvas);
+      verdict.innerHTML = VERDICTS[mode];
+      reset();
+      requestAnimationFrame(loop);
+    })();
+  </script>
+</body>
+</html>
