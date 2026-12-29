@@ -1632,6 +1632,35 @@ button.pot:disabled { cursor: default; }
 .water-hero .water-air { animation: airDrain 4s ease-in-out infinite; }
 @keyframes airDrain { 0%, 10% { width: 80px; fill: #6fd3ff; } 80% { width: 14px; fill: #ff6b8b; } 100% { width: 80px; fill: #6fd3ff; } }
 
+/* Further watching (credited external videos) */
+.further {
+  margin-top: 3rem;
+  padding: 1.6rem 1.6rem 1.4rem;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: linear-gradient(160deg, var(--ink-3), var(--ink-2));
+}
+.further p { margin: 0.7rem 0 1.1rem; font-size: 0.95rem; color: var(--muted); }
+.further p a { color: var(--paper); text-underline-offset: 3px; }
+.further ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.further li a {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 0.9rem;
+  align-items: center;
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--line-2);
+  color: var(--paper);
+  text-decoration: none;
+  transition: border-color 0.3s, transform 0.3s var(--ease);
+}
+.further li a:hover { border-color: var(--accent); transform: translateX(4px); }
+.further li a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.further .play { grid-row: span 2; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: var(--ink); font-size: 0.7rem; }
+.further .t { font-family: var(--serif); font-size: 1.08rem; }
+.further .src { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+
 /* ---------- Responsive ---------- */
 
 @media (max-width: 900px) {
