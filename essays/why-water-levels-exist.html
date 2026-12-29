@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why water levels exist even though players hate them — Bestiary of Whys</title>
+  <meta name="description" content="Slow, floaty, disorienting, and timed. Why designers keep making water levels anyway, what players really hate about them, and how the good ones fix it.">
+  <meta name="author" content="clarkngo">
+  <meta name="theme-color" content="#07060d">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body style="--accent: var(--sky)">
+  <div class="progress" aria-hidden="true"></div>
+  <div class="aurora" aria-hidden="true"></div>
+  <canvas id="spores" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="brand" href="../">
+      <img src="../assets/img/favicon.svg" alt="" width="30" height="30">
+      <span>Bestiary <em>of Whys</em></span>
+    </a>
+    <div class="nav-links">
+      <a href="../#entries">All entries</a>
+      <a href="why-save-points-glow.html">← Previous</a>
+    </div>
+  </nav>
+
+  <header class="essay-hero wrap">
+    <div>
+      <div class="eyebrow reveal">Entry No. 015 · Levels</div>
+      <h1 class="reveal" style="--d:.1s">Why water levels exist even though <em>players hate them</em></h1>
+      <p class="dek reveal" style="--d:.2s">Movement turns floaty, up and down get confused, and your air is running out. Water levels keep coming back because water does something useful. The hate comes from how often it's done badly.</p>
+      <div class="meta reveal" style="--d:.3s">
+        <span>Lens <b>Feel</b></span>
+        <span>Lens <b>Pace</b></span>
+        <span>Lens <b>Information</b></span>
+        <span>Read <b>9 min</b></span>
+      </div>
+    </div>
+    <div class="specimen reveal" style="--d:.2s">
+      <span class="label l1">Specimen 015</span>
+      <span class="label l2">Hold your breath</span>
+      <span class="label l3">Air: limited</span>
+      <span class="label l4">Speed: slow</span>
+      <svg class="water-hero" viewBox="0 0 200 200" role="img" aria-label="A small swimmer underwater, bubbles rising, with an air meter running low.">
+  <defs>
+    <linearGradient id="seaG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f9fd8"/><stop offset=".6" stop-color="#14456e"/><stop offset="1" stop-color="#081a30"/>
+    </linearGradient>
+    <radialGradient id="rayG" cx="50%" cy="0%" r="90%">
+      <stop offset="0" stop-color="#e6f8ff" stop-opacity=".5"/><stop offset="1" stop-color="#e6f8ff" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="seaClip"><circle cx="100" cy="100" r="84"/></clipPath>
+  </defs>
+  <g clip-path="url(#seaClip)">
+    <rect width="200" height="200" fill="url(#seaG)"/>
+    <path d="M60 0 L80 0 L50 200 L20 200 Z M110 0 L124 0 L110 200 L86 200 Z" fill="url(#rayG)" opacity=".5"/>
+    <path d="M16 186 Q30 150 22 120 M30 190 Q44 160 40 132 M170 190 Q160 156 172 128" stroke="#3fa36a" stroke-width="5" stroke-linecap="round" fill="none" opacity=".8"/>
+    <g class="water-swim">
+      <g transform="translate(70 92) rotate(-12)">
+        <rect x="8" y="2" width="44" height="20" rx="10" fill="#ff6b8b"/>
+        <circle cx="58" cy="10" r="11" fill="#ffe0c8"/>
+        <rect x="52" y="3" width="16" height="9" rx="4" fill="#6fd3ff" stroke="#e6f8ff" stroke-width="1.5"/>
+        <path d="M8 8 L-8 0 M8 16 L-8 22" stroke="#3a2a7a" stroke-width="6" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g fill="none" stroke="#e6f8ff" stroke-width="1.6">
+      <circle class="bub b1" cx="138" cy="86" r="4"/><circle class="bub b2" cx="146" cy="96" r="3"/><circle class="bub b3" cx="134" cy="100" r="2.4"/>
+    </g>
+  </g>
+  <circle cx="100" cy="100" r="84" fill="none" stroke="rgba(230,248,255,.35)" stroke-width="2"/>
+  <g transform="translate(58 176)">
+    <rect width="84" height="9" rx="4.5" fill="rgba(7,6,13,.7)" stroke="rgba(230,248,255,.4)"/>
+    <rect class="water-air" x="2" y="2" width="30" height="5" rx="2.5" fill="#ff6b8b"/>
+  </g>
+</svg>
+    </div>
+  </header>
+
+  <article class="article wrap">
+
+    <p class="reveal">Ask players to name the level they hate most, and a water level will be near the top of the list. Movement turns slow and floaty, the camera loses track of up and down, and a timer counts down your air. Yet water levels keep appearing, game after game, decade after decade. <strong>Designers aren't ignoring the complaints. Water does something useful, and the hate comes from how often it's done badly.</strong></p>
+
+    <h2 class="reveal"><span class="k">I · Everything changes</span>The biggest rule change you can make</h2>
+
+    <p class="reveal">The <a href="why-there-is-always-an-ice-level.html">ice level</a> changes one rule: friction. Water changes almost all of them at once. Gravity weakens. Movement slows. The player can go up and down as well as left and right. And there's usually a new resource to manage: air.</p>
+
+    <p class="reveal">That's what makes water attractive to designers. It's the strongest change of feel a game can make without inventing new content. The same character, in a familiar kind of level, suddenly plays like a different game.</p>
+
+    <h2 class="reveal"><span class="k">II · What water gives</span>Why designers keep making them</h2>
+
+    <p class="reveal"><strong>A new direction.</strong> Underwater, the player can move in a direction that was blocked before. A level that was a series of jumps becomes a space to explore up and down.</p>
+
+    <p class="reveal"><strong>A change of pace.</strong> After stretches of fast action, slow movement and muffled sound give the game a different rhythm. Used well, it's a breather. Used badly, it's a slog.</p>
+
+    <p class="reveal"><strong>A different kind of fear.</strong> You can't see far, danger can come from below, and the air keeps running out. Water is one of the few places where the environment itself is the threat.</p>
+
+    <p class="reveal"><strong>A setting that explains itself.</strong> Everyone knows water slows you down and that you need to breathe. Like ice, the theme does the tutorial's job.</p>
+
+    <h2 class="reveal"><span class="k">III · What water takes</span>Why players hate them</h2>
+
+    <p class="reveal">The trouble is that water usually takes away exactly what the player has spent the game getting good at. Speed, precise jumps, quick reactions: all of it is replaced by slow, imprecise swimming. The player goes from skilled to clumsy in one splash. Then most water levels add three more problems: <strong>disorientation</strong>, because underwater rooms look alike from every angle; an <strong>air timer</strong>, which punishes the exploring the level seems to invite; and <strong>slowness</strong>, which turns every mistake into a long swim back.</p>
+
+    <p class="reveal">Try it. Swim through the cave to the exit before your air runs out. Glowing air pockets refill it. Use the arrow keys, or hold the mouse or your finger on the cave to swim toward it. Then make the water murky, and see what guide lights change.</p>
+
+    <figure class="figure wide reveal">
+      <div class="stage">
+        <canvas id="sea-canvas" width="900" height="420" tabindex="0" aria-label="An underwater cave. Swim from the bottom left to the exit at the bottom right before your air runs out."></canvas>
+        <div class="msg" id="sea-msg">Swim to the exit</div>
+      </div>
+      <div class="controls">
+        <div class="grow">
+          <div class="eyebrow" style="margin-bottom:.8rem">Air lasts <span id="sea-air-n">12</span> seconds</div>
+          <input class="range" id="sea-air" type="range" min="5" max="30" value="12" aria-label="Air capacity in seconds" style="background: linear-gradient(90deg, var(--rose), var(--sky))">
+          <div class="range-labels"><span>Gasping</span><span>Generous</span></div>
+        </div>
+        <div>
+          <div class="eyebrow" style="margin-bottom:.7rem">Water</div>
+          <div class="seg" id="sea-vis" role="group" aria-label="Water clarity">
+            <button type="button" data-v="clear" aria-pressed="true">Clear</button>
+            <button type="button" data-v="murky" aria-pressed="false">Murky</button>
+            <button type="button" data-v="guided" aria-pressed="false">Murky + guide lights</button>
+          </div>
+        </div>
+        <div class="score">
+          <span>Escaped<b id="sea-wins">0</b></span>
+          <span>Drowned<b id="sea-drowned">0</b></span>
+          <span>Best time<b id="sea-best">–</b></span>
+        </div>
+      </div>
+      <p class="verdict" id="sea-verdict" aria-live="polite"></p>
+      <figcaption><b>Fig. 1 · The air timer</b><span>The cave is the same in every mode. Air capacity decides how much room you have for mistakes, and visibility decides whether you can find the way.</span></figcaption>
+    </figure>
+
+    <p class="reveal">In clear water with plenty of air, the cave is a pleasant swim. Shorten the air and every wrong turn becomes a death. Make the water murky, and the same cave turns into a maze, because you can't see the air pockets or the way forward until you're on top of them. Add a trail of guide lights and most of that frustration disappears. The water didn't change. The information did.</p>
+
+    <h2 class="reveal"><span class="k">IV · The infamous ones</span>When water goes wrong</h2>
+
+    <div class="note history reveal">
+      <div class="h">Historical note</div>
+      <p><strong>The Legend of Zelda: Ocarina of Time (1998)</strong> has the Water Temple, probably the most notorious water level in games. The water itself wasn't the main problem. To sink or float, you had to put the Iron Boots on and take them off again through the pause menu, over and over, in a maze of rooms that looked alike. Director Eiji Aonuma later apologized for it in an interview. When the game was remade for the 3DS in 2011, the boots became an item you could put on with one button, and glowing markings were added to help players find their way.</p>
+    </div>
+
+    <p class="reveal">That remake is a useful lesson. Nintendo didn't remove the water. It removed the menu trips and added guidance, the same two fixes you just tested: less friction in the controls, more information about where to go.</p>
+
+    <div class="note reveal">
+      <div class="h">Design lens</div>
+      <p><strong>Sonic the Hedgehog (1991)</strong> shows the air timer at its most intense. In the Labyrinth Zone, when Sonic has been underwater too long, the music cuts out, a countdown from five appears, and a frantic jingle plays until he finds an air bubble or drowns. Players still remember it decades later. A timer can be memorable, but it puts a lot of pressure on a player who's already moving slowly.</p>
+    </div>
+
+    <h2 class="reveal"><span class="k">V · The break</span>A whole game underwater</h2>
+
+    <div class="note counter reveal">
+      <div class="h">Counterexample</div>
+      <p><strong>Subnautica (2018)</strong> takes place almost entirely underwater, and it was a critical and commercial hit, selling more than five million copies within two years. Swimming isn't a detour from its core skill; it <em>is</em> the core skill, designed from the start to feel good. Air is still limited, but better oxygen tanks and vehicles stretch it over time, so the timer becomes a measure of your progress instead of a punishment.</p>
+    </div>
+
+    <p class="reveal">That's the real answer. Players don't hate water. They hate losing the controls they mastered, getting lost in rooms that look the same, and being punished for exploring. Water levels keep being made because the change of feel, pace, and space is valuable. The good ones keep those benefits and fix the rest.</p>
+
+    <div class="takeaways reveal">
+      <div class="eyebrow">Field notes for designers</div>
+      <h3>Designing a water level</h3>
+      <ol>
+        <li>Make swimming feel good on its own terms, not like broken running.</li>
+        <li>Keep it short, and place it where a change of pace is welcome.</li>
+        <li>Give clear landmarks and lights. Underwater rooms blur together.</li>
+        <li>Be generous with air, and put air pockets on the route, where they also show the way.</li>
+        <li>Never make the player swap gear through a menu to do the level's main action.</li>
+      </ol>
+    </div>
+
+    <a class="next reveal" href="why-slimes-are-weak.html" style="--n: var(--slime)">
+      <div class="eyebrow">Back to the start · No. 001</div>
+      <div class="t">Why slimes are <em>weak</em> →</div>
+    </a>
+  </article>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Bestiary of Whys · Entry No. 015</span>
+      <span class="byline">Written and designed by <a href="https://github.com/clarkngo" target="_blank" rel="noopener">clarkngo</a> · © 2026</span>
+      <a href="../">← Back to all entries</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script>
+(() => {
+      const canvas = document.getElementById("sea-canvas");
+      const ctx = canvas.getContext("2d");
+      const W = canvas.width, H = canvas.height, R = 13;
+      const WALLS = [[160, 0, 40, 300], [340, 120, 40, 300], [520, 0, 40, 300], [700, 120, 40, 300]];
+      const POCKETS = [[268, 110], [452, 330], [630, 110]];
+      const START = [60, 360], EXIT = [830, 360];
+      const GUIDE = [[120, 360], [180, 360], [236, 300], [258, 200], [268, 110], [320, 66], [392, 90], [436, 210], [452, 330], [516, 372], [588, 320], [618, 210], [630, 110], [684, 66], [764, 104], [806, 220]];
+      const msg = document.getElementById("sea-msg");
+      const verdict = document.getElementById("sea-verdict");
+      const airIn = document.getElementById("sea-air");
+      const airN = document.getElementById("sea-air-n");
+      const winsEl = document.getElementById("sea-wins");
+      const drownEl = document.getElementById("sea-drowned");
+      const bestEl = document.getElementById("sea-best");
+      const visBtns = document.querySelectorAll("#sea-vis button");
+      let vis = "clear", cap = 12, air = 12, px, py, vx, vy, t = 0, wins = 0, drowned = 0, best = null, keys = {}, pointer = null, pause = 0, visible = true, bubbles = [], started = false;
+
+      const VERDICTS = {
+        clear: "<b>Clear water.</b> You can see the whole route and every air pocket. The challenge is just swimming.",
+        murky: "<b>Murky water.</b> Same cave, but you can only see a few meters. Wrong turns cost air, and air pockets are hard to find.",
+        guided: "<b>Murky, with guide lights.</b> The water is just as dark, but a trail of lights shows the way. Most of the frustration is gone.",
+      };
+
+      function reset() { px = START[0]; py = START[1]; vx = vy = 0; air = cap; t = 0; started = false; }
+
+      function collide() {
+        px = Math.max(R, Math.min(W - R, px)); py = Math.max(R, Math.min(H - R, py));
+        for (const [x, y, w, h] of WALLS) {
+          const cx = Math.max(x, Math.min(px, x + w)), cy = Math.max(y, Math.min(py, y + h));
+          const dx = px - cx, dy = py - cy, d = Math.hypot(dx, dy);
+          if (d < R) {
+            if (d === 0) { px = px < x + w / 2 ? x - R : x + w + R; vx = 0; continue; }
+            const push = (R - d) / d; px += dx * push; py += dy * push;
+            if (Math.abs(dx) > Math.abs(dy)) vx *= -0.2; else vy *= -0.2;
+          }
+        }
+      }
+
+      function step(dt) {
+        if (pause > 0) { pause -= dt; if (pause <= 0) { reset(); msg.textContent = "Swim to the exit"; } return; }
+        let ax = (keys.ArrowRight || keys.d ? 1 : 0) - (keys.ArrowLeft || keys.a ? 1 : 0);
+        let ay = (keys.ArrowDown || keys.s ? 1 : 0) - (keys.ArrowUp || keys.w ? 1 : 0);
+        if (pointer) { const dx = pointer[0] - px, dy = pointer[1] - py, d = Math.hypot(dx, dy); if (d > 8) { ax = dx / d; ay = dy / d; } }
+        const m = Math.hypot(ax, ay) || 1;
+        if (ax || ay) started = true;
+        vx += (ax / m) * 420 * dt; vy += (ay / m) * 420 * dt + 18 * dt;
+        const drag = Math.pow(0.18, dt); vx *= drag; vy *= drag;
+        const sp = Math.hypot(vx, vy); if (sp > 170) { vx *= 170 / sp; vy *= 170 / sp; }
+        px += vx * dt; py += vy * dt; collide();
+        if (!started) return;
+        t += dt; air -= dt;
+        for (const [x, y] of POCKETS) if (Math.hypot(px - x, py - y) < R + 20) { if (air < cap - 0.3) { for (let i = 0; i < 6; i++) bubbles.push([x + (Math.random() - 0.5) * 20, y, 0]); } air = cap; }
+        if (Math.random() < dt * 3) bubbles.push([px + 8, py - 6, 0]);
+        if (air <= 0) { drowned++; drownEl.textContent = drowned; msg.textContent = "Out of air"; pause = 1.2; }
+        if (Math.hypot(px - EXIT[0], py - EXIT[1]) < 30) {
+          wins++; winsEl.textContent = wins;
+          if (best === null || t < best) { best = t; bestEl.textContent = best.toFixed(1) + " s"; }
+          msg.textContent = `Escaped in ${t.toFixed(1)} s`; pause = 1.6;
+        }
+      }
+
+      function draw(now) {
+        const g = ctx.createLinearGradient(0, 0, 0, H);
+        g.addColorStop(0, "#1d6a9a"); g.addColorStop(1, "#06182c");
+        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = "rgba(230,248,255,.05)";
+        for (let i = 0; i < 5; i++) { const x = 100 + i * 190 + Math.sin(now / 2000 + i) * 20; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x + 40, 0); ctx.lineTo(x - 30, H); ctx.lineTo(x - 70, H); ctx.fill(); }
+        ctx.fillStyle = "#1c2a3e";
+        for (const [x, y, w, h] of WALLS) { ctx.beginPath(); ctx.roundRect(x, y, w, h, 10); ctx.fill(); }
+        ctx.strokeStyle = "rgba(63,163,106,.7)"; ctx.lineWidth = 4; ctx.lineCap = "round";
+        for (const [x, y, w, h] of WALLS) { const bx = x + w / 2, by = y === 0 ? h : y; const dir = y === 0 ? 1 : -1; ctx.beginPath(); ctx.moveTo(bx - 8, by); ctx.quadraticCurveTo(bx - 14 + Math.sin(now / 600 + x) * 4, by + dir * 16, bx - 8, by + dir * 28); ctx.stroke(); }
+        // exit
+        const eg = ctx.createRadialGradient(EXIT[0], EXIT[1], 2, EXIT[0], EXIT[1], 40);
+        eg.addColorStop(0, "rgba(255,211,110,.9)"); eg.addColorStop(1, "rgba(255,211,110,0)");
+        ctx.fillStyle = eg; ctx.beginPath(); ctx.arc(EXIT[0], EXIT[1], 40, 0, 7); ctx.fill();
+        ctx.fillStyle = "#fff6c2"; ctx.font = "11px JetBrains Mono, monospace"; ctx.textAlign = "center"; ctx.fillText("EXIT", EXIT[0], EXIT[1] + 4);
+        // pockets
+        for (const [x, y] of POCKETS) {
+          const pg = ctx.createRadialGradient(x, y, 2, x, y, 24 + Math.sin(now / 400) * 2);
+          pg.addColorStop(0, "rgba(230,248,255,.95)"); pg.addColorStop(1, "rgba(111,211,255,0)");
+          ctx.fillStyle = pg; ctx.beginPath(); ctx.arc(x, y, 26, 0, 7); ctx.fill();
+        }
+        // bubbles
+        ctx.strokeStyle = "rgba(230,248,255,.7)"; ctx.lineWidth = 1.4;
+        bubbles = bubbles.filter((b) => (b[2] += 0.016) < 1.2);
+        for (const b of bubbles) { ctx.beginPath(); ctx.arc(b[0] + Math.sin(b[2] * 9) * 3, b[1] - b[2] * 70, 3, 0, 7); ctx.stroke(); }
+        // swimmer
+        ctx.save(); ctx.translate(px, py); ctx.rotate(Math.atan2(vy, Math.abs(vx) + 0.001) * 0.5); if (vx < -5) ctx.scale(-1, 1);
+        ctx.fillStyle = "#ff6b8b"; ctx.beginPath(); ctx.roundRect(-16, -7, 24, 14, 7); ctx.fill();
+        ctx.fillStyle = "#ffe0c8"; ctx.beginPath(); ctx.arc(12, 0, 8, 0, 7); ctx.fill();
+        ctx.fillStyle = "#6fd3ff"; ctx.fillRect(12, -5, 9, 6);
+        ctx.restore();
+        // murk
+        if (vis !== "clear") {
+          ctx.save();
+          const mg = ctx.createRadialGradient(px, py, 40, px, py, 120);
+          mg.addColorStop(0, "rgba(3,10,20,0)"); mg.addColorStop(1, "rgba(3,10,20,.97)");
+          ctx.fillStyle = mg; ctx.fillRect(0, 0, W, H);
+          ctx.restore();
+          if (vis === "guided") {
+            for (const [x, y] of GUIDE) {
+              const lg = ctx.createRadialGradient(x, y, 1, x, y, 12);
+              lg.addColorStop(0, "rgba(255,211,110,.95)"); lg.addColorStop(1, "rgba(255,211,110,0)");
+              ctx.fillStyle = lg; ctx.beginPath(); ctx.arc(x, y, 12, 0, 7); ctx.fill();
+            }
+            ctx.fillStyle = "rgba(255,211,110,.8)"; ctx.beginPath(); ctx.arc(EXIT[0], EXIT[1], 8, 0, 7); ctx.fill();
+          }
+        }
+        // air meter
+        const frac = Math.max(0, air / cap);
+        ctx.fillStyle = "rgba(7,6,13,.7)"; ctx.beginPath(); ctx.roundRect(20, 20, 180, 16, 8); ctx.fill();
+        ctx.fillStyle = frac < 0.3 ? (Math.floor(now / 200) % 2 ? "#ff6b8b" : "#ff9db0") : "#6fd3ff";
+        ctx.beginPath(); ctx.roundRect(23, 23, 174 * frac, 10, 5); ctx.fill();
+        ctx.fillStyle = "rgba(230,248,255,.7)"; ctx.textAlign = "left"; ctx.fillText("AIR", 208, 32);
+      }
+
+      let last = performance.now(), acc = 0;
+      const STEP = 1 / 120;
+      function loop(now) {
+        acc += Math.min(0.25, (now - last) / 1000); last = now;
+        if (visible) { while (acc >= STEP) { step(STEP); acc -= STEP; } draw(now); } else acc = 0;
+        requestAnimationFrame(loop);
+      }
+
+      const toCanvas = (e) => { const r = canvas.getBoundingClientRect(); return [((e.clientX - r.left) / r.width) * W, ((e.clientY - r.top) / r.height) * H]; };
+      canvas.addEventListener("pointerdown", (e) => { pointer = toCanvas(e); canvas.setPointerCapture(e.pointerId); e.preventDefault(); });
+      canvas.addEventListener("pointermove", (e) => { if (pointer) pointer = toCanvas(e); });
+      ["pointerup", "pointercancel"].forEach((n) => canvas.addEventListener(n, () => { pointer = null; }));
+      canvas.style.touchAction = "none";
+      const KEYS = ["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "w", "a", "s", "d"];
+      window.addEventListener("keydown", (e) => { if (!visible || !KEYS.includes(e.key)) return; keys[e.key] = true; if (e.key.startsWith("Arrow")) e.preventDefault(); });
+      window.addEventListener("keyup", (e) => { keys[e.key] = false; });
+
+      function setup() {
+        cap = +airIn.value; airN.textContent = cap;
+        let v = VERDICTS[vis];
+        if (cap <= 7) v += " With this little air, almost any detour is fatal.";
+        else if (cap >= 22) v += " With this much air, you can afford to explore.";
+        verdict.innerHTML = v;
+        reset(); pause = 0; msg.textContent = "Swim to the exit";
+      }
+      airIn.addEventListener("input", setup);
+      visBtns.forEach((b) => b.addEventListener("click", () => {
+        vis = b.dataset.v;
+        visBtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        setup();
+      }));
+      new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (!visible) { keys = {}; pointer = null; } }).observe(canvas);
+      setup();
+      requestAnimationFrame(loop);
+    })();
+  </script>
+</body>
+</html>

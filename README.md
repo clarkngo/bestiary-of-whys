@@ -23,6 +23,7 @@ essays/
   why-there-is-always-an-ice-level.html  Entry 012 (stop-in-the-zone friction demo)
   why-health-potions-are-red.html  Entry 013 (potion reaction-time test)
   why-save-points-glow.html  Entry 014 (save spacing simulator)
+  why-water-levels-exist.html  Entry 015 (underwater cave with air and visibility settings)
   _template.html                 Copy this to start a new entry
 assets/
   css/style.css                  The whole design system

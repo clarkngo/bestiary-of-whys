@@ -1626,6 +1626,12 @@ button.pot:disabled { cursor: default; }
 .save-hero .spark { animation: eyePulse 2.2s ease-in-out infinite; }
 .save-hero .s2 { animation-delay: -0.6s; } .save-hero .s3 { animation-delay: -1.2s; } .save-hero .s4 { animation-delay: -1.7s; }
 
+.water-hero .water-swim { animation: batBob 3s ease-in-out infinite; }
+.water-hero .bub { animation: bubble 2.6s ease-in infinite; }
+.water-hero .b2 { animation-delay: -0.9s; } .water-hero .b3 { animation-delay: -1.7s; }
+.water-hero .water-air { animation: airDrain 4s ease-in-out infinite; }
+@keyframes airDrain { 0%, 10% { width: 80px; fill: #6fd3ff; } 80% { width: 14px; fill: #ff6b8b; } 100% { width: 80px; fill: #6fd3ff; } }
+
 /* ---------- Responsive ---------- */
 
 @media (max-width: 900px) {
